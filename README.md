@@ -225,9 +225,9 @@ Use relative paths so code works on everyone's laptop. Check the notebook's work
 
 ### What .gitignore does
 
-I have tailored .gitignore for our notebook work. It keeps local environments, Jupyter checkpoints, Python caches, personal editor settings, temporary files, credentials and generated .duckdb database files out of new commits. Please share the notebook/SQL that rebuilds the database from the agreed data.
+I have kept .gitignore focused on our planned tools: the .venv package folder, automatic Python caches and Jupyter checkpoints, personal VS Code settings, generated DuckDB files, and hidden computer/Office lock files. Please share the notebook/SQL that rebuilds the database from the agreed data.
 
-**Our .ipynb notebooks, shared CSV files, chart images and reports are not ignored.** The optional data/local/ and notebooks/scratch/ folders are ignored for local experiments only; do not put work that others need there. We do not need to create these folders unless useful.
+**Our .ipynb notebooks, ONS spreadsheets, shared CSV files, chart images and reports are not ignored.** There are no special ignored experiment folders.
 
 You can edit .gitignore if our needs change. It does not remove files already tracked by Git, and it does not remove outputs inside a saved notebook. Check Source Control before committing. For large source files, agree documented download instructions with the team and instructor rather than uploading them automatically.
 
