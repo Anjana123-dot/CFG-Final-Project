@@ -159,24 +159,77 @@ Expected output: **Project environment ready**. This checks installation only; i
 
 I have added the starting packages without fixed version numbers. Once we have checked that our shared setup works, let's record the agreed Python version and freeze the tested package versions before final submission. Please add extra packages only if we need them for the project.
 
-## 6. How we organise the project
+## 6. Suggested folders and filenames
 
-I have started the repository with README.md, requirements.txt and a Python .gitignore. Please create the following folders when you first need them; Git tracks files, not empty folders.
+I suggest we start mainly in **Jupyter notebooks (.ipynb)**, where we can keep Python code, explanations, tables and charts together. You can do data cleaning, DuckDB work, analysis and visualisation in notebooks. There is no need to move everything into separate Python scripts at the start.
+
+**This is a starting proposal, and everyone is welcome to improve it.** Please discuss changes that affect someone else's file or the tables they use. Keep owners and agreed output links in our tracker.
+
+### Where to save things
+
+Create these folders as you add your first files. The tree below is a proposed layout, not a list of files already created. Git tracks files, not empty folders.
 
 ```text
-data/
-  raw/          Original source files; keep them unchanged
-  processed/    Clean tables created by code
-notebooks/      Exploration and analysis notebooks
-src/            Reusable Python preparation and analysis code
-sql/            Database creation and SQL queries
-figures/        Checked charts for the report and presentation
-reports/        Final report and presentation
+CFG-Final-Project/
+  README.md
+  requirements.txt
+  .gitignore
+  data/
+    raw/          Original ONS spreadsheets; keep unchanged
+    processed/    Clean CSV tables for others to use
+  notebooks/      Working Jupyter notebooks and final submission notebook
+  figures/        Charts saved for the report and slides
+  reports/        Report and presentation files
+  sql/            Optional: saved database creation and query files
+  src/            Optional: reusable Python functions, if needed later
 ```
 
-Use descriptive filenames, for example `notebooks/industry_trends.ipynb` or `src/prepare_pay_gap.py`. Please agree who is editing each notebook so only one person edits it at a time. Work in separate notebooks/scripts, then let's agree how to assemble our final submission notebook.
+### Suggested working notebooks
 
-Keep source URLs, downloaded editions and setup instructions with the project. Use relative file paths rather than laptop-specific paths such as C:\Users\YourName or /Users/yourname. Large data files can be supplied through documented download/access instructions instead of Git; agree this with the team and instructor. Do not commit credentials, .env files, personal environments or temporary database files.
+Please choose the notebook that matches your agreed task. The numbers help us find topics; they do not assign roles or mean every notebook must wait for the previous one. The two data-preparation tasks can start together, and later work can begin with an agreed sample table.
+
+| Suggested filename in notebooks/ | What to put in it | Useful output for the next person |
+| --- | --- | --- |
+| 01_prepare_pay_gap.ipynb | Read ONS pay-gap spreadsheets; tidy headers, industry labels, years and missing-value flags; show checks before and after cleaning. | data/processed/pay_gap_clean.csv |
+| 02_prepare_employment.ipynb | Read the agreed jobs source; tidy industries and dates; calculate annual figures using our agreed timing rule. | data/processed/employment_clean.csv |
+| 03_database_and_join.ipynb | Design the DuckDB tables, explain keys and normalisation, load clean data and check joins. SQL can run inside the notebook. | Rebuildable database code and data/processed/industry_analysis.csv at an agreed level of detail |
+| 04_current_gaps.ipynb | Compare industries in the latest comparable year and explore full-time versus part-time gaps. | Checked comparison tables and explanations |
+| 05_industry_trends.ipynb | Compare changes over time, improvements and reversals; check whether progress differs across industries. | Checked trend tables and explanations |
+| 06_employment_relationship.ipynb | Explore the selected relationship question, such as women's share of jobs versus the pay gap; explain limitations. | Checked relationship results and explanations |
+| 07_visualisations.ipynb | Create the agreed Matplotlib charts from checked tables and label them clearly. Analysts can also create charts in their own notebooks. | Saved charts in figures/ |
+| 99_final_project.ipynb | Later, combine checked work into one clear notebook for submission, following the CFG brief. | Final notebook that runs in order |
+
+These are examples, not required filenames or a requirement to create all eight now. If we change a filename or output table, update its references so other people's code still works. Working notebooks help us develop separately; they do not replace the final combined submission.
+
+### Simple naming rules
+
+- Use lowercase words separated by underscores: **05_industry_trends.ipynb**, rather than spaces or "final final v3".
+- Name shared notebooks by task. Record the author and reviewer in the first Markdown cell and the tracker; names are not needed in every shared filename.
+- For a separate experiment that you want reviewed, use a distinct name such as **05_industry_trends_kate_exploration.ipynb**. Only add it to Git if it helps the project.
+- Keep original downloaded source filenames where practical. If you rename one, record its original name, source link and edition in the preparation notebook. Keep different editions distinguishable.
+- Give clean tables clear names, such as **pay_gap_clean.csv**. Agree columns, units and what one row represents before other notebooks rely on them.
+- Name charts by what they show, such as **latest_gap_by_industry.png** or **gap_trends_by_industry.png**.
+- Use **final_report.docx** and **final_presentation.pptx**, or equivalent agreed formats. Use Git history for revisions rather than making many numbered copies.
+
+### Start and share a notebook
+
+1. Create your task branch using section 7. In VS Code Explorer, create the notebooks folder if needed, then create your .ipynb file. Alternatively, use **Create: New Jupyter Notebook** in the Command Palette and save it there.
+2. Choose the project's **.venv** using **Select Kernel**.
+3. Add a first Markdown cell with the task/question, author/reviewer, input filenames or source links, and expected outputs.
+4. Use short Markdown headings: **Load data**, **Check data**, **Clean or analyse**, **Results**, and **Limitations / next steps**, as appropriate. Put code beneath the relevant headings.
+5. Before requesting review, restart the kernel and run all cells from top to bottom. Check that the notebook works without relying on variables from an earlier session, then save it.
+6. Keep useful tables and charts visible, but remove huge debug printouts or accidental private information. Save handover tables in data/processed and chart images in figures so others can reuse them.
+7. Commit and push the .ipynb file and relevant outputs. Please agree one editor per notebook at a time; a buddy can review it without editing the same file simultaneously.
+
+Use relative paths so code works on everyone's laptop. Check the notebook's working folder with **Path.cwd()** from Python's pathlib module: from notebooks/, the data folder is **../data/**; from the repository root, it is **data/**. Avoid hard-coded paths containing your Windows or Mac username.
+
+### What .gitignore does
+
+I have tailored .gitignore for our notebook work. It keeps local environments, Jupyter checkpoints, Python caches, personal editor settings, temporary files, credentials and generated .duckdb database files out of new commits. Please share the notebook/SQL that rebuilds the database from the agreed data.
+
+**Our .ipynb notebooks, shared CSV files, chart images and reports are not ignored.** The optional data/local/ and notebooks/scratch/ folders are ignored for local experiments only; do not put work that others need there. We do not need to create these folders unless useful.
+
+You can edit .gitignore if our needs change. It does not remove files already tracked by Git, and it does not remove outputs inside a saved notebook. Check Source Control before committing. For large source files, agree documented download instructions with the team and instructor rather than uploading them automatically.
 
 Please use these sources as our starting point:
 
@@ -217,7 +270,7 @@ Terminal equivalent: use the real filenames you changed, not these example filen
 
 ```bash
 git status
-git add src/prepare_pay_gap.py
+git add notebooks/01_prepare_pay_gap.ipynb
 git commit -m "Clean industry labels and check missing values"
 git push -u origin kate/database-design
 ```
@@ -261,7 +314,7 @@ After a task is merged, start the next task from an updated main using section A
 - Agree a small sample table and expected columns early so others can start without waiting for every file to be cleaned.
 - Prefer small pull requests covering one useful output.
 - Avoid two people editing the same notebook at the same time. Notebook conflicts are harder to review than ordinary Python files.
-- Save reusable logic in .py files and use notebooks to explain results.
+- Start in notebooks. If we later repeat the same code in several places, consider moving that part into a reusable .py file together.
 - Keep shared helper or configuration edits small and tell the owner before changing them.
 - Commit only relevant notebook outputs; do not accidentally include private data or huge outputs.
 
@@ -301,5 +354,6 @@ Please use your first small project task to check that the connection works; you
 - [Python environments in VS Code](https://code.visualstudio.com/docs/python/environments).
 - [Jupyter notebooks in VS Code](https://code.visualstudio.com/docs/datascience/jupyter-notebooks).
 - [Git Credential Manager](https://github.com/git-ecosystem/git-credential-manager).
+- [How .gitignore works](https://git-scm.com/docs/gitignore).
 
 I have set up the starting workspace. Let's use it to build our analysis and keep our source data, final notebook, report and presentation together.
