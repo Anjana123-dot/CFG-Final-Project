@@ -1,43 +1,25 @@
-# Shared project files stay in Git: .ipynb notebooks, code, CSV tables,
-# figures and final reports. Please adapt these rules if our needs change.
+# Files created locally while working on our CFG project.
+# Keep notebooks, ONS spreadsheets, clean CSVs, charts and reports in Git.
+# We can add rules later if we start using something else.
 
-# Python environments and generated cache files
+# Python packages installed on each person's laptop
 .venv/
-venv/
-env/
+
+# Automatic Python cache files
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.ruff_cache/
+*.pyc
 
-# Jupyter automatic checkpoints and local session files
+# Automatic backup folders created by Jupyter
 .ipynb_checkpoints/
-.jupyter/
-.ipython/
 
-# Local credentials (keep an example file if we need one)
-.env
-.env.*
-!.env.example
+# Personal VS Code settings (other shared VS Code files can still be added)
+.vscode/settings.json
 
-# Personal editor settings and operating-system files
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-Desktop.ini
-
-# Temporary files, including Office lock files
-*.tmp
-*.temp
-*.swp
-~$*
-tempCodeRunnerFile.py
-
-# Generated local DuckDB files; share the code that rebuilds them
+# Local DuckDB database and recovery file; keep the code that rebuilds them
 *.duckdb
 *.duckdb.wal
 
-# Optional local-only areas: do not put shared work here
-/data/local/
-/notebooks/scratch/
+# Hidden Mac/Windows folder files and temporary Word/Excel/PowerPoint locks
+.DS_Store
+Thumbs.db
+~$*
