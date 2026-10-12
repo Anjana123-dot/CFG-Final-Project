@@ -4,33 +4,32 @@
 
 **Team:** Kate, Priya, Samira, Momoko, Anjana, Dila and Angel.
 
-This private repository is our shared home for code, notebooks, SQL, figures and the final project files. Use the [shared tracker](https://docs.google.com/spreadsheets/d/1xGSxr4x75BDDbw83uYm72ZaaEZluWAcEe3N_gSla79Y/edit) for tasks and CFG activity logs. Record activities there once.
+I have set up this private repository so we can keep our code, notebooks, SQL, figures and final project files together. Please use the [shared tracker](https://docs.google.com/spreadsheets/d/1xGSxr4x75BDDbw83uYm72ZaaEZluWAcEe3N_gSla79Y/edit) for tasks and CFG activity logs. Record activities there once.
 
 ## Start here
 
-1. Kate invites the other six members to this repository.
-2. Each person accepts their invitation and installs Git, Python and VS Code.
-3. Each person clones this repository once and sets up their own Python environment.
-4. Work on a branch for your task, push it, and ask your buddy to review a pull request.
+1. Please send me your GitHub username so I can invite you to this repository.
+2. Accept your invitation, then install Git, Python and VS Code using the steps below.
+3. Clone this repository once and set up your own Python environment.
+4. Work on a branch for your task, push your changes, and ask your buddy to review a pull request.
 
-You do not need to work at the same time or use VS Code Live Share. Everyone has a local copy on their laptop; GitHub holds the shared version.
+We can work at different times. Please keep your own local copy on your laptop and use GitHub to share your changes; we do not need VS Code Live Share.
 
-## 1. Repository access: Kate does this once
+## 1. Get access to the repository
 
 The repository is **private**. Sending the URL alone does not grant access.
 
-1. Ask Priya, Samira, Momoko, Anjana, Dila and Angel for their GitHub usernames. Each person uses her own GitHub account.
-2. Open this repository in GitHub, then **Settings > Collaborators** (sometimes under **Collaborators and teams**).
-3. Choose **Add people**, search for the exact username, check that it is the right account, and send the invitation.
-4. Each person accepts the invitation while signed into that account. Check GitHub notifications or the invitation email.
-5. Open the repository link again. Seeing README.md means access is working.
-6. Add the instructor account specified by CFG before submission. The guidebook names **CFGer**; confirm this is still the account your instructor wants.
+1. Please send me your GitHub username. Use your own GitHub account.
+2. I will add you through **Settings > Collaborators > Add people** after checking your username.
+3. Accept the invitation while signed into that account. Check your GitHub notifications or the invitation email.
+4. Open the repository link again and check that you can see README.md.
+5. Before submission, let's confirm the instructor account and give it access. The guidebook names **CFGer**.
 
-Collaborator invitations have not been sent yet: the six GitHub usernames are still needed. Do not share passwords or access tokens.
+Please send only your username; do not share passwords or access tokens.
 
 Repository: https://github.com/Kate-Maksimcuka/CFG-Final-Project
 
-## 2. Install the tools: everyone does this once
+## 2. Install your tools once
 
 | Tool | Purpose | Official download |
 | --- | --- | --- |
@@ -38,7 +37,7 @@ Repository: https://github.com/Kate-Maksimcuka/CFG-Final-Project
 | Python | Runs the project code | https://www.python.org/downloads/ |
 | Visual Studio Code | Editor for Python, SQL and notebooks | https://code.visualstudio.com/download |
 
-Agree one Python minor version for the group before analysis starts; Python 3.12 is a sensible starting proposal. An existing compatible installation can be used. On Windows, select the installer option to add Python to PATH if offered. Restart VS Code after installing Git or Python.
+Let's agree one Python minor version before we start the analysis. I suggest Python 3.12 as a starting point. If you already have a compatible installation, you can use it. On Windows, select the installer option to add Python to PATH if offered. Restart VS Code after installing Git or Python.
 
 In VS Code, open **Extensions** from the left sidebar and install:
 
@@ -65,7 +64,7 @@ python3 --version
 
 A version number is the expected result. If a command is not found, install that tool and restart VS Code. These terminal commands are not Python code: do not paste them into a notebook cell.
 
-## 3. Clone the repository: everyone does this once
+## 3. Clone the repository once
 
 **Clone** means download a connected working copy, rather than a ZIP file.
 
@@ -92,9 +91,9 @@ cd CFG-Final-Project
 
 Then use **File > Open Folder** to open CFG-Final-Project in VS Code. The optional command `code .` also opens it if the VS Code command-line launcher is installed.
 
-**Do not create another GitHub repository or fork for routine team work.** Everyone clones this same repository. Clone once; use Pull to get later updates.
+**Please clone this same repository for our team work.** Do not create a separate repository or fork. Clone once, then use Pull to get later updates.
 
-## 4. Set your Git identity: everyone does this once
+## 4. Set your Git identity once
 
 In the VS Code terminal, inside CFG-Final-Project, replace the example name and email with your own details:
 
@@ -109,7 +108,7 @@ Use an email associated with your GitHub account, or copy your GitHub-provided n
 
 ## 5. Create your Python environment
 
-A virtual environment is this project's own package folder. Each laptop creates its own **.venv**; it is ignored by Git and must not be uploaded.
+A virtual environment is this project's own package folder. Please create your own **.venv** on your laptop using the commands below. Git ignores this folder; do not upload it.
 
 Run commands from the repository root: the folder containing requirements.txt.
 
@@ -158,11 +157,11 @@ python -c "import numpy, pandas, matplotlib, duckdb, openpyxl; print('Project en
 
 Expected output: **Project environment ready**. This checks installation only; it does not run the project analysis.
 
-The initial packages are deliberately unpinned. Once the team has verified a working shared setup, record the agreed Python version and freeze tested package versions for reproducibility before final submission. Avoid adding packages without a clear project need.
+I have added the starting packages without fixed version numbers. Once we have checked that our shared setup works, let's record the agreed Python version and freeze the tested package versions before final submission. Please add extra packages only if we need them for the project.
 
 ## 6. How we organise the project
 
-At creation, the repository contains README.md, requirements.txt and a Python .gitignore. Create the following folders when you first need them; Git tracks files, not empty folders.
+I have started the repository with README.md, requirements.txt and a Python .gitignore. Please create the following folders when you first need them; Git tracks files, not empty folders.
 
 ```text
 data/
@@ -175,17 +174,17 @@ figures/        Checked charts for the report and presentation
 reports/        Final report and presentation
 ```
 
-Use descriptive filenames, for example `notebooks/industry_trends.ipynb` or `src/prepare_pay_gap.py`. A single person should own edits to a particular notebook at a time. Develop separate notebooks/scripts, then agree how to assemble the final submission notebook.
+Use descriptive filenames, for example `notebooks/industry_trends.ipynb` or `src/prepare_pay_gap.py`. Please agree who is editing each notebook so only one person edits it at a time. Work in separate notebooks/scripts, then let's agree how to assemble our final submission notebook.
 
 Keep source URLs, downloaded editions and setup instructions with the project. Use relative file paths rather than laptop-specific paths such as C:\Users\YourName or /Users/yourname. Large data files can be supplied through documented download/access instructions instead of Git; agree this with the team and instructor. Do not commit credentials, .env files, personal environments or temporary database files.
 
-Suggested sources already discussed:
+Please use these sources as our starting point:
 
 - [ONS ASHE gender pay-gap tables](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/annualsurveyofhoursandearningsashegenderpaygaptables).
 - [ONS JOBS03 employee jobs by industry and sex](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/employeejobsbyindustryjobs03), for women's share of jobs.
 - [ONS JOBS02 workforce jobs by industry](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/workforcejobsbyindustryjobs02), alternative for the job-growth question using employee-job figures.
 
-Confirm the selected questions and second source in the tracker. These are starting proposals, not completed research findings.
+Let's confirm our selected questions and second source in the tracker before we build the analysis. Treat these sources as starting proposals.
 
 ## 7. Everyday workflow: one branch per task
 
@@ -203,7 +202,7 @@ git pull --ff-only origin main
 git switch -c kate/database-design
 ```
 
-Replace `kate/database-design` with your own lowercase name and task, for example `priya/pay-data-sample` or `anjana/industry-chart`. These examples do not assign anyone a role. Use a fresh branch name for each new task.
+Replace `kate/database-design` with your own lowercase name and task, for example `priya/pay-data-sample` or `anjana/industry-chart`. Choose the task name that matches your agreed role; these are examples only. Use a fresh branch name for each new task.
 
 ### B. Work, check and commit
 
@@ -232,11 +231,11 @@ Use your actual branch name in the last command. On later pushes from the same b
 3. Set **base: main** and **compare: your task branch**.
 4. Describe what changed, how you checked it, and any limitation or help needed. Add the tracker task ID if useful.
 5. Choose **Create pull request** and send the link to your buddy in the existing team chat.
-6. The buddy reviews the changed code and outputs. Make requested fixes on the same branch, commit and push again; the pull request updates.
-7. Once reviewed and conflict-free, an agreed team member merges it. Do not merge your own unreviewed work by habit.
+6. If you are the reviewer, check the changed code and outputs. If you are the author, make any agreed fixes on the same branch, then commit and push again; the pull request updates automatically.
+7. Agree who will merge the pull request once it has been reviewed and any conflicts are resolved. Please ask for review before merging your own work.
 8. Update the task status and output link in the tracker, then record your contribution in your CFG log.
 
-These are team working agreements; GitHub branch protection has not been configured to enforce them.
+Please follow this review process as our working agreement. Branch protection is not currently set up to enforce it automatically.
 
 ### D. Continue an unfinished task next time
 
@@ -282,15 +281,17 @@ After a task is merged, start the next task from an updated main using section A
 | Large file rejected | Remove the file from the pending commit with help; deleting the working file alone does not remove it from commit history. Use a documented data download instead. |
 | Merge conflict | Stop, ask your buddy, compare the conflicting changes, resolve them together and test. Keep your work; do not blindly accept all changes from one side. |
 
-## 10. Setup is complete when each person can...
+## 10. Check that your setup is complete
 
-- Open this private repository while signed into her own GitHub account.
+Please work through this checklist:
+
+- Open this private repository while signed into your own GitHub account.
 - Open the cloned project folder in VS Code.
 - Run the environment check successfully.
 - Create and publish a small task branch.
 - Open a pull request for a useful first contribution, such as a sample-data check or a setup clarification.
 
-No separate practice submission is required. The first real small task can double as the connection check.
+Please use your first small project task to check that the connection works; you do not need to create a separate practice submission.
 
 ## Official help
 
@@ -301,4 +302,4 @@ No separate practice submission is required. The first real small task can doubl
 - [Jupyter notebooks in VS Code](https://code.visualstudio.com/docs/datascience/jupyter-notebooks).
 - [Git Credential Manager](https://github.com/git-ecosystem/git-credential-manager).
 
-This repository is a starting workspace. Analysis, source data, final notebook, report and presentation still need to be produced by the team.
+I have set up the starting workspace. Let's use it to build our analysis and keep our source data, final notebook, report and presentation together.
