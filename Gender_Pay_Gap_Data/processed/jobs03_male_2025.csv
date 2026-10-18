@@ -1,0 +1,337 @@
+quarter,column_index,male_jobs_thousands,industry,sic_section,sic_division
+Mar 25,2,123,"Crop and animal production, hunting and related service activities",A,01
+Jun 25,2,127,"Crop and animal production, hunting and related service activities",A,01
+Sep 25,2,142,"Crop and animal production, hunting and related service activities",A,01
+Dec 25,2,117,"Crop and animal production, hunting and related service activities",A,01
+Mar 25,3,12,Forestry and logging,,02
+Jun 25,3,12,Forestry and logging,,02
+Sep 25,3,12,Forestry and logging,,02
+Dec 25,3,12,Forestry and logging,,02
+Mar 25,4,7,Fishing and aquaculture,,03
+Jun 25,4,7,Fishing and aquaculture,,03
+Sep 25,4,7,Fishing and aquaculture,,03
+Dec 25,4,7,Fishing and aquaculture,,03
+Mar 25,5,9,Mining of coal and lignite; Extraction of crude petrol/gas,B,05-06
+Jun 25,5,9,Mining of coal and lignite; Extraction of crude petrol/gas,B,05-06
+Sep 25,5,9,Mining of coal and lignite; Extraction of crude petrol/gas,B,05-06
+Dec 25,5,8,Mining of coal and lignite; Extraction of crude petrol/gas,B,05-06
+Mar 25,6,17,Mining of metal ores; Other mining and quarrying,,07-08
+Jun 25,6,17,Mining of metal ores; Other mining and quarrying,,07-08
+Sep 25,6,17,Mining of metal ores; Other mining and quarrying,,07-08
+Dec 25,6,18,Mining of metal ores; Other mining and quarrying,,07-08
+Mar 25,7,14,Mining support service activities,,09
+Jun 25,7,14,Mining support service activities,,09
+Sep 25,7,13,Mining support service activities,,09
+Dec 25,7,12,Mining support service activities,,09
+Mar 25,8,265,Manufacture of food products,C,10
+Jun 25,8,261,Manufacture of food products,C,10
+Sep 25,8,258,Manufacture of food products,C,10
+Dec 25,8,255,Manufacture of food products,C,10
+Mar 25,9,39,Manufacture of beverages and tobacco,,11-12
+Jun 25,9,39,Manufacture of beverages and tobacco,,11-12
+Sep 25,9,39,Manufacture of beverages and tobacco,,11-12
+Dec 25,9,38,Manufacture of beverages and tobacco,,11-12
+Mar 25,10,30,Manufacture of textiles,,13
+Jun 25,10,30,Manufacture of textiles,,13
+Sep 25,10,28,Manufacture of textiles,,13
+Dec 25,10,29,Manufacture of textiles,,13
+Mar 25,11,8,Manufacture of wearing apparel,,14
+Jun 25,11,8,Manufacture of wearing apparel,,14
+Sep 25,11,8,Manufacture of wearing apparel,,14
+Dec 25,11,7,Manufacture of wearing apparel,,14
+Mar 25,12,3,Manufacture of leather and related products,,15
+Jun 25,12,3,Manufacture of leather and related products,,15
+Sep 25,12,3,Manufacture of leather and related products,,15
+Dec 25,12,3,Manufacture of leather and related products,,15
+Mar 25,13,58,Manufacture of wood and wood and cork products,,16
+Jun 25,13,49,Manufacture of wood and wood and cork products,,16
+Sep 25,13,54,Manufacture of wood and wood and cork products,,16
+Dec 25,13,51,Manufacture of wood and wood and cork products,,16
+Mar 25,14,37,Manufacture of paper and paper products,,17
+Jun 25,14,38,Manufacture of paper and paper products,,17
+Sep 25,14,38,Manufacture of paper and paper products,,17
+Dec 25,14,36,Manufacture of paper and paper products,,17
+Mar 25,15,61,Printing and reproduction of recorded media,,18
+Jun 25,15,60,Printing and reproduction of recorded media,,18
+Sep 25,15,63,Printing and reproduction of recorded media,,18
+Dec 25,15,68,Printing and reproduction of recorded media,,18
+Mar 25,16,7,Manufacture of coke and refined petroleum products,,19
+Jun 25,16,7,Manufacture of coke and refined petroleum products,,19
+Sep 25,16,6,Manufacture of coke and refined petroleum products,,19
+Dec 25,16,6,Manufacture of coke and refined petroleum products,,19
+Mar 25,17,61,Manufacture of chemicals and chemical products,,20
+Jun 25,17,61,Manufacture of chemicals and chemical products,,20
+Sep 25,17,62,Manufacture of chemicals and chemical products,,20
+Dec 25,17,64,Manufacture of chemicals and chemical products,,20
+Mar 25,18,26,Manufacture of basic pharmaceutical products,,21
+Jun 25,18,27,Manufacture of basic pharmaceutical products,,21
+Sep 25,18,26,Manufacture of basic pharmaceutical products,,21
+Dec 25,18,28,Manufacture of basic pharmaceutical products,,21
+Mar 25,19,103,Manufacture of rubber and plastic products,,22
+Jun 25,19,103,Manufacture of rubber and plastic products,,22
+Sep 25,19,101,Manufacture of rubber and plastic products,,22
+Dec 25,19,98,Manufacture of rubber and plastic products,,22
+Mar 25,20,66,Manufacture of other non-metallic mineral products,,23
+Jun 25,20,67,Manufacture of other non-metallic mineral products,,23
+Sep 25,20,69,Manufacture of other non-metallic mineral products,,23
+Dec 25,20,65,Manufacture of other non-metallic mineral products,,23
+Mar 25,21,53,Manufacture of basic metals,,24
+Jun 25,21,52,Manufacture of basic metals,,24
+Sep 25,21,51,Manufacture of basic metals,,24
+Dec 25,21,50,Manufacture of basic metals,,24
+Mar 25,22,211,Manufacture of fabricated metal products,,25
+Jun 25,22,202,Manufacture of fabricated metal products,,25
+Sep 25,22,196,Manufacture of fabricated metal products,,25
+Dec 25,22,205,Manufacture of fabricated metal products,,25
+Mar 25,23,90,"Manufacture of computer, electronic & optical products",,26
+Jun 25,23,89,"Manufacture of computer, electronic & optical products",,26
+Sep 25,23,89,"Manufacture of computer, electronic & optical products",,26
+Dec 25,23,90,"Manufacture of computer, electronic & optical products",,26
+Mar 25,24,59,Manufacture of electrical equipment,,27
+Jun 25,24,60,Manufacture of electrical equipment,,27
+Sep 25,24,60,Manufacture of electrical equipment,,27
+Dec 25,24,57,Manufacture of electrical equipment,,27
+Mar 25,25,128,Manufacture of machinery and equipment n.e.c.,,28
+Jun 25,25,130,Manufacture of machinery and equipment n.e.c.,,28
+Sep 25,25,131,Manufacture of machinery and equipment n.e.c.,,28
+Dec 25,25,128,Manufacture of machinery and equipment n.e.c.,,28
+Mar 25,26,119,"Manufacture of motor vehicles, trailers and semi-trailers",,29
+Jun 25,26,120,"Manufacture of motor vehicles, trailers and semi-trailers",,29
+Sep 25,26,117,"Manufacture of motor vehicles, trailers and semi-trailers",,29
+Dec 25,26,116,"Manufacture of motor vehicles, trailers and semi-trailers",,29
+Mar 25,27,109,Manufacture of other transport equipment,,30
+Jun 25,27,107,Manufacture of other transport equipment,,30
+Sep 25,27,110,Manufacture of other transport equipment,,30
+Dec 25,27,110,Manufacture of other transport equipment,,30
+Mar 25,28,55,Manufacture of furniture,,31
+Jun 25,28,55,Manufacture of furniture,,31
+Sep 25,28,54,Manufacture of furniture,,31
+Dec 25,28,49,Manufacture of furniture,,31
+Mar 25,29,61,Other manufacturing,,32
+Jun 25,29,58,Other manufacturing,,32
+Sep 25,29,60,Other manufacturing,,32
+Dec 25,29,58,Other manufacturing,,32
+Mar 25,30,106,Repair and installation of machinery and equipment,,33
+Jun 25,30,103,Repair and installation of machinery and equipment,,33
+Sep 25,30,102,Repair and installation of machinery and equipment,,33
+Dec 25,30,100,Repair and installation of machinery and equipment,,33
+Mar 25,31,96,"Electricity, gas, steam and air conditioning supply",D,35
+Jun 25,31,95,"Electricity, gas, steam and air conditioning supply",D,35
+Sep 25,31,94,"Electricity, gas, steam and air conditioning supply",D,35
+Dec 25,31,90,"Electricity, gas, steam and air conditioning supply",D,35
+Mar 25,32,38,"Water collection, treatment and supply",E,36
+Jun 25,32,38,"Water collection, treatment and supply",E,36
+Sep 25,32,38,"Water collection, treatment and supply",E,36
+Dec 25,32,38,"Water collection, treatment and supply",E,36
+Mar 25,33,21,Sewerage,,37
+Jun 25,33,22,Sewerage,,37
+Sep 25,33,21,Sewerage,,37
+Dec 25,33,20,Sewerage,,37
+Mar 25,34,113,"Waste collection, treatment and disposal; Remediation",,38-39
+Jun 25,34,109,"Waste collection, treatment and disposal; Remediation",,38-39
+Sep 25,34,109,"Waste collection, treatment and disposal; Remediation",,38-39
+Dec 25,34,110,"Waste collection, treatment and disposal; Remediation",,38-39
+Mar 25,35,395,Construction of buildings,F,41
+Jun 25,35,387,Construction of buildings,F,41
+Sep 25,35,387,Construction of buildings,F,41
+Dec 25,35,396,Construction of buildings,F,41
+Mar 25,36,154,Civil engineering,,42
+Jun 25,36,152,Civil engineering,,42
+Sep 25,36,153,Civil engineering,,42
+Dec 25,36,150,Civil engineering,,42
+Mar 25,37,719,Specialised construction activities,,43
+Jun 25,37,715,Specialised construction activities,,43
+Sep 25,37,710,Specialised construction activities,,43
+Dec 25,37,720,Specialised construction activities,,43
+Mar 25,38,457,Wholesale and retail trade and repair of motor vehicles and motorcycles,G,45
+Jun 25,38,467,Wholesale and retail trade and repair of motor vehicles and motorcycles,G,45
+Sep 25,38,472,Wholesale and retail trade and repair of motor vehicles and motorcycles,G,45
+Dec 25,38,484,Wholesale and retail trade and repair of motor vehicles and motorcycles,G,45
+Mar 25,39,768,"Wholesale trade, except of motor vehicles and motorcycles",,46
+Jun 25,39,756,"Wholesale trade, except of motor vehicles and motorcycles",,46
+Sep 25,39,753,"Wholesale trade, except of motor vehicles and motorcycles",,46
+Dec 25,39,756,"Wholesale trade, except of motor vehicles and motorcycles",,46
+Mar 25,40,1158,"Retail trade, except of motor vehicles and motorcycles",,47
+Jun 25,40,1150,"Retail trade, except of motor vehicles and motorcycles",,47
+Sep 25,40,1143,"Retail trade, except of motor vehicles and motorcycles",,47
+Dec 25,40,1181,"Retail trade, except of motor vehicles and motorcycles",,47
+Mar 25,41,438,Land transport and transport via pipelines,H,49
+Jun 25,41,425,Land transport and transport via pipelines,H,49
+Sep 25,41,424,Land transport and transport via pipelines,H,49
+Dec 25,41,408,Land transport and transport via pipelines,H,49
+Mar 25,42,9,Water transport,,50
+Jun 25,42,9,Water transport,,50
+Sep 25,42,9,Water transport,,50
+Dec 25,42,9,Water transport,,50
+Mar 25,43,40,Air transport,,51
+Jun 25,43,42,Air transport,,51
+Sep 25,43,43,Air transport,,51
+Dec 25,43,40,Air transport,,51
+Mar 25,44,502,Warehousing and support activities for transportation,,52
+Jun 25,44,510,Warehousing and support activities for transportation,,52
+Sep 25,44,519,Warehousing and support activities for transportation,,52
+Dec 25,44,542,Warehousing and support activities for transportation,,52
+Mar 25,45,193,Postal and courier services,,53
+Jun 25,45,190,Postal and courier services,,53
+Sep 25,45,185,Postal and courier services,,53
+Dec 25,45,188,Postal and courier services,,53
+Mar 25,46,209,Accommodation,I,55
+Jun 25,46,216,Accommodation,I,55
+Sep 25,46,204,Accommodation,I,55
+Dec 25,46,193,Accommodation,I,55
+Mar 25,47,946,Food and beverage service activities,,56
+Jun 25,47,958,Food and beverage service activities,,56
+Sep 25,47,963,Food and beverage service activities,,56
+Dec 25,47,985,Food and beverage service activities,,56
+Mar 25,48,60,Publishing activities,J,58
+Jun 25,48,59,Publishing activities,J,58
+Sep 25,48,58,Publishing activities,J,58
+Dec 25,48,56,Publishing activities,J,58
+Mar 25,49,70,"Motion picture, video and television; sound and music recording",,59
+Jun 25,49,70,"Motion picture, video and television; sound and music recording",,59
+Sep 25,49,77,"Motion picture, video and television; sound and music recording",,59
+Dec 25,49,78,"Motion picture, video and television; sound and music recording",,59
+Mar 25,50,25,Programming and broadcasting activities,,60
+Jun 25,50,26,Programming and broadcasting activities,,60
+Sep 25,50,25,Programming and broadcasting activities,,60
+Dec 25,50,25,Programming and broadcasting activities,,60
+Mar 25,51,121,Telecommunications,,61
+Jun 25,51,116,Telecommunications,,61
+Sep 25,51,111,Telecommunications,,61
+Dec 25,51,108,Telecommunications,,61
+Mar 25,52,608,"Computer programming, consultancy and related services",,62
+Jun 25,52,608,"Computer programming, consultancy and related services",,62
+Sep 25,52,604,"Computer programming, consultancy and related services",,62
+Dec 25,52,574,"Computer programming, consultancy and related services",,62
+Mar 25,53,56,Information service activities,,63
+Jun 25,53,55,Information service activities,,63
+Sep 25,53,55,Information service activities,,63
+Dec 25,53,61,Information service activities,,63
+Mar 25,54,265,"Financial service activities,except insurance and pension funding",K,64
+Jun 25,54,263,"Financial service activities,except insurance and pension funding",K,64
+Sep 25,54,256,"Financial service activities,except insurance and pension funding",K,64
+Dec 25,54,253,"Financial service activities,except insurance and pension funding",K,64
+Mar 25,55,51,"Insurance, reinsurance and pension funding",,65
+Jun 25,55,52,"Insurance, reinsurance and pension funding",,65
+Sep 25,55,60,"Insurance, reinsurance and pension funding",,65
+Dec 25,55,61,"Insurance, reinsurance and pension funding",,65
+Mar 25,56,251,Activities auxilliary to financial services and insurance activities,,66
+Jun 25,56,243,Activities auxilliary to financial services and insurance activities,,66
+Sep 25,56,228,Activities auxilliary to financial services and insurance activities,,66
+Dec 25,56,226,Activities auxilliary to financial services and insurance activities,,66
+Mar 25,57,302,Real estate activities,L,68
+Jun 25,57,292,Real estate activities,L,68
+Sep 25,57,301,Real estate activities,L,68
+Dec 25,57,296,Real estate activities,L,68
+Mar 25,58,335,Legal and accounting  activities,M,69
+Jun 25,58,347,Legal and accounting  activities,M,69
+Sep 25,58,345,Legal and accounting  activities,M,69
+Dec 25,58,343,Legal and accounting  activities,M,69
+Mar 25,59,489,Activities of head offices; management consultancy,,70
+Jun 25,59,504,Activities of head offices; management consultancy,,70
+Sep 25,59,511,Activities of head offices; management consultancy,,70
+Dec 25,59,504,Activities of head offices; management consultancy,,70
+Mar 25,60,394,Architectural and engineering activities; technical testing & analysis,,71
+Jun 25,60,391,Architectural and engineering activities; technical testing & analysis,,71
+Sep 25,60,386,Architectural and engineering activities; technical testing & analysis,,71
+Dec 25,60,406,Architectural and engineering activities; technical testing & analysis,,71
+Mar 25,61,95,Scientific research and development,,72
+Jun 25,61,92,Scientific research and development,,72
+Sep 25,61,98,Scientific research and development,,72
+Dec 25,61,91,Scientific research and development,,72
+Mar 25,62,95,Advertising and market research,,73
+Jun 25,62,97,Advertising and market research,,73
+Sep 25,62,94,Advertising and market research,,73
+Dec 25,62,90,Advertising and market research,,73
+Mar 25,63,111,"Other professional, scientific and technical activities",,74
+Jun 25,63,110,"Other professional, scientific and technical activities",,74
+Sep 25,63,117,"Other professional, scientific and technical activities",,74
+Dec 25,63,119,"Other professional, scientific and technical activities",,74
+Mar 25,64,13,Veterinary activities,,75
+Jun 25,64,13,Veterinary activities,,75
+Sep 25,64,13,Veterinary activities,,75
+Dec 25,64,11,Veterinary activities,,75
+Mar 25,65,118,Rental and leasing activities,N,77
+Jun 25,65,121,Rental and leasing activities,N,77
+Sep 25,65,119,Rental and leasing activities,N,77
+Dec 25,65,113,Rental and leasing activities,N,77
+Mar 25,66,513,Employment activities,,78
+Jun 25,66,497,Employment activities,,78
+Sep 25,66,489,Employment activities,,78
+Dec 25,66,523,Employment activities,,78
+Mar 25,67,35,"Travel agency, tour operator, reservation services and related activities",,79
+Jun 25,67,33,"Travel agency, tour operator, reservation services and related activities",,79
+Sep 25,67,34,"Travel agency, tour operator, reservation services and related activities",,79
+Dec 25,67,31,"Travel agency, tour operator, reservation services and related activities",,79
+Mar 25,68,191,Security and investigation activities,,80
+Jun 25,68,196,Security and investigation activities,,80
+Sep 25,68,196,Security and investigation activities,,80
+Dec 25,68,189,Security and investigation activities,,80
+Mar 25,69,355,Services to buildings and landscape activities,,81
+Jun 25,69,359,Services to buildings and landscape activities,,81
+Sep 25,69,361,Services to buildings and landscape activities,,81
+Dec 25,69,366,Services to buildings and landscape activities,,81
+Mar 25,70,290,"Office administrative, office support and other business support activities",,82
+Jun 25,70,281,"Office administrative, office support and other business support activities",,82
+Sep 25,70,271,"Office administrative, office support and other business support activities",,82
+Dec 25,70,275,"Office administrative, office support and other business support activities",,82
+Mar 25,71,656,Public administration and defence; compulsory social security1,O,84
+Jun 25,71,657,Public administration and defence; compulsory social security1,O,84
+Sep 25,71,659,Public administration and defence; compulsory social security1,O,84
+Dec 25,71,662,Public administration and defence; compulsory social security1,O,84
+Mar 25,72,802,Education,P,85
+Jun 25,72,797,Education,P,85
+Sep 25,72,784,Education,P,85
+Dec 25,72,787,Education,P,85
+Mar 25,73,679,Human health activities,Q,86
+Jun 25,73,680,Human health activities,Q,86
+Sep 25,73,685,Human health activities,Q,86
+Dec 25,73,677,Human health activities,Q,86
+Mar 25,74,188,Residential care activities,,87
+Jun 25,74,188,Residential care activities,,87
+Sep 25,74,184,Residential care activities,,87
+Dec 25,74,196,Residential care activities,,87
+Mar 25,75,251,Social work activities without accommodation,,88
+Jun 25,75,198,Social work activities without accommodation,,88
+Sep 25,75,190,Social work activities without accommodation,,88
+Dec 25,75,193,Social work activities without accommodation,,88
+Mar 25,76,47,"Creative, arts and entertainment activities",R,90
+Jun 25,76,50,"Creative, arts and entertainment activities",R,90
+Sep 25,76,48,"Creative, arts and entertainment activities",R,90
+Dec 25,76,48,"Creative, arts and entertainment activities",R,90
+Mar 25,77,44,"Libraries, archives, museums and other cultural activities",,91
+Jun 25,77,44,"Libraries, archives, museums and other cultural activities",,91
+Sep 25,77,45,"Libraries, archives, museums and other cultural activities",,91
+Dec 25,77,46,"Libraries, archives, museums and other cultural activities",,91
+Mar 25,78,37,Gambling and betting activities,,92
+Jun 25,78,38,Gambling and betting activities,,92
+Sep 25,78,39,Gambling and betting activities,,92
+Dec 25,78,37,Gambling and betting activities,,92
+Mar 25,79,259,Sports activities and amusement and recreation activities,,93
+Jun 25,79,259,Sports activities and amusement and recreation activities,,93
+Sep 25,79,267,Sports activities and amusement and recreation activities,,93
+Dec 25,79,264,Sports activities and amusement and recreation activities,,93
+Mar 25,80,92,Activities of membership organisations,S,94
+Jun 25,80,87,Activities of membership organisations,S,94
+Sep 25,80,81,Activities of membership organisations,S,94
+Dec 25,80,79,Activities of membership organisations,S,94
+Mar 25,81,37,Repair of computers and personal and household goods,,95
+Jun 25,81,40,Repair of computers and personal and household goods,,95
+Sep 25,81,40,Repair of computers and personal and household goods,,95
+Dec 25,81,37,Repair of computers and personal and household goods,,95
+Mar 25,82,120,Other personal service activities,,96
+Jun 25,82,129,Other personal service activities,,96
+Sep 25,82,128,Other personal service activities,,96
+Dec 25,82,127,Other personal service activities,,96
+Mar 25,83,6,Private households2,T,97-98
+Jun 25,83,5,Private households2,T,97-98
+Sep 25,83,10,Private households2,T,97-98
+Dec 25,83,7,Private households2,T,97-98
+Mar 25,84,12784,Services,G-T,
+Jun 25,84,12721,Services,G-T,
+Sep 25,84,12683,Services,G-T,
+Dec 25,84,12746,Services,G-T,
+Mar 25,85,16258,Total Industries,A-T,
+Jun 25,85,16154,Total Industries,A-T,
+Sep 25,85,16118,Total Industries,A-T,
+Dec 25,85,16156,Total Industries,A-T,
