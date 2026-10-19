@@ -1,89 +1,89 @@
-ashe_industry,industry_code,median_pay_gap_pct,mean_pay_gap_pct,sic_code,jobs03_industry,avg_women_jobs_share_pct,quarters_available
-"Crop and animal production, hunting and related service activities ",1,3.5,1.0,01,"Crop and animal production, hunting and related service activities",32.455637012732055,4.0
-Forestry and logging ,2,2.4,1.8,02,Forestry and logging,25.0,4.0
-Fishing and aquaculture ,3,,16.7,03,Fishing and aquaculture,22.22222222222222,4.0
-Mining of coal and lignite ,5,,,05,,,
-Extraction of crude petroleum and natural gas ,6,,,06,,,
-Mining of metal ores ,7,,,07,,,
-Other mining and quarrying ,8,12.6,10.1,08,,,
-Mining support service activities ,9,30.5,31.1,09,Mining support service activities,17.08245798319328,4.0
-Manufacture of food products ,10,8.4,6.6,10,Manufacture of food products,36.64621137069395,4.0
-Manufacture of beverages ,11,-7.1,-12.1,11,,,
-Manufacture of tobacco products ,12,,,12,,,
-Manufacture of textiles ,13,9.5,11.5,13,Manufacture of textiles,36.323976230808526,4.0
-Manufacture of wearing apparel ,14,8.0,13.1,14,Manufacture of wearing apparel,59.751461988304094,4.0
-Manufacture of leather and related products ,15,2.1,9.4,15,Manufacture of leather and related products,50.0,4.0
-"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials ",16,8.3,3.1,16,Manufacture of wood and wood and cork products,13.853156260138944,4.0
-Manufacture of paper and paper products ,17,11.3,-13.3,17,Manufacture of paper and paper products,22.804720292372263,4.0
-Printing and reproduction of recorded media ,18,13.2,8.3,18,Printing and reproduction of recorded media,33.61065512157745,4.0
-Manufacture of coke and refined petroleum products ,19,29.4,30.3,19,Manufacture of coke and refined petroleum products,20.932539682539684,4.0
-Manufacture of chemicals and chemical products ,20,13.0,8.7,20,Manufacture of chemicals and chemical products,31.87304241652068,4.0
-Manufacture of basic pharmaceutical products and pharmaceutical preparations ,21,13.4,10.1,21,Manufacture of basic pharmaceutical products,41.85386473429952,4.0
-Manufacture of rubber and plastic products ,22,15.0,12.1,22,Manufacture of rubber and plastic products,24.13045519204096,4.0
-Manufacture of other non-metallic mineral products ,23,13.3,5.1,23,Manufacture of other non-metallic mineral products,17.854984753830134,4.0
-Manufacture of basic metals ,24,-22.5,-19.9,24,Manufacture of basic metals,16.607069409819275,4.0
-"Manufacture of fabricated metal products, except machinery and equipment ",25,11.8,7.2,25,Manufacture of fabricated metal products,18.68446811141467,4.0
-"Manufacture of computer, electronic and optical products ",26,23.6,18.8,26,"Manufacture of computer, electronic & optical products",26.181360789017727,4.0
-Manufacture of electrical equipment ,27,22.4,13.0,27,Manufacture of electrical equipment,26.707903377110696,4.0
-Manufacture of machinery and equipment n.e.c. ,28,17.3,17.8,28,Manufacture of machinery and equipment n.e.c.,18.579526844498133,4.0
-"Manufacture of motor vehicles, trailers and semi-trailers ",29,2.7,4.2,29,"Manufacture of motor vehicles, trailers and semi-trailers",15.413064795872572,4.0
-Manufacture of other transport equipment ,30,8.7,6.8,30,Manufacture of other transport equipment,21.43810229919905,4.0
-Manufacture of furniture ,31,-0.3,-6.7,31,Manufacture of furniture,24.987148634408907,4.0
-Other manufacturing ,32,18.9,16.2,32,Other manufacturing,36.618394746379806,4.0
-Repair and installation of machinery and equipment ,33,23.3,19.9,33,Repair and installation of machinery and equipment,18.923906349628453,4.0
-"Electricity, gas, steam and air conditioning supply ",35,12.1,11.5,35,"Electricity, gas, steam and air conditioning supply",30.04043800982925,4.0
-"Water collection, treatment and supply ",36,2.9,-6.5,36,"Water collection, treatment and supply",30.909090909090907,4.0
-Sewerage ,37,-20.0,-21.4,37,Sewerage,26.29469987228608,4.0
-"Waste collection, treatment and disposal activities; materials recovery ",38,0.3,-1.6,38,,,
-Remediation activities and other waste management services ,39,,-12.9,39,,,
-Construction of buildings ,41,22.2,14.1,41,Construction of buildings,27.1074286310772,4.0
-Civil engineering ,42,19.0,14.5,42,Civil engineering,21.923117182249705,4.0
-Specialised construction activities ,43,16.5,11.5,43,Specialised construction activities,19.77484481526624,4.0
-Wholesale and retail trade and repair of motor vehicles and motorcycles ,45,9.3,9.2,45,Wholesale and retail trade and repair of motor vehicles and motorcycles,20.678825289492437,4.0
-"Wholesale trade, except of motor vehicles and motorcycles ",46,2.1,3.5,46,"Wholesale trade, except of motor vehicles and motorcycles",33.95023246759752,4.0
-"Retail trade, except of motor vehicles and motorcycles ",47,6.3,12.6,47,"Retail trade, except of motor vehicles and motorcycles",56.03128826847632,4.0
-Land transport and transport via pipelines ,49,6.2,4.4,49,Land transport and transport via pipelines,22.00766416993148,4.0
-Water transport ,50,,21.3,50,Water transport,40.0,4.0
-Air transport ,51,20.1,42.7,51,Air transport,52.59106849223129,4.0
-Warehousing and support activities for transportation ,52,5.3,8.4,52,Warehousing and support activities for transportation,31.780564364028837,4.0
-Postal and courier activities ,53,2.5,2.3,53,Postal and courier services,22.38192735114886,4.0
-Accommodation ,55,3.8,7.5,55,Accommodation,55.71211116517668,4.0
-Food and beverage service activities ,56,2.0,3.9,56,Food and beverage service activities,51.83839489565485,4.0
-Publishing activities ,58,17.3,11.2,58,Publishing activities,49.85016496421802,4.0
-"Motion picture, video and television programme production, sound recording and music publishing activities ",59,-8.2,8.1,59,"Motion picture, video and television; sound and music recording",43.52132566334991,4.0
-Programming and broadcasting activities ,60,-4.4,0.5,60,Programming and broadcasting activities,41.95295983086681,4.0
-Telecommunications ,61,9.9,6.3,61,Telecommunications,29.08463839326725,4.0
-"Computer programming, consultancy and related activities ",62,18.0,12.4,62,"Computer programming, consultancy and related services",31.391907851687986,4.0
-Information service activities ,63,13.0,13.4,63,Information service activities,41.05171743949539,4.0
-"Financial service activities, except insurance and pension funding ",64,31.6,25.3,64,"Financial service activities,except insurance and pension funding",48.30852169605888,4.0
-"Insurance, reinsurance and pension funding, except compulsory social security ",65,14.5,20.2,65,"Insurance, reinsurance and pension funding",50.0,4.0
-Activities auxiliary to financial services and insurance activities ,66,28.2,34.2,66,Activities auxilliary to financial services and insurance activities,46.5137325691377,4.0
-Real estate activities ,68,11.7,14.2,68,Real estate activities,52.814888295073374,4.0
-Legal and accounting activities ,69,21.6,20.9,69,Legal and accounting  activities,57.146935459181904,4.0
-Activities of head offices; management consultancy activities ,70,18.2,15.9,70,Activities of head offices; management consultancy,47.02146779859761,4.0
-Architectural and engineering activities; technical testing and analysis ,71,15.6,16.1,71,Architectural and engineering activities; technical testing & analysis,31.40942100764348,4.0
-Scientific research and development ,72,15.0,12.6,72,Scientific research and development,46.51998871853371,4.0
-Advertising and market research ,73,24.5,23.0,73,Advertising and market research,50.8506176786246,4.0
-"Other professional, scientific and technical activities ",74,20.7,15.0,74,"Other professional, scientific and technical activities",45.79812415693127,4.0
-Veterinary activities ,75,,28.2,75,Veterinary activities,84.9511803829073,4.0
-Rental and leasing activities ,77,4.9,1.0,77,Rental and leasing activities,26.868159787367105,4.0
-Employment activities ,78,-3.8,8.3,78,Employment activities,43.84271711405728,4.0
-"Travel agency, tour operator and other reservation service and related activities ",79,15.5,24.2,79,"Travel agency, tour operator, reservation services and related activities",61.90973777180674,4.0
-Security and investigation activities ,80,0.6,4.9,80,Security and investigation activities,22.819287596730703,4.0
-Services to buildings and landscape activities ,81,9.0,12.5,81,Services to buildings and landscape activities,51.46586730455501,4.0
-"Office administrative, office support and other business support activities ",82,20.4,19.4,82,"Office administrative, office support and other business support activities",46.08754475434228,4.0
-Public administration and defence; compulsory social security ,84,8.5,4.0,84,Public administration and defence; compulsory social security1,57.543507568105085,4.0
-Education ,85,17.0,12.1,85,Education,71.64356184312192,4.0
-Human health activities ,86,14.4,22.1,86,Human health activities,76.64965460293496,4.0
-Residential care activities ,87,2.0,6.0,87,Residential care activities,77.04440434014339,4.0
-Social work activities without accommodation ,88,7.6,12.1,88,Social work activities without accommodation,77.9116825672721,4.0
-"Creative, arts and entertainment activities ",90,6.2,13.4,90,"Creative, arts and entertainment activities",55.81678209368255,4.0
-"Libraries, archives, museums and other cultural activities ",91,2.9,7.8,91,"Libraries, archives, museums and other cultural activities",62.31834295597551,4.0
-Gambling and betting activities ,92,6.3,20.0,92,Gambling and betting activities,47.56837194337194,4.0
-Sports activities and amusement and recreation activities ,93,5.5,33.5,93,Sports activities and amusement and recreation activities,48.19258108569862,4.0
-Activities of membership organisations ,94,11.5,4.2,94,Activities of membership organisations,62.14996544212296,4.0
-Repair of computers and personal and household goods ,95,26.6,18.0,95,Repair of computers and personal and household goods,27.33333333333333,4.0
-Other personal service activities ,96,9.7,12.6,96,Other personal service activities,64.84931602434162,4.0
-Activities of households as employers of domestic personnel ,97,-4.2,-1.0,97,,,
-Undifferentiated goods- and services-producing activities of private households for own use ,98,,,98,,,
-Activities of extraterritorial organisations and bodies ,99,6.9,1.9,99,,,
+ashe_industry,industry_code,median_pay_gap_pct,mean_pay_gap_pct,sic_code,avg_women_jobs_share_pct,quarters_available
+"Crop and animal production, hunting and related service activities ",01,3.5,1.0,01,32.455637012732055,4.0
+Forestry and logging ,02,2.4,1.8,02,25.0,4.0
+Fishing and aquaculture ,03,,16.7,03,22.22222222222222,4.0
+Mining of coal and lignite ,05,,,05,,
+Extraction of crude petroleum and natural gas ,06,,,06,,
+Mining of metal ores ,07,,,07,,
+Other mining and quarrying ,08,12.6,10.1,08,,
+Mining support service activities ,09,30.5,31.1,09,17.08245798319328,4.0
+Manufacture of food products ,10,8.4,6.6,10,36.64621137069395,4.0
+Manufacture of beverages ,11,-7.1,-12.1,11,,
+Manufacture of tobacco products ,12,,,12,,
+Manufacture of textiles ,13,9.5,11.5,13,36.323976230808526,4.0
+Manufacture of wearing apparel ,14,8.0,13.1,14,59.751461988304094,4.0
+Manufacture of leather and related products ,15,2.1,9.4,15,50.0,4.0
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials ",16,8.3,3.1,16,13.853156260138944,4.0
+Manufacture of paper and paper products ,17,11.3,-13.3,17,22.804720292372263,4.0
+Printing and reproduction of recorded media ,18,13.2,8.3,18,33.61065512157745,4.0
+Manufacture of coke and refined petroleum products ,19,29.4,30.3,19,20.932539682539684,4.0
+Manufacture of chemicals and chemical products ,20,13.0,8.7,20,31.87304241652068,4.0
+Manufacture of basic pharmaceutical products and pharmaceutical preparations ,21,13.4,10.1,21,41.85386473429952,4.0
+Manufacture of rubber and plastic products ,22,15.0,12.1,22,24.13045519204096,4.0
+Manufacture of other non-metallic mineral products ,23,13.3,5.1,23,17.854984753830134,4.0
+Manufacture of basic metals ,24,-22.5,-19.9,24,16.607069409819275,4.0
+"Manufacture of fabricated metal products, except machinery and equipment ",25,11.8,7.2,25,18.68446811141467,4.0
+"Manufacture of computer, electronic and optical products ",26,23.6,18.8,26,26.181360789017727,4.0
+Manufacture of electrical equipment ,27,22.4,13.0,27,26.707903377110696,4.0
+Manufacture of machinery and equipment n.e.c. ,28,17.3,17.8,28,18.579526844498133,4.0
+"Manufacture of motor vehicles, trailers and semi-trailers ",29,2.7,4.2,29,15.413064795872572,4.0
+Manufacture of other transport equipment ,30,8.7,6.8,30,21.43810229919905,4.0
+Manufacture of furniture ,31,-0.3,-6.7,31,24.987148634408907,4.0
+Other manufacturing ,32,18.9,16.2,32,36.618394746379806,4.0
+Repair and installation of machinery and equipment ,33,23.3,19.9,33,18.923906349628453,4.0
+"Electricity, gas, steam and air conditioning supply ",35,12.1,11.5,35,30.04043800982925,4.0
+"Water collection, treatment and supply ",36,2.9,-6.5,36,30.909090909090907,4.0
+Sewerage ,37,-20.0,-21.4,37,26.29469987228608,4.0
+"Waste collection, treatment and disposal activities; materials recovery ",38,0.3,-1.6,38,,
+Remediation activities and other waste management services ,39,,-12.9,39,,
+Construction of buildings ,41,22.2,14.1,41,27.1074286310772,4.0
+Civil engineering ,42,19.0,14.5,42,21.923117182249705,4.0
+Specialised construction activities ,43,16.5,11.5,43,19.77484481526624,4.0
+Wholesale and retail trade and repair of motor vehicles and motorcycles ,45,9.3,9.2,45,20.678825289492437,4.0
+"Wholesale trade, except of motor vehicles and motorcycles ",46,2.1,3.5,46,33.95023246759752,4.0
+"Retail trade, except of motor vehicles and motorcycles ",47,6.3,12.6,47,56.03128826847632,4.0
+Land transport and transport via pipelines ,49,6.2,4.4,49,22.00766416993148,4.0
+Water transport ,50,,21.3,50,40.0,4.0
+Air transport ,51,20.1,42.7,51,52.59106849223129,4.0
+Warehousing and support activities for transportation ,52,5.3,8.4,52,31.780564364028837,4.0
+Postal and courier activities ,53,2.5,2.3,53,22.38192735114886,4.0
+Accommodation ,55,3.8,7.5,55,55.71211116517668,4.0
+Food and beverage service activities ,56,2.0,3.9,56,51.83839489565485,4.0
+Publishing activities ,58,17.3,11.2,58,49.85016496421802,4.0
+"Motion picture, video and television programme production, sound recording and music publishing activities ",59,-8.2,8.1,59,43.52132566334991,4.0
+Programming and broadcasting activities ,60,-4.4,0.5,60,41.95295983086681,4.0
+Telecommunications ,61,9.9,6.3,61,29.08463839326725,4.0
+"Computer programming, consultancy and related activities ",62,18.0,12.4,62,31.391907851687986,4.0
+Information service activities ,63,13.0,13.4,63,41.05171743949539,4.0
+"Financial service activities, except insurance and pension funding ",64,31.6,25.3,64,48.30852169605888,4.0
+"Insurance, reinsurance and pension funding, except compulsory social security ",65,14.5,20.2,65,50.0,4.0
+Activities auxiliary to financial services and insurance activities ,66,28.2,34.2,66,46.5137325691377,4.0
+Real estate activities ,68,11.7,14.2,68,52.814888295073374,4.0
+Legal and accounting activities ,69,21.6,20.9,69,57.146935459181904,4.0
+Activities of head offices; management consultancy activities ,70,18.2,15.9,70,47.02146779859761,4.0
+Architectural and engineering activities; technical testing and analysis ,71,15.6,16.1,71,31.40942100764348,4.0
+Scientific research and development ,72,15.0,12.6,72,46.51998871853371,4.0
+Advertising and market research ,73,24.5,23.0,73,50.8506176786246,4.0
+"Other professional, scientific and technical activities ",74,20.7,15.0,74,45.79812415693127,4.0
+Veterinary activities ,75,,28.2,75,84.9511803829073,4.0
+Rental and leasing activities ,77,4.9,1.0,77,26.868159787367105,4.0
+Employment activities ,78,-3.8,8.3,78,43.84271711405728,4.0
+"Travel agency, tour operator and other reservation service and related activities ",79,15.5,24.2,79,61.90973777180674,4.0
+Security and investigation activities ,80,0.6,4.9,80,22.819287596730703,4.0
+Services to buildings and landscape activities ,81,9.0,12.5,81,51.46586730455501,4.0
+"Office administrative, office support and other business support activities ",82,20.4,19.4,82,46.08754475434228,4.0
+Public administration and defence; compulsory social security ,84,8.5,4.0,84,57.543507568105085,4.0
+Education ,85,17.0,12.1,85,71.64356184312192,4.0
+Human health activities ,86,14.4,22.1,86,76.64965460293496,4.0
+Residential care activities ,87,2.0,6.0,87,77.04440434014339,4.0
+Social work activities without accommodation ,88,7.6,12.1,88,77.9116825672721,4.0
+"Creative, arts and entertainment activities ",90,6.2,13.4,90,55.81678209368255,4.0
+"Libraries, archives, museums and other cultural activities ",91,2.9,7.8,91,62.31834295597551,4.0
+Gambling and betting activities ,92,6.3,20.0,92,47.56837194337194,4.0
+Sports activities and amusement and recreation activities ,93,5.5,33.5,93,48.19258108569862,4.0
+Activities of membership organisations ,94,11.5,4.2,94,62.14996544212296,4.0
+Repair of computers and personal and household goods ,95,26.6,18.0,95,27.33333333333333,4.0
+Other personal service activities ,96,9.7,12.6,96,64.84931602434162,4.0
+Activities of households as employers of domestic personnel ,97,-4.2,-1.0,97,,
+Undifferentiated goods- and services-producing activities of private households for own use ,98,,,98,,
+Activities of extraterritorial organisations and bodies ,99,6.9,1.9,99,,

@@ -1,8 +1,8 @@
 ashe_industry,industry_code,sic_code
-Mining of coal and lignite ,5,05
-Extraction of crude petroleum and natural gas ,6,06
-Mining of metal ores ,7,07
-Other mining and quarrying ,8,08
+Mining of coal and lignite ,05,05
+Extraction of crude petroleum and natural gas ,06,06
+Mining of metal ores ,07,07
+Other mining and quarrying ,08,08
 Manufacture of beverages ,11,11
 Manufacture of tobacco products ,12,12
 "Waste collection, treatment and disposal activities; materials recovery ",38,38

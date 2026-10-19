@@ -32,6 +32,11 @@ df = df.rename(columns={
 
 # Remove completely empty rows
 df = df.dropna(how="all")
+# Keep industry codes as two-digit strings (e.g. 05, 06, 11)
+df["industry_code"] = df["industry_code"].apply(
+    lambda code: str(int(code)).zfill(2) if pd.notna(code) and str(code).strip().isdigit()
+    else code
+)
 
 # Convert pay-gap values to numeric where possible.
 # Values such as 'x' become missing values rather than causing errors.
