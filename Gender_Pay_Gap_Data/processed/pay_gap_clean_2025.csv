@@ -1,0 +1,221 @@
+industry_code,industry,year,working_pattern,gap_measure,gap_percent,quality_flag
+A,"AGRICULTURE, FORESTRY AND FISHING",2025,All employees,Median,3.4,Published
+01,"Crop and animal production, hunting and related service activities",2025,All employees,Median,3.5,Published
+02,Forestry and logging,2025,All employees,Median,2.4,Published
+03,Fishing and aquaculture,2025,All employees,Median,,Missing
+B,MINING AND QUARRYING,2025,All employees,Median,23.1,Published
+05,Mining of coal and lignite,2025,All employees,Median,,Missing
+06,Extraction of crude petroleum and natural gas,2025,All employees,Median,,Missing
+07,Mining of metal ores,2025,All employees,Median,,Missing
+08,Other mining and quarrying,2025,All employees,Median,12.6,Published
+09,Mining support service activities,2025,All employees,Median,30.5,Published
+C,MANUFACTURING,2025,All employees,Median,14.8,Published
+10,Manufacture of food products,2025,All employees,Median,8.4,Published
+11,Manufacture of beverages,2025,All employees,Median,-7.1,Published
+12,Manufacture of tobacco products,2025,All employees,Median,,Missing
+13,Manufacture of textiles,2025,All employees,Median,9.5,Published
+14,Manufacture of wearing apparel,2025,All employees,Median,8.0,Published
+15,Manufacture of leather and related products,2025,All employees,Median,2.1,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2025,All employees,Median,8.3,Published
+17,Manufacture of paper and paper products,2025,All employees,Median,11.3,Published
+18,Printing and reproduction of recorded media,2025,All employees,Median,13.2,Published
+19,Manufacture of coke and refined petroleum products,2025,All employees,Median,29.4,Published
+20,Manufacture of chemicals and chemical products,2025,All employees,Median,13.0,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2025,All employees,Median,13.4,Published
+22,Manufacture of rubber and plastic products,2025,All employees,Median,15.0,Published
+23,Manufacture of other non-metallic mineral products,2025,All employees,Median,13.3,Published
+24,Manufacture of basic metals,2025,All employees,Median,-22.5,Published
+25,"Manufacture of fabricated metal products, except machinery and equipment",2025,All employees,Median,11.8,Published
+26,"Manufacture of computer, electronic and optical products",2025,All employees,Median,23.6,Published
+27,Manufacture of electrical equipment,2025,All employees,Median,22.4,Published
+28,Manufacture of machinery and equipment n.e.c.,2025,All employees,Median,17.3,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2025,All employees,Median,2.7,Published
+30,Manufacture of other transport equipment,2025,All employees,Median,8.7,Published
+31,Manufacture of furniture,2025,All employees,Median,-0.3,Published
+32,Other manufacturing,2025,All employees,Median,18.9,Published
+33,Repair and installation of machinery and equipment,2025,All employees,Median,23.3,Published
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2025,All employees,Median,12.1,Published
+35,"Electricity, gas, steam and air conditioning supply",2025,All employees,Median,12.1,Published
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2025,All employees,Median,-1.5,Published
+36,"Water collection, treatment and supply",2025,All employees,Median,2.9,Published
+37,Sewerage,2025,All employees,Median,-20.0,Published
+38,"Waste collection, treatment and disposal activities; materials recovery",2025,All employees,Median,0.3,Published
+39,Remediation activities and other waste management services,2025,All employees,Median,,Missing
+F,CONSTRUCTION,2025,All employees,Median,17.1,Published
+41,Construction of buildings,2025,All employees,Median,22.2,Published
+42,Civil engineering,2025,All employees,Median,19.0,Published
+43,Specialised construction activities,2025,All employees,Median,16.5,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2025,All employees,Median,10.5,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2025,All employees,Median,9.3,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2025,All employees,Median,2.1,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2025,All employees,Median,6.3,Published
+H,TRANSPORTATION AND STORAGE,2025,All employees,Median,4.2,Published
+49,Land transport and transport via pipelines,2025,All employees,Median,6.2,Published
+50,Water transport,2025,All employees,Median,,Missing
+51,Air transport,2025,All employees,Median,20.1,Published
+52,Warehousing and support activities for transportation,2025,All employees,Median,5.3,Published
+53,Postal and courier activities,2025,All employees,Median,2.5,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2025,All employees,Median,3.0,Published
+55,Accommodation,2025,All employees,Median,3.8,Published
+56,Food and beverage service activities,2025,All employees,Median,2.0,Published
+J,INFORMATION AND COMMUNICATION,2025,All employees,Median,13.6,Published
+58,Publishing activities,2025,All employees,Median,17.3,Published
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2025,All employees,Median,-8.2,Published
+60,Programming and broadcasting activities,2025,All employees,Median,-4.4,Published
+61,Telecommunications,2025,All employees,Median,9.9,Published
+62,"Computer programming, consultancy and related activities",2025,All employees,Median,18.0,Published
+63,Information service activities,2025,All employees,Median,13.0,Published
+K,FINANCIAL AND INSURANCE ACTIVITIES,2025,All employees,Median,27.2,Published
+64,"Financial service activities, except insurance and pension funding",2025,All employees,Median,31.6,Published
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2025,All employees,Median,14.5,Published
+66,Activities auxiliary to financial services and insurance activities,2025,All employees,Median,28.2,Published
+L,REAL ESTATE ACTIVITIES,2025,All employees,Median,11.7,Published
+68,Real estate activities,2025,All employees,Median,11.7,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2025,All employees,Median,18.6,Published
+69,Legal and accounting activities,2025,All employees,Median,21.6,Published
+70,Activities of head offices; management consultancy activities,2025,All employees,Median,18.2,Published
+71,Architectural and engineering activities; technical testing and analysis,2025,All employees,Median,15.6,Published
+72,Scientific research and development,2025,All employees,Median,15.0,Published
+73,Advertising and market research,2025,All employees,Median,24.5,Published
+74,"Other professional, scientific and technical activities",2025,All employees,Median,20.7,Published
+75,Veterinary activities,2025,All employees,Median,,Missing
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2025,All employees,Median,7.2,Published
+77,Rental and leasing activities,2025,All employees,Median,4.9,Published
+78,Employment activities,2025,All employees,Median,-3.8,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2025,All employees,Median,15.5,Published
+80,Security and investigation activities,2025,All employees,Median,0.6,Published
+81,Services to buildings and landscape activities,2025,All employees,Median,9.0,Published
+82,"Office administrative, office support and other business support activities",2025,All employees,Median,20.4,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2025,All employees,Median,8.5,Published
+84,Public administration and defence; compulsory social security,2025,All employees,Median,8.5,Published
+P,EDUCATION,2025,All employees,Median,17.0,Published
+85,Education,2025,All employees,Median,17.0,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2025,All employees,Median,12.8,Published
+86,Human health activities,2025,All employees,Median,14.4,Published
+87,Residential care activities,2025,All employees,Median,2.0,Published
+88,Social work activities without accommodation,2025,All employees,Median,7.6,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2025,All employees,Median,5.7,Published
+90,"Creative, arts and entertainment activities",2025,All employees,Median,6.2,Published
+91,"Libraries, archives, museums and other cultural activities",2025,All employees,Median,2.9,Published
+92,Gambling and betting activities,2025,All employees,Median,6.3,Published
+93,Sports activities and amusement and recreation activities,2025,All employees,Median,5.5,Published
+S,OTHER SERVICE ACTIVITIES,2025,All employees,Median,13.1,Published
+94,Activities of membership organisations,2025,All employees,Median,11.5,Published
+95,Repair of computers and personal and household goods,2025,All employees,Median,26.6,Published
+96,Other personal service activities,2025,All employees,Median,9.7,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2025,All employees,Median,-4.2,Published
+97,Activities of households as employers of domestic personnel,2025,All employees,Median,-4.2,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2025,All employees,Median,,Missing
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2025,All employees,Median,6.9,Published
+99,Activities of extraterritorial organisations and bodies,2025,All employees,Median,6.9,Published
+,NOT CLASSIFIED,2025,All employees,Median,-17.9,Review - no industry code
+A,"AGRICULTURE, FORESTRY AND FISHING",2025,All employees,Mean,2.8,Published
+01,"Crop and animal production, hunting and related service activities",2025,All employees,Mean,1.0,Published
+02,Forestry and logging,2025,All employees,Mean,1.8,Published
+03,Fishing and aquaculture,2025,All employees,Mean,16.7,Published
+B,MINING AND QUARRYING,2025,All employees,Mean,13.9,Published
+05,Mining of coal and lignite,2025,All employees,Mean,,Missing
+06,Extraction of crude petroleum and natural gas,2025,All employees,Mean,,Missing
+07,Mining of metal ores,2025,All employees,Mean,,Missing
+08,Other mining and quarrying,2025,All employees,Mean,10.1,Published
+09,Mining support service activities,2025,All employees,Mean,31.1,Published
+C,MANUFACTURING,2025,All employees,Mean,8.1,Published
+10,Manufacture of food products,2025,All employees,Mean,6.6,Published
+11,Manufacture of beverages,2025,All employees,Mean,-12.1,Published
+12,Manufacture of tobacco products,2025,All employees,Mean,,Missing
+13,Manufacture of textiles,2025,All employees,Mean,11.5,Published
+14,Manufacture of wearing apparel,2025,All employees,Mean,13.1,Published
+15,Manufacture of leather and related products,2025,All employees,Mean,9.4,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2025,All employees,Mean,3.1,Published
+17,Manufacture of paper and paper products,2025,All employees,Mean,-13.3,Published
+18,Printing and reproduction of recorded media,2025,All employees,Mean,8.3,Published
+19,Manufacture of coke and refined petroleum products,2025,All employees,Mean,30.3,Published
+20,Manufacture of chemicals and chemical products,2025,All employees,Mean,8.7,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2025,All employees,Mean,10.1,Published
+22,Manufacture of rubber and plastic products,2025,All employees,Mean,12.1,Published
+23,Manufacture of other non-metallic mineral products,2025,All employees,Mean,5.1,Published
+24,Manufacture of basic metals,2025,All employees,Mean,-19.9,Published
+25,"Manufacture of fabricated metal products, except machinery and equipment",2025,All employees,Mean,7.2,Published
+26,"Manufacture of computer, electronic and optical products",2025,All employees,Mean,18.8,Published
+27,Manufacture of electrical equipment,2025,All employees,Mean,13.0,Published
+28,Manufacture of machinery and equipment n.e.c.,2025,All employees,Mean,17.8,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2025,All employees,Mean,4.2,Published
+30,Manufacture of other transport equipment,2025,All employees,Mean,6.8,Published
+31,Manufacture of furniture,2025,All employees,Mean,-6.7,Published
+32,Other manufacturing,2025,All employees,Mean,16.2,Published
+33,Repair and installation of machinery and equipment,2025,All employees,Mean,19.9,Published
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2025,All employees,Mean,11.5,Published
+35,"Electricity, gas, steam and air conditioning supply",2025,All employees,Mean,11.5,Published
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2025,All employees,Mean,-7.5,Published
+36,"Water collection, treatment and supply",2025,All employees,Mean,-6.5,Published
+37,Sewerage,2025,All employees,Mean,-21.4,Published
+38,"Waste collection, treatment and disposal activities; materials recovery",2025,All employees,Mean,-1.6,Published
+39,Remediation activities and other waste management services,2025,All employees,Mean,-12.9,Published
+F,CONSTRUCTION,2025,All employees,Mean,11.5,Published
+41,Construction of buildings,2025,All employees,Mean,14.1,Published
+42,Civil engineering,2025,All employees,Mean,14.5,Published
+43,Specialised construction activities,2025,All employees,Mean,11.5,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2025,All employees,Mean,12.0,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2025,All employees,Mean,9.2,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2025,All employees,Mean,3.5,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2025,All employees,Mean,12.6,Published
+H,TRANSPORTATION AND STORAGE,2025,All employees,Mean,6.7,Published
+49,Land transport and transport via pipelines,2025,All employees,Mean,4.4,Published
+50,Water transport,2025,All employees,Mean,21.3,Published
+51,Air transport,2025,All employees,Mean,42.7,Published
+52,Warehousing and support activities for transportation,2025,All employees,Mean,8.4,Published
+53,Postal and courier activities,2025,All employees,Mean,2.3,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2025,All employees,Mean,4.8,Published
+55,Accommodation,2025,All employees,Mean,7.5,Published
+56,Food and beverage service activities,2025,All employees,Mean,3.9,Published
+J,INFORMATION AND COMMUNICATION,2025,All employees,Mean,10.6,Published
+58,Publishing activities,2025,All employees,Mean,11.2,Published
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2025,All employees,Mean,8.1,Published
+60,Programming and broadcasting activities,2025,All employees,Mean,0.5,Published
+61,Telecommunications,2025,All employees,Mean,6.3,Published
+62,"Computer programming, consultancy and related activities",2025,All employees,Mean,12.4,Published
+63,Information service activities,2025,All employees,Mean,13.4,Published
+K,FINANCIAL AND INSURANCE ACTIVITIES,2025,All employees,Mean,27.9,Published
+64,"Financial service activities, except insurance and pension funding",2025,All employees,Mean,25.3,Published
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2025,All employees,Mean,20.2,Published
+66,Activities auxiliary to financial services and insurance activities,2025,All employees,Mean,34.2,Published
+L,REAL ESTATE ACTIVITIES,2025,All employees,Mean,14.2,Published
+68,Real estate activities,2025,All employees,Mean,14.2,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2025,All employees,Mean,16.5,Published
+69,Legal and accounting activities,2025,All employees,Mean,20.9,Published
+70,Activities of head offices; management consultancy activities,2025,All employees,Mean,15.9,Published
+71,Architectural and engineering activities; technical testing and analysis,2025,All employees,Mean,16.1,Published
+72,Scientific research and development,2025,All employees,Mean,12.6,Published
+73,Advertising and market research,2025,All employees,Mean,23.0,Published
+74,"Other professional, scientific and technical activities",2025,All employees,Mean,15.0,Published
+75,Veterinary activities,2025,All employees,Mean,28.2,Published
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2025,All employees,Mean,10.0,Published
+77,Rental and leasing activities,2025,All employees,Mean,1.0,Published
+78,Employment activities,2025,All employees,Mean,8.3,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2025,All employees,Mean,24.2,Published
+80,Security and investigation activities,2025,All employees,Mean,4.9,Published
+81,Services to buildings and landscape activities,2025,All employees,Mean,12.5,Published
+82,"Office administrative, office support and other business support activities",2025,All employees,Mean,19.4,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2025,All employees,Mean,4.0,Published
+84,Public administration and defence; compulsory social security,2025,All employees,Mean,4.0,Published
+P,EDUCATION,2025,All employees,Mean,12.1,Published
+85,Education,2025,All employees,Mean,12.1,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2025,All employees,Mean,19.3,Published
+86,Human health activities,2025,All employees,Mean,22.1,Published
+87,Residential care activities,2025,All employees,Mean,6.0,Published
+88,Social work activities without accommodation,2025,All employees,Mean,12.1,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2025,All employees,Mean,26.5,Published
+90,"Creative, arts and entertainment activities",2025,All employees,Mean,13.4,Published
+91,"Libraries, archives, museums and other cultural activities",2025,All employees,Mean,7.8,Published
+92,Gambling and betting activities,2025,All employees,Mean,20.0,Published
+93,Sports activities and amusement and recreation activities,2025,All employees,Mean,33.5,Published
+S,OTHER SERVICE ACTIVITIES,2025,All employees,Mean,11.1,Published
+94,Activities of membership organisations,2025,All employees,Mean,4.2,Published
+95,Repair of computers and personal and household goods,2025,All employees,Mean,18.0,Published
+96,Other personal service activities,2025,All employees,Mean,12.6,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2025,All employees,Mean,-1.0,Published
+97,Activities of households as employers of domestic personnel,2025,All employees,Mean,-1.0,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2025,All employees,Mean,,Missing
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2025,All employees,Mean,1.9,Published
+99,Activities of extraterritorial organisations and bodies,2025,All employees,Mean,1.9,Published
+,NOT CLASSIFIED,2025,All employees,Mean,-8.8,Review - no industry code
