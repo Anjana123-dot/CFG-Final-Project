@@ -2,17 +2,17 @@ industry_code,industry,year,working_pattern,gap_measure,gap_percent,quality_flag
 A,"AGRICULTURE, FORESTRY AND FISHING",2025,All employees,Median,3.4,Published
 01,"Crop and animal production, hunting and related service activities",2025,All employees,Median,3.5,Published
 02,Forestry and logging,2025,All employees,Median,2.4,Published
-03,Fishing and aquaculture,2025,All employees,Median,,Missing
+03,Fishing and aquaculture,2025,All employees,Median,,Unreliable/unavailable (ONS x)
 B,MINING AND QUARRYING,2025,All employees,Median,23.1,Published
-05,Mining of coal and lignite,2025,All employees,Median,,Missing
-06,Extraction of crude petroleum and natural gas,2025,All employees,Median,,Missing
-07,Mining of metal ores,2025,All employees,Median,,Missing
+05,Mining of coal and lignite,2025,All employees,Median,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2025,All employees,Median,,Unreliable/unavailable (ONS x)
+07,Mining of metal ores,2025,All employees,Median,,Unreliable/unavailable (ONS x)
 08,Other mining and quarrying,2025,All employees,Median,12.6,Published
 09,Mining support service activities,2025,All employees,Median,30.5,Published
 C,MANUFACTURING,2025,All employees,Median,14.8,Published
 10,Manufacture of food products,2025,All employees,Median,8.4,Published
 11,Manufacture of beverages,2025,All employees,Median,-7.1,Published
-12,Manufacture of tobacco products,2025,All employees,Median,,Missing
+12,Manufacture of tobacco products,2025,All employees,Median,,Unreliable/unavailable (ONS x)
 13,Manufacture of textiles,2025,All employees,Median,9.5,Published
 14,Manufacture of wearing apparel,2025,All employees,Median,8.0,Published
 15,Manufacture of leather and related products,2025,All employees,Median,2.1,Published
@@ -40,7 +40,7 @@ E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2025,All
 36,"Water collection, treatment and supply",2025,All employees,Median,2.9,Published
 37,Sewerage,2025,All employees,Median,-20.0,Published
 38,"Waste collection, treatment and disposal activities; materials recovery",2025,All employees,Median,0.3,Published
-39,Remediation activities and other waste management services,2025,All employees,Median,,Missing
+39,Remediation activities and other waste management services,2025,All employees,Median,,Unreliable/unavailable (ONS x)
 F,CONSTRUCTION,2025,All employees,Median,17.1,Published
 41,Construction of buildings,2025,All employees,Median,22.2,Published
 42,Civil engineering,2025,All employees,Median,19.0,Published
@@ -51,7 +51,7 @@ G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2025,All 
 47,"Retail trade, except of motor vehicles and motorcycles",2025,All employees,Median,6.3,Published
 H,TRANSPORTATION AND STORAGE,2025,All employees,Median,4.2,Published
 49,Land transport and transport via pipelines,2025,All employees,Median,6.2,Published
-50,Water transport,2025,All employees,Median,,Missing
+50,Water transport,2025,All employees,Median,,Unreliable/unavailable (ONS x)
 51,Air transport,2025,All employees,Median,20.1,Published
 52,Warehousing and support activities for transportation,2025,All employees,Median,5.3,Published
 53,Postal and courier activities,2025,All employees,Median,2.5,Published
@@ -78,7 +78,7 @@ M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2025,All employees,Median,
 72,Scientific research and development,2025,All employees,Median,15.0,Published
 73,Advertising and market research,2025,All employees,Median,24.5,Published
 74,"Other professional, scientific and technical activities",2025,All employees,Median,20.7,Published
-75,Veterinary activities,2025,All employees,Median,,Missing
+75,Veterinary activities,2025,All employees,Median,,Unreliable/unavailable (ONS x)
 N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2025,All employees,Median,7.2,Published
 77,Rental and leasing activities,2025,All employees,Median,4.9,Published
 78,Employment activities,2025,All employees,Median,-3.8,Published
@@ -105,24 +105,24 @@ S,OTHER SERVICE ACTIVITIES,2025,All employees,Median,13.1,Published
 96,Other personal service activities,2025,All employees,Median,9.7,Published
 T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2025,All employees,Median,-4.2,Published
 97,Activities of households as employers of domestic personnel,2025,All employees,Median,-4.2,Published
-98,Undifferentiated goods- and services-producing activities of private households for own use,2025,All employees,Median,,Missing
+98,Undifferentiated goods- and services-producing activities of private households for own use,2025,All employees,Median,,Unreliable/unavailable (ONS x)
 U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2025,All employees,Median,6.9,Published
 99,Activities of extraterritorial organisations and bodies,2025,All employees,Median,6.9,Published
-,NOT CLASSIFIED,2025,All employees,Median,-17.9,Review - no industry code
+,NOT CLASSIFIED,2025,All employees,Median,-17.9,Published; review industry code
 A,"AGRICULTURE, FORESTRY AND FISHING",2025,All employees,Mean,2.8,Published
 01,"Crop and animal production, hunting and related service activities",2025,All employees,Mean,1.0,Published
 02,Forestry and logging,2025,All employees,Mean,1.8,Published
 03,Fishing and aquaculture,2025,All employees,Mean,16.7,Published
 B,MINING AND QUARRYING,2025,All employees,Mean,13.9,Published
-05,Mining of coal and lignite,2025,All employees,Mean,,Missing
-06,Extraction of crude petroleum and natural gas,2025,All employees,Mean,,Missing
-07,Mining of metal ores,2025,All employees,Mean,,Missing
+05,Mining of coal and lignite,2025,All employees,Mean,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2025,All employees,Mean,,Unreliable/unavailable (ONS x)
+07,Mining of metal ores,2025,All employees,Mean,,Unreliable/unavailable (ONS x)
 08,Other mining and quarrying,2025,All employees,Mean,10.1,Published
 09,Mining support service activities,2025,All employees,Mean,31.1,Published
 C,MANUFACTURING,2025,All employees,Mean,8.1,Published
 10,Manufacture of food products,2025,All employees,Mean,6.6,Published
 11,Manufacture of beverages,2025,All employees,Mean,-12.1,Published
-12,Manufacture of tobacco products,2025,All employees,Mean,,Missing
+12,Manufacture of tobacco products,2025,All employees,Mean,,Unreliable/unavailable (ONS x)
 13,Manufacture of textiles,2025,All employees,Mean,11.5,Published
 14,Manufacture of wearing apparel,2025,All employees,Mean,13.1,Published
 15,Manufacture of leather and related products,2025,All employees,Mean,9.4,Published
@@ -215,7 +215,447 @@ S,OTHER SERVICE ACTIVITIES,2025,All employees,Mean,11.1,Published
 96,Other personal service activities,2025,All employees,Mean,12.6,Published
 T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2025,All employees,Mean,-1.0,Published
 97,Activities of households as employers of domestic personnel,2025,All employees,Mean,-1.0,Published
-98,Undifferentiated goods- and services-producing activities of private households for own use,2025,All employees,Mean,,Missing
+98,Undifferentiated goods- and services-producing activities of private households for own use,2025,All employees,Mean,,Unreliable/unavailable (ONS x)
 U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2025,All employees,Mean,1.9,Published
 99,Activities of extraterritorial organisations and bodies,2025,All employees,Mean,1.9,Published
-,NOT CLASSIFIED,2025,All employees,Mean,-8.8,Review - no industry code
+,NOT CLASSIFIED,2025,All employees,Mean,-8.8,Published; review industry code
+A,"AGRICULTURE, FORESTRY AND FISHING",2025,Full-Time,Median,2.2,Published
+01,"Crop and animal production, hunting and related service activities",2025,Full-Time,Median,3.0,Published
+02,Forestry and logging,2025,Full-Time,Median,0.0,Published
+03,Fishing and aquaculture,2025,Full-Time,Median,,Unreliable/unavailable (ONS x)
+B,MINING AND QUARRYING,2025,Full-Time,Median,26.7,Published
+05,Mining of coal and lignite,2025,Full-Time,Median,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2025,Full-Time,Median,24.9,Published
+07,Mining of metal ores,2025,Full-Time,Median,,Unreliable/unavailable (ONS x)
+08,Other mining and quarrying,2025,Full-Time,Median,11.5,Published
+09,Mining support service activities,2025,Full-Time,Median,29.5,Published
+C,MANUFACTURING,2025,Full-Time,Median,12.5,Published
+10,Manufacture of food products,2025,Full-Time,Median,7.0,Published
+11,Manufacture of beverages,2025,Full-Time,Median,-12.1,Published
+12,Manufacture of tobacco products,2025,Full-Time,Median,,Unreliable/unavailable (ONS x)
+13,Manufacture of textiles,2025,Full-Time,Median,11.5,Published
+14,Manufacture of wearing apparel,2025,Full-Time,Median,10.0,Published
+15,Manufacture of leather and related products,2025,Full-Time,Median,13.1,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2025,Full-Time,Median,0.5,Published
+17,Manufacture of paper and paper products,2025,Full-Time,Median,11.2,Published
+18,Printing and reproduction of recorded media,2025,Full-Time,Median,13.5,Published
+19,Manufacture of coke and refined petroleum products,2025,Full-Time,Median,34.6,Published
+20,Manufacture of chemicals and chemical products,2025,Full-Time,Median,13.8,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2025,Full-Time,Median,14.1,Published
+22,Manufacture of rubber and plastic products,2025,Full-Time,Median,16.2,Published
+23,Manufacture of other non-metallic mineral products,2025,Full-Time,Median,10.7,Published
+24,Manufacture of basic metals,2025,Full-Time,Median,-23.9,Published
+25,"Manufacture of fabricated metal products, except machinery and equipment",2025,Full-Time,Median,9.9,Published
+26,"Manufacture of computer, electronic and optical products",2025,Full-Time,Median,23.4,Published
+27,Manufacture of electrical equipment,2025,Full-Time,Median,21.3,Published
+28,Manufacture of machinery and equipment n.e.c.,2025,Full-Time,Median,16.5,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2025,Full-Time,Median,1.5,Published
+30,Manufacture of other transport equipment,2025,Full-Time,Median,8.8,Published
+31,Manufacture of furniture,2025,Full-Time,Median,-2.9,Published
+32,Other manufacturing,2025,Full-Time,Median,18.6,Published
+33,Repair and installation of machinery and equipment,2025,Full-Time,Median,22.7,Published
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2025,Full-Time,Median,10.5,Published
+35,"Electricity, gas, steam and air conditioning supply",2025,Full-Time,Median,10.5,Published
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2025,Full-Time,Median,-6.1,Published
+36,"Water collection, treatment and supply",2025,Full-Time,Median,2.9,Published
+37,Sewerage,2025,Full-Time,Median,-20.8,Published
+38,"Waste collection, treatment and disposal activities; materials recovery",2025,Full-Time,Median,-3.6,Published
+39,Remediation activities and other waste management services,2025,Full-Time,Median,,Unreliable/unavailable (ONS x)
+F,CONSTRUCTION,2025,Full-Time,Median,13.4,Published
+41,Construction of buildings,2025,Full-Time,Median,17.2,Published
+42,Civil engineering,2025,Full-Time,Median,11.6,Published
+43,Specialised construction activities,2025,Full-Time,Median,12.8,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2025,Full-Time,Median,5.1,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2025,Full-Time,Median,7.1,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2025,Full-Time,Median,-1.2,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2025,Full-Time,Median,5.2,Published
+H,TRANSPORTATION AND STORAGE,2025,Full-Time,Median,1.7,Published
+49,Land transport and transport via pipelines,2025,Full-Time,Median,0.7,Published
+50,Water transport,2025,Full-Time,Median,,Unreliable/unavailable (ONS x)
+51,Air transport,2025,Full-Time,Median,20.3,Published
+52,Warehousing and support activities for transportation,2025,Full-Time,Median,5.1,Published
+53,Postal and courier activities,2025,Full-Time,Median,3.3,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2025,Full-Time,Median,3.4,Published
+55,Accommodation,2025,Full-Time,Median,4.3,Published
+56,Food and beverage service activities,2025,Full-Time,Median,2.9,Published
+J,INFORMATION AND COMMUNICATION,2025,Full-Time,Median,9.0,Published
+58,Publishing activities,2025,Full-Time,Median,20.5,Published
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2025,Full-Time,Median,-10.4,Published
+60,Programming and broadcasting activities,2025,Full-Time,Median,-5.0,Published
+61,Telecommunications,2025,Full-Time,Median,7.1,Published
+62,"Computer programming, consultancy and related activities",2025,Full-Time,Median,12.9,Published
+63,Information service activities,2025,Full-Time,Median,8.3,Published
+K,FINANCIAL AND INSURANCE ACTIVITIES,2025,Full-Time,Median,22.3,Published
+64,"Financial service activities, except insurance and pension funding",2025,Full-Time,Median,26.1,Published
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2025,Full-Time,Median,7.1,Published
+66,Activities auxiliary to financial services and insurance activities,2025,Full-Time,Median,23.3,Published
+L,REAL ESTATE ACTIVITIES,2025,Full-Time,Median,8.3,Published
+68,Real estate activities,2025,Full-Time,Median,8.3,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2025,Full-Time,Median,16.4,Published
+69,Legal and accounting activities,2025,Full-Time,Median,20.0,Published
+70,Activities of head offices; management consultancy activities,2025,Full-Time,Median,15.6,Published
+71,Architectural and engineering activities; technical testing and analysis,2025,Full-Time,Median,15.6,Published
+72,Scientific research and development,2025,Full-Time,Median,13.6,Published
+73,Advertising and market research,2025,Full-Time,Median,20.0,Published
+74,"Other professional, scientific and technical activities",2025,Full-Time,Median,20.4,Published
+75,Veterinary activities,2025,Full-Time,Median,,Unreliable/unavailable (ONS x)
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2025,Full-Time,Median,4.8,Published
+77,Rental and leasing activities,2025,Full-Time,Median,0.8,Published
+78,Employment activities,2025,Full-Time,Median,-0.6,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2025,Full-Time,Median,16.2,Published
+80,Security and investigation activities,2025,Full-Time,Median,2.3,Published
+81,Services to buildings and landscape activities,2025,Full-Time,Median,9.1,Published
+82,"Office administrative, office support and other business support activities",2025,Full-Time,Median,16.7,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2025,Full-Time,Median,5.6,Published
+84,Public administration and defence; compulsory social security,2025,Full-Time,Median,5.6,Published
+P,EDUCATION,2025,Full-Time,Median,8.5,Published
+85,Education,2025,Full-Time,Median,8.5,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2025,Full-Time,Median,10.2,Published
+86,Human health activities,2025,Full-Time,Median,13.0,Published
+87,Residential care activities,2025,Full-Time,Median,2.1,Published
+88,Social work activities without accommodation,2025,Full-Time,Median,10.0,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2025,Full-Time,Median,3.0,Published
+90,"Creative, arts and entertainment activities",2025,Full-Time,Median,6.2,Published
+91,"Libraries, archives, museums and other cultural activities",2025,Full-Time,Median,2.1,Published
+92,Gambling and betting activities,2025,Full-Time,Median,7.2,Published
+93,Sports activities and amusement and recreation activities,2025,Full-Time,Median,5.4,Published
+S,OTHER SERVICE ACTIVITIES,2025,Full-Time,Median,10.3,Published
+94,Activities of membership organisations,2025,Full-Time,Median,5.3,Published
+95,Repair of computers and personal and household goods,2025,Full-Time,Median,20.7,Published
+96,Other personal service activities,2025,Full-Time,Median,8.0,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2025,Full-Time,Median,0.6,Published
+97,Activities of households as employers of domestic personnel,2025,Full-Time,Median,0.6,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2025,Full-Time,Median,,Unreliable/unavailable (ONS x)
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2025,Full-Time,Median,,Unreliable/unavailable (ONS x)
+99,Activities of extraterritorial organisations and bodies,2025,Full-Time,Median,,Unreliable/unavailable (ONS x)
+,NOT CLASSIFIED,2025,Full-Time,Median,-21.2,Published; review industry code
+A,"AGRICULTURE, FORESTRY AND FISHING",2025,Full-Time,Mean,1.1,Published
+01,"Crop and animal production, hunting and related service activities",2025,Full-Time,Mean,-0.7,Published
+02,Forestry and logging,2025,Full-Time,Mean,-1.9,Published
+03,Fishing and aquaculture,2025,Full-Time,Mean,,Unreliable/unavailable (ONS x)
+B,MINING AND QUARRYING,2025,Full-Time,Mean,24.5,Published
+05,Mining of coal and lignite,2025,Full-Time,Mean,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2025,Full-Time,Mean,31.8,Published
+07,Mining of metal ores,2025,Full-Time,Mean,,Unreliable/unavailable (ONS x)
+08,Other mining and quarrying,2025,Full-Time,Mean,8.4,Published
+09,Mining support service activities,2025,Full-Time,Mean,30.8,Published
+C,MANUFACTURING,2025,Full-Time,Mean,7.1,Published
+10,Manufacture of food products,2025,Full-Time,Mean,5.6,Published
+11,Manufacture of beverages,2025,Full-Time,Mean,-15.7,Published
+12,Manufacture of tobacco products,2025,Full-Time,Mean,,Unreliable/unavailable (ONS x)
+13,Manufacture of textiles,2025,Full-Time,Mean,13.1,Published
+14,Manufacture of wearing apparel,2025,Full-Time,Mean,11.9,Published
+15,Manufacture of leather and related products,2025,Full-Time,Mean,9.5,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2025,Full-Time,Mean,0.0,Published
+17,Manufacture of paper and paper products,2025,Full-Time,Mean,-15.6,Published
+18,Printing and reproduction of recorded media,2025,Full-Time,Mean,6.2,Published
+19,Manufacture of coke and refined petroleum products,2025,Full-Time,Mean,32.6,Published
+20,Manufacture of chemicals and chemical products,2025,Full-Time,Mean,9.0,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2025,Full-Time,Mean,10.5,Published
+22,Manufacture of rubber and plastic products,2025,Full-Time,Mean,10.9,Published
+23,Manufacture of other non-metallic mineral products,2025,Full-Time,Mean,3.3,Published
+24,Manufacture of basic metals,2025,Full-Time,Mean,-14.8,Published
+25,"Manufacture of fabricated metal products, except machinery and equipment",2025,Full-Time,Mean,5.7,Published
+26,"Manufacture of computer, electronic and optical products",2025,Full-Time,Mean,18.9,Published
+27,Manufacture of electrical equipment,2025,Full-Time,Mean,13.0,Published
+28,Manufacture of machinery and equipment n.e.c.,2025,Full-Time,Mean,17.9,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2025,Full-Time,Mean,3.1,Published
+30,Manufacture of other transport equipment,2025,Full-Time,Mean,6.6,Published
+31,Manufacture of furniture,2025,Full-Time,Mean,-7.3,Published
+32,Other manufacturing,2025,Full-Time,Mean,15.0,Published
+33,Repair and installation of machinery and equipment,2025,Full-Time,Mean,18.6,Published
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2025,Full-Time,Mean,10.2,Published
+35,"Electricity, gas, steam and air conditioning supply",2025,Full-Time,Mean,10.2,Published
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2025,Full-Time,Mean,-9.9,Published
+36,"Water collection, treatment and supply",2025,Full-Time,Mean,-7.8,Published
+37,Sewerage,2025,Full-Time,Mean,-22.9,Published
+38,"Waste collection, treatment and disposal activities; materials recovery",2025,Full-Time,Mean,-3.8,Published
+39,Remediation activities and other waste management services,2025,Full-Time,Mean,-18.9,Published
+F,CONSTRUCTION,2025,Full-Time,Mean,8.2,Published
+41,Construction of buildings,2025,Full-Time,Mean,10.6,Published
+42,Civil engineering,2025,Full-Time,Mean,11.6,Published
+43,Specialised construction activities,2025,Full-Time,Mean,10.0,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2025,Full-Time,Mean,6.4,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2025,Full-Time,Mean,6.7,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2025,Full-Time,Mean,1.6,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2025,Full-Time,Mean,9.3,Published
+H,TRANSPORTATION AND STORAGE,2025,Full-Time,Mean,3.0,Published
+49,Land transport and transport via pipelines,2025,Full-Time,Mean,1.2,Published
+50,Water transport,2025,Full-Time,Mean,19.3,Published
+51,Air transport,2025,Full-Time,Mean,25.2,Published
+52,Warehousing and support activities for transportation,2025,Full-Time,Mean,7.1,Published
+53,Postal and courier activities,2025,Full-Time,Mean,1.5,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2025,Full-Time,Mean,2.9,Published
+55,Accommodation,2025,Full-Time,Mean,5.8,Published
+56,Food and beverage service activities,2025,Full-Time,Mean,1.5,Published
+J,INFORMATION AND COMMUNICATION,2025,Full-Time,Mean,8.9,Published
+58,Publishing activities,2025,Full-Time,Mean,10.5,Published
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2025,Full-Time,Mean,7.5,Published
+60,Programming and broadcasting activities,2025,Full-Time,Mean,0.4,Published
+61,Telecommunications,2025,Full-Time,Mean,5.3,Published
+62,"Computer programming, consultancy and related activities",2025,Full-Time,Mean,10.4,Published
+63,Information service activities,2025,Full-Time,Mean,12.5,Published
+K,FINANCIAL AND INSURANCE ACTIVITIES,2025,Full-Time,Mean,25.7,Published
+64,"Financial service activities, except insurance and pension funding",2025,Full-Time,Mean,22.6,Published
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2025,Full-Time,Mean,18.5,Published
+66,Activities auxiliary to financial services and insurance activities,2025,Full-Time,Mean,32.4,Published
+L,REAL ESTATE ACTIVITIES,2025,Full-Time,Mean,12.5,Published
+68,Real estate activities,2025,Full-Time,Mean,12.5,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2025,Full-Time,Mean,15.3,Published
+69,Legal and accounting activities,2025,Full-Time,Mean,19.7,Published
+70,Activities of head offices; management consultancy activities,2025,Full-Time,Mean,14.0,Published
+71,Architectural and engineering activities; technical testing and analysis,2025,Full-Time,Mean,15.6,Published
+72,Scientific research and development,2025,Full-Time,Mean,13.4,Published
+73,Advertising and market research,2025,Full-Time,Mean,21.8,Published
+74,"Other professional, scientific and technical activities",2025,Full-Time,Mean,15.6,Published
+75,Veterinary activities,2025,Full-Time,Mean,29.8,Published
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2025,Full-Time,Mean,8.1,Published
+77,Rental and leasing activities,2025,Full-Time,Mean,-0.2,Published
+78,Employment activities,2025,Full-Time,Mean,10.8,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2025,Full-Time,Mean,23.4,Published
+80,Security and investigation activities,2025,Full-Time,Mean,5.0,Published
+81,Services to buildings and landscape activities,2025,Full-Time,Mean,6.9,Published
+82,"Office administrative, office support and other business support activities",2025,Full-Time,Mean,18.2,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2025,Full-Time,Mean,2.5,Published
+84,Public administration and defence; compulsory social security,2025,Full-Time,Mean,2.5,Published
+P,EDUCATION,2025,Full-Time,Mean,8.9,Published
+85,Education,2025,Full-Time,Mean,8.9,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2025,Full-Time,Mean,17.1,Published
+86,Human health activities,2025,Full-Time,Mean,19.2,Published
+87,Residential care activities,2025,Full-Time,Mean,4.7,Published
+88,Social work activities without accommodation,2025,Full-Time,Mean,12.1,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2025,Full-Time,Mean,25.5,Published
+90,"Creative, arts and entertainment activities",2025,Full-Time,Mean,14.0,Published
+91,"Libraries, archives, museums and other cultural activities",2025,Full-Time,Mean,6.4,Published
+92,Gambling and betting activities,2025,Full-Time,Mean,17.8,Published
+93,Sports activities and amusement and recreation activities,2025,Full-Time,Mean,31.3,Published
+S,OTHER SERVICE ACTIVITIES,2025,Full-Time,Mean,7.6,Published
+94,Activities of membership organisations,2025,Full-Time,Mean,0.3,Published
+95,Repair of computers and personal and household goods,2025,Full-Time,Mean,16.1,Published
+96,Other personal service activities,2025,Full-Time,Mean,10.6,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2025,Full-Time,Mean,0.7,Published
+97,Activities of households as employers of domestic personnel,2025,Full-Time,Mean,0.7,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2025,Full-Time,Mean,,Unreliable/unavailable (ONS x)
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2025,Full-Time,Mean,-0.6,Published
+99,Activities of extraterritorial organisations and bodies,2025,Full-Time,Mean,-0.6,Published
+,NOT CLASSIFIED,2025,Full-Time,Mean,-4.1,Published; review industry code
+A,"AGRICULTURE, FORESTRY AND FISHING",2025,Part-Time,Median,-5.0,Published
+01,"Crop and animal production, hunting and related service activities",2025,Part-Time,Median,-6.3,Published
+02,Forestry and logging,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+03,Fishing and aquaculture,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+B,MINING AND QUARRYING,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+05,Mining of coal and lignite,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+07,Mining of metal ores,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+08,Other mining and quarrying,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+09,Mining support service activities,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+C,MANUFACTURING,2025,Part-Time,Median,4.8,Published
+10,Manufacture of food products,2025,Part-Time,Median,2.3,Published
+11,Manufacture of beverages,2025,Part-Time,Median,-6.6,Published
+12,Manufacture of tobacco products,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+13,Manufacture of textiles,2025,Part-Time,Median,-8.4,Published
+14,Manufacture of wearing apparel,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+15,Manufacture of leather and related products,2025,Part-Time,Median,-22.6,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2025,Part-Time,Median,1.5,Published
+17,Manufacture of paper and paper products,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+18,Printing and reproduction of recorded media,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+19,Manufacture of coke and refined petroleum products,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+20,Manufacture of chemicals and chemical products,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+22,Manufacture of rubber and plastic products,2025,Part-Time,Median,1.5,Published
+23,Manufacture of other non-metallic mineral products,2025,Part-Time,Median,-2.4,Published
+24,Manufacture of basic metals,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+25,"Manufacture of fabricated metal products, except machinery and equipment",2025,Part-Time,Median,2.6,Published
+26,"Manufacture of computer, electronic and optical products",2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+27,Manufacture of electrical equipment,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+28,Manufacture of machinery and equipment n.e.c.,2025,Part-Time,Median,22.4,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+30,Manufacture of other transport equipment,2025,Part-Time,Median,-10.4,Published
+31,Manufacture of furniture,2025,Part-Time,Median,-3.1,Published
+32,Other manufacturing,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+33,Repair and installation of machinery and equipment,2025,Part-Time,Median,-4.7,Published
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+35,"Electricity, gas, steam and air conditioning supply",2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2025,Part-Time,Median,16.8,Published
+36,"Water collection, treatment and supply",2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+37,Sewerage,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+38,"Waste collection, treatment and disposal activities; materials recovery",2025,Part-Time,Median,8.8,Published
+39,Remediation activities and other waste management services,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+F,CONSTRUCTION,2025,Part-Time,Median,3.3,Published
+41,Construction of buildings,2025,Part-Time,Median,-2.4,Published
+42,Civil engineering,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+43,Specialised construction activities,2025,Part-Time,Median,6.2,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2025,Part-Time,Median,1.2,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2025,Part-Time,Median,-2.2,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2025,Part-Time,Median,-1.2,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2025,Part-Time,Median,0.9,Published
+H,TRANSPORTATION AND STORAGE,2025,Part-Time,Median,0.0,Published
+49,Land transport and transport via pipelines,2025,Part-Time,Median,9.0,Published
+50,Water transport,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+51,Air transport,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+52,Warehousing and support activities for transportation,2025,Part-Time,Median,-5.4,Published
+53,Postal and courier activities,2025,Part-Time,Median,-1.3,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2025,Part-Time,Median,-0.1,Published
+55,Accommodation,2025,Part-Time,Median,-0.7,Published
+56,Food and beverage service activities,2025,Part-Time,Median,-0.1,Published
+J,INFORMATION AND COMMUNICATION,2025,Part-Time,Median,3.8,Published
+58,Publishing activities,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2025,Part-Time,Median,1.6,Published
+60,Programming and broadcasting activities,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+61,Telecommunications,2025,Part-Time,Median,2.7,Published
+62,"Computer programming, consultancy and related activities",2025,Part-Time,Median,23.5,Published
+63,Information service activities,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+K,FINANCIAL AND INSURANCE ACTIVITIES,2025,Part-Time,Median,17.1,Published
+64,"Financial service activities, except insurance and pension funding",2025,Part-Time,Median,25.6,Published
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2025,Part-Time,Median,-39.6,Published
+66,Activities auxiliary to financial services and insurance activities,2025,Part-Time,Median,17.4,Published
+L,REAL ESTATE ACTIVITIES,2025,Part-Time,Median,6.7,Published
+68,Real estate activities,2025,Part-Time,Median,6.7,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2025,Part-Time,Median,12.5,Published
+69,Legal and accounting activities,2025,Part-Time,Median,11.2,Published
+70,Activities of head offices; management consultancy activities,2025,Part-Time,Median,2.8,Published
+71,Architectural and engineering activities; technical testing and analysis,2025,Part-Time,Median,16.4,Published
+72,Scientific research and development,2025,Part-Time,Median,12.2,Published
+73,Advertising and market research,2025,Part-Time,Median,-0.2,Published
+74,"Other professional, scientific and technical activities",2025,Part-Time,Median,12.6,Published
+75,Veterinary activities,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2025,Part-Time,Median,0.0,Published
+77,Rental and leasing activities,2025,Part-Time,Median,-6.5,Published
+78,Employment activities,2025,Part-Time,Median,-8.3,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+80,Security and investigation activities,2025,Part-Time,Median,0.0,Published
+81,Services to buildings and landscape activities,2025,Part-Time,Median,0.0,Published
+82,"Office administrative, office support and other business support activities",2025,Part-Time,Median,5.4,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2025,Part-Time,Median,5.7,Published
+84,Public administration and defence; compulsory social security,2025,Part-Time,Median,5.7,Published
+P,EDUCATION,2025,Part-Time,Median,19.7,Published
+85,Education,2025,Part-Time,Median,19.7,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2025,Part-Time,Median,10.8,Published
+86,Human health activities,2025,Part-Time,Median,16.9,Published
+87,Residential care activities,2025,Part-Time,Median,0.0,Published
+88,Social work activities without accommodation,2025,Part-Time,Median,2.8,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2025,Part-Time,Median,2.8,Published
+90,"Creative, arts and entertainment activities",2025,Part-Time,Median,4.0,Published
+91,"Libraries, archives, museums and other cultural activities",2025,Part-Time,Median,2.1,Published
+92,Gambling and betting activities,2025,Part-Time,Median,0.3,Published
+93,Sports activities and amusement and recreation activities,2025,Part-Time,Median,2.6,Published
+S,OTHER SERVICE ACTIVITIES,2025,Part-Time,Median,0.1,Published
+94,Activities of membership organisations,2025,Part-Time,Median,-0.1,Published
+95,Repair of computers and personal and household goods,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+96,Other personal service activities,2025,Part-Time,Median,-1.2,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2025,Part-Time,Median,-3.8,Published
+97,Activities of households as employers of domestic personnel,2025,Part-Time,Median,-3.8,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+99,Activities of extraterritorial organisations and bodies,2025,Part-Time,Median,,Unreliable/unavailable (ONS x)
+,NOT CLASSIFIED,2025,Part-Time,Median,,Unreliable/unavailable (ONS x); review industry code
+A,"AGRICULTURE, FORESTRY AND FISHING",2025,Part-Time,Mean,-0.1,Published
+01,"Crop and animal production, hunting and related service activities",2025,Part-Time,Mean,-0.4,Published
+02,Forestry and logging,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+03,Fishing and aquaculture,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+B,MINING AND QUARRYING,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+05,Mining of coal and lignite,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+07,Mining of metal ores,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+08,Other mining and quarrying,2025,Part-Time,Mean,6.4,Published
+09,Mining support service activities,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+C,MANUFACTURING,2025,Part-Time,Mean,4.1,Published
+10,Manufacture of food products,2025,Part-Time,Mean,2.8,Published
+11,Manufacture of beverages,2025,Part-Time,Mean,9.8,Published
+12,Manufacture of tobacco products,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+13,Manufacture of textiles,2025,Part-Time,Mean,-13.9,Published
+14,Manufacture of wearing apparel,2025,Part-Time,Mean,2.4,Published
+15,Manufacture of leather and related products,2025,Part-Time,Mean,-20.3,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2025,Part-Time,Mean,0.7,Published
+17,Manufacture of paper and paper products,2025,Part-Time,Mean,-16.4,Published
+18,Printing and reproduction of recorded media,2025,Part-Time,Mean,12.4,Published
+19,Manufacture of coke and refined petroleum products,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+20,Manufacture of chemicals and chemical products,2025,Part-Time,Mean,-27.1,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+22,Manufacture of rubber and plastic products,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+23,Manufacture of other non-metallic mineral products,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+24,Manufacture of basic metals,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+25,"Manufacture of fabricated metal products, except machinery and equipment",2025,Part-Time,Mean,2.1,Published
+26,"Manufacture of computer, electronic and optical products",2025,Part-Time,Mean,8.0,Published
+27,Manufacture of electrical equipment,2025,Part-Time,Mean,17.2,Published
+28,Manufacture of machinery and equipment n.e.c.,2025,Part-Time,Mean,14.1,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2025,Part-Time,Mean,16.9,Published
+30,Manufacture of other transport equipment,2025,Part-Time,Mean,3.6,Published
+31,Manufacture of furniture,2025,Part-Time,Mean,-9.4,Published
+32,Other manufacturing,2025,Part-Time,Mean,21.9,Published
+33,Repair and installation of machinery and equipment,2025,Part-Time,Mean,6.5,Published
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+35,"Electricity, gas, steam and air conditioning supply",2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+36,"Water collection, treatment and supply",2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+37,Sewerage,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+38,"Waste collection, treatment and disposal activities; materials recovery",2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+39,Remediation activities and other waste management services,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+F,CONSTRUCTION,2025,Part-Time,Mean,9.1,Published
+41,Construction of buildings,2025,Part-Time,Mean,9.3,Published
+42,Civil engineering,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+43,Specialised construction activities,2025,Part-Time,Mean,3.9,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2025,Part-Time,Mean,8.3,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+46,"Wholesale trade, except of motor vehicles and motorcycles",2025,Part-Time,Mean,4.3,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2025,Part-Time,Mean,5.1,Published
+H,TRANSPORTATION AND STORAGE,2025,Part-Time,Mean,30.7,Published
+49,Land transport and transport via pipelines,2025,Part-Time,Mean,10.1,Published
+50,Water transport,2025,Part-Time,Mean,0.5,Published
+51,Air transport,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+52,Warehousing and support activities for transportation,2025,Part-Time,Mean,4.9,Published
+53,Postal and courier activities,2025,Part-Time,Mean,-5.8,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2025,Part-Time,Mean,-0.4,Published
+55,Accommodation,2025,Part-Time,Mean,2.4,Published
+56,Food and beverage service activities,2025,Part-Time,Mean,-0.6,Published
+J,INFORMATION AND COMMUNICATION,2025,Part-Time,Mean,8.7,Published
+58,Publishing activities,2025,Part-Time,Mean,8.9,Published
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2025,Part-Time,Mean,-2.4,Published
+60,Programming and broadcasting activities,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+61,Telecommunications,2025,Part-Time,Mean,18.3,Published
+62,"Computer programming, consultancy and related activities",2025,Part-Time,Mean,17.2,Published
+63,Information service activities,2025,Part-Time,Mean,-26.2,Published
+K,FINANCIAL AND INSURANCE ACTIVITIES,2025,Part-Time,Mean,29.0,Published
+64,"Financial service activities, except insurance and pension funding",2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2025,Part-Time,Mean,-60.3,Published
+66,Activities auxiliary to financial services and insurance activities,2025,Part-Time,Mean,14.8,Published
+L,REAL ESTATE ACTIVITIES,2025,Part-Time,Mean,13.1,Published
+68,Real estate activities,2025,Part-Time,Mean,13.1,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2025,Part-Time,Mean,7.7,Published
+69,Legal and accounting activities,2025,Part-Time,Mean,14.5,Published
+70,Activities of head offices; management consultancy activities,2025,Part-Time,Mean,3.0,Published
+71,Architectural and engineering activities; technical testing and analysis,2025,Part-Time,Mean,17.4,Published
+72,Scientific research and development,2025,Part-Time,Mean,-14.3,Published
+73,Advertising and market research,2025,Part-Time,Mean,-2.5,Published
+74,"Other professional, scientific and technical activities",2025,Part-Time,Mean,-2.8,Published
+75,Veterinary activities,2025,Part-Time,Mean,5.8,Published
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2025,Part-Time,Mean,0.6,Published
+77,Rental and leasing activities,2025,Part-Time,Mean,-11.6,Published
+78,Employment activities,2025,Part-Time,Mean,-3.0,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+80,Security and investigation activities,2025,Part-Time,Mean,-2.3,Published
+81,Services to buildings and landscape activities,2025,Part-Time,Mean,3.3,Published
+82,"Office administrative, office support and other business support activities",2025,Part-Time,Mean,5.4,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2025,Part-Time,Mean,12.2,Published
+84,Public administration and defence; compulsory social security,2025,Part-Time,Mean,12.2,Published
+P,EDUCATION,2025,Part-Time,Mean,17.5,Published
+85,Education,2025,Part-Time,Mean,17.5,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2025,Part-Time,Mean,30.9,Published
+86,Human health activities,2025,Part-Time,Mean,39.1,Published
+87,Residential care activities,2025,Part-Time,Mean,5.6,Published
+88,Social work activities without accommodation,2025,Part-Time,Mean,6.7,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2025,Part-Time,Mean,10.9,Published
+90,"Creative, arts and entertainment activities",2025,Part-Time,Mean,-13.0,Published
+91,"Libraries, archives, museums and other cultural activities",2025,Part-Time,Mean,3.1,Published
+92,Gambling and betting activities,2025,Part-Time,Mean,14.4,Published
+93,Sports activities and amusement and recreation activities,2025,Part-Time,Mean,16.6,Published
+S,OTHER SERVICE ACTIVITIES,2025,Part-Time,Mean,0.0,Published
+94,Activities of membership organisations,2025,Part-Time,Mean,-6.2,Published
+95,Repair of computers and personal and household goods,2025,Part-Time,Mean,22.3,Published
+96,Other personal service activities,2025,Part-Time,Mean,3.4,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2025,Part-Time,Mean,-3.1,Published
+97,Activities of households as employers of domestic personnel,2025,Part-Time,Mean,-3.1,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+99,Activities of extraterritorial organisations and bodies,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+,NOT CLASSIFIED,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x); review industry code

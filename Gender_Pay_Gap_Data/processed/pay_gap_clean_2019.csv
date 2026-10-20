@@ -1,0 +1,661 @@
+industry_code,industry,year,working_pattern,gap_measure,gap_percent,quality_flag
+A,"AGRICULTURE, FORESTRY AND FISHING",2019,All employees,Median,9.2,Published
+01,"Crop and animal production, hunting and related service activities",2019,All employees,Median,7.4,Published
+02,Forestry and logging,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+03,Fishing and aquaculture,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+B,MINING AND QUARRYING,2019,All employees,Median,-16.2,Published
+05,Mining of coal and lignite,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+07,Mining of metal ores,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+08,Other mining and quarrying,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+09,Mining support service activities,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+C,MANUFACTURING,2019,All employees,Median,18.1,Published
+10,Manufacture of food products,2019,All employees,Median,15.5,Published
+11,Manufacture of beverages,2019,All employees,Median,10.2,Published
+12,Manufacture of tobacco products,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+13,Manufacture of textiles,2019,All employees,Median,21.8,Published
+14,Manufacture of wearing apparel,2019,All employees,Median,-1.7,Published
+15,Manufacture of leather and related products,2019,All employees,Median,17.9,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2019,All employees,Median,-3.4,Published
+17,Manufacture of paper and paper products,2019,All employees,Median,10.2,Published
+18,Printing and reproduction of recorded media,2019,All employees,Median,8.4,Published
+19,Manufacture of coke and refined petroleum products,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+20,Manufacture of chemicals and chemical products,2019,All employees,Median,13.2,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2019,All employees,Median,9.8,Published
+22,Manufacture of rubber and plastic products,2019,All employees,Median,19.4,Published
+23,Manufacture of other non-metallic mineral products,2019,All employees,Median,11.8,Published
+24,Manufacture of basic metals,2019,All employees,Median,-21.8,Published
+25,"Manufacture of fabricated metal products, except machinery and equipment",2019,All employees,Median,11.1,Published
+26,"Manufacture of computer, electronic and optical products",2019,All employees,Median,35.4,Published
+27,Manufacture of electrical equipment,2019,All employees,Median,20.4,Published
+28,Manufacture of machinery and equipment n.e.c.,2019,All employees,Median,16.0,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2019,All employees,Median,11.8,Published
+30,Manufacture of other transport equipment,2019,All employees,Median,12.9,Published
+31,Manufacture of furniture,2019,All employees,Median,-4.6,Published
+32,Other manufacturing,2019,All employees,Median,13.3,Published
+33,Repair and installation of machinery and equipment,2019,All employees,Median,17.2,Published
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2019,All employees,Median,23.8,Published
+35,"Electricity, gas, steam and air conditioning supply",2019,All employees,Median,23.8,Published
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2019,All employees,Median,3.8,Published
+36,"Water collection, treatment and supply",2019,All employees,Median,10.8,Published
+37,Sewerage,2019,All employees,Median,25.1,Published
+38,"Waste collection, treatment and disposal activities; materials recovery",2019,All employees,Median,-16.6,Published
+39,Remediation activities and other waste management services,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+F,CONSTRUCTION,2019,All employees,Median,16.0,Published
+41,Construction of buildings,2019,All employees,Median,16.1,Published
+42,Civil engineering,2019,All employees,Median,15.0,Published
+43,Specialised construction activities,2019,All employees,Median,17.7,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2019,All employees,Median,17.1,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2019,All employees,Median,14.8,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2019,All employees,Median,7.4,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2019,All employees,Median,9.5,Published
+H,TRANSPORTATION AND STORAGE,2019,All employees,Median,5.6,Published
+49,Land transport and transport via pipelines,2019,All employees,Median,9.5,Published
+50,Water transport,2019,All employees,Median,17.1,Published
+51,Air transport,2019,All employees,Median,47.6,Published
+52,Warehousing and support activities for transportation,2019,All employees,Median,5.7,Published
+53,Postal and courier activities,2019,All employees,Median,5.9,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2019,All employees,Median,4.9,Published
+55,Accommodation,2019,All employees,Median,7.5,Published
+56,Food and beverage service activities,2019,All employees,Median,3.7,Published
+J,INFORMATION AND COMMUNICATION,2019,All employees,Median,18.2,Published
+58,Publishing activities,2019,All employees,Median,15.3,Published
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2019,All employees,Median,1.5,Published
+60,Programming and broadcasting activities,2019,All employees,Median,17.6,Published
+61,Telecommunications,2019,All employees,Median,12.1,Published
+62,"Computer programming, consultancy and related activities",2019,All employees,Median,18.9,Published
+63,Information service activities,2019,All employees,Median,22.7,Published
+K,FINANCIAL AND INSURANCE ACTIVITIES,2019,All employees,Median,34.2,Published
+64,"Financial service activities, except insurance and pension funding",2019,All employees,Median,40.1,Published
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2019,All employees,Median,23.8,Published
+66,Activities auxiliary to financial services and insurance activities,2019,All employees,Median,31.4,Published
+L,REAL ESTATE ACTIVITIES,2019,All employees,Median,15.5,Published
+68,Real estate activities,2019,All employees,Median,15.5,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2019,All employees,Median,24.0,Published
+69,Legal and accounting activities,2019,All employees,Median,28.3,Published
+70,Activities of head offices; management consultancy activities,2019,All employees,Median,23.1,Published
+71,Architectural and engineering activities; technical testing and analysis,2019,All employees,Median,19.5,Published
+72,Scientific research and development,2019,All employees,Median,15.0,Published
+73,Advertising and market research,2019,All employees,Median,18.9,Published
+74,"Other professional, scientific and technical activities",2019,All employees,Median,22.8,Published
+75,Veterinary activities,2019,All employees,Median,39.2,Published
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2019,All employees,Median,8.1,Published
+77,Rental and leasing activities,2019,All employees,Median,0.9,Published
+78,Employment activities,2019,All employees,Median,-7.4,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2019,All employees,Median,28.9,Published
+80,Security and investigation activities,2019,All employees,Median,0.2,Published
+81,Services to buildings and landscape activities,2019,All employees,Median,14.7,Published
+82,"Office administrative, office support and other business support activities",2019,All employees,Median,17.1,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2019,All employees,Median,13.3,Published
+84,Public administration and defence; compulsory social security,2019,All employees,Median,13.3,Published
+P,EDUCATION,2019,All employees,Median,25.4,Published
+85,Education,2019,All employees,Median,25.4,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2019,All employees,Median,17.6,Published
+86,Human health activities,2019,All employees,Median,16.6,Published
+87,Residential care activities,2019,All employees,Median,6.7,Published
+88,Social work activities without accommodation,2019,All employees,Median,14.7,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2019,All employees,Median,11.4,Published
+90,"Creative, arts and entertainment activities",2019,All employees,Median,17.2,Published
+91,"Libraries, archives, museums and other cultural activities",2019,All employees,Median,-1.8,Published
+92,Gambling and betting activities,2019,All employees,Median,16.0,Published
+93,Sports activities and amusement and recreation activities,2019,All employees,Median,9.8,Published
+S,OTHER SERVICE ACTIVITIES,2019,All employees,Median,21.2,Published
+94,Activities of membership organisations,2019,All employees,Median,12.0,Published
+95,Repair of computers and personal and household goods,2019,All employees,Median,21.6,Published
+96,Other personal service activities,2019,All employees,Median,19.4,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2019,All employees,Median,-6.1,Published
+97,Activities of households as employers of domestic personnel,2019,All employees,Median,-6.1,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2019,All employees,Median,,Unreliable/unavailable (ONS x)
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2019,All employees,Median,-10.7,Published
+99,Activities of extraterritorial organisations and bodies,2019,All employees,Median,-10.7,Published
+,NOT CLASSIFIED,2019,All employees,Median,0.9,Published; review industry code
+A,"AGRICULTURE, FORESTRY AND FISHING",2019,All employees,Mean,8.5,Published
+01,"Crop and animal production, hunting and related service activities",2019,All employees,Mean,6.2,Published
+02,Forestry and logging,2019,All employees,Mean,20.4,Published
+03,Fishing and aquaculture,2019,All employees,Mean,,Unreliable/unavailable (ONS x)
+B,MINING AND QUARRYING,2019,All employees,Mean,-3.7,Published
+05,Mining of coal and lignite,2019,All employees,Mean,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2019,All employees,Mean,18.1,Published
+07,Mining of metal ores,2019,All employees,Mean,,Unreliable/unavailable (ONS x)
+08,Other mining and quarrying,2019,All employees,Mean,6.0,Published
+09,Mining support service activities,2019,All employees,Mean,8.9,Published
+C,MANUFACTURING,2019,All employees,Mean,14.1,Published
+10,Manufacture of food products,2019,All employees,Mean,12.1,Published
+11,Manufacture of beverages,2019,All employees,Mean,8.0,Published
+12,Manufacture of tobacco products,2019,All employees,Mean,,Unreliable/unavailable (ONS x)
+13,Manufacture of textiles,2019,All employees,Mean,29.9,Published
+14,Manufacture of wearing apparel,2019,All employees,Mean,14.2,Published
+15,Manufacture of leather and related products,2019,All employees,Mean,22.4,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2019,All employees,Mean,-0.4,Published
+17,Manufacture of paper and paper products,2019,All employees,Mean,8.0,Published
+18,Printing and reproduction of recorded media,2019,All employees,Mean,12.1,Published
+19,Manufacture of coke and refined petroleum products,2019,All employees,Mean,37.7,Published
+20,Manufacture of chemicals and chemical products,2019,All employees,Mean,8.2,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2019,All employees,Mean,20.2,Published
+22,Manufacture of rubber and plastic products,2019,All employees,Mean,21.7,Published
+23,Manufacture of other non-metallic mineral products,2019,All employees,Mean,3.9,Published
+24,Manufacture of basic metals,2019,All employees,Mean,-10.1,Published
+25,"Manufacture of fabricated metal products, except machinery and equipment",2019,All employees,Mean,8.9,Published
+26,"Manufacture of computer, electronic and optical products",2019,All employees,Mean,26.6,Published
+27,Manufacture of electrical equipment,2019,All employees,Mean,19.0,Published
+28,Manufacture of machinery and equipment n.e.c.,2019,All employees,Mean,11.6,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2019,All employees,Mean,8.4,Published
+30,Manufacture of other transport equipment,2019,All employees,Mean,12.6,Published
+31,Manufacture of furniture,2019,All employees,Mean,-15.2,Published
+32,Other manufacturing,2019,All employees,Mean,12.8,Published
+33,Repair and installation of machinery and equipment,2019,All employees,Mean,14.9,Published
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2019,All employees,Mean,17.3,Published
+35,"Electricity, gas, steam and air conditioning supply",2019,All employees,Mean,17.3,Published
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2019,All employees,Mean,-5.5,Published
+36,"Water collection, treatment and supply",2019,All employees,Mean,-0.4,Published
+37,Sewerage,2019,All employees,Mean,27.8,Published
+38,"Waste collection, treatment and disposal activities; materials recovery",2019,All employees,Mean,-10.9,Published
+39,Remediation activities and other waste management services,2019,All employees,Mean,24.1,Published
+F,CONSTRUCTION,2019,All employees,Mean,11.4,Published
+41,Construction of buildings,2019,All employees,Mean,13.9,Published
+42,Civil engineering,2019,All employees,Mean,11.3,Published
+43,Specialised construction activities,2019,All employees,Mean,13.1,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2019,All employees,Mean,17.5,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2019,All employees,Mean,11.8,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2019,All employees,Mean,9.1,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2019,All employees,Mean,17.2,Published
+H,TRANSPORTATION AND STORAGE,2019,All employees,Mean,4.0,Published
+49,Land transport and transport via pipelines,2019,All employees,Mean,5.7,Published
+50,Water transport,2019,All employees,Mean,16.9,Published
+51,Air transport,2019,All employees,Mean,44.8,Published
+52,Warehousing and support activities for transportation,2019,All employees,Mean,2.6,Published
+53,Postal and courier activities,2019,All employees,Mean,5.5,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2019,All employees,Mean,9.4,Published
+55,Accommodation,2019,All employees,Mean,11.7,Published
+56,Food and beverage service activities,2019,All employees,Mean,8.9,Published
+J,INFORMATION AND COMMUNICATION,2019,All employees,Mean,14.2,Published
+58,Publishing activities,2019,All employees,Mean,15.2,Published
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2019,All employees,Mean,12.1,Published
+60,Programming and broadcasting activities,2019,All employees,Mean,6.7,Published
+61,Telecommunications,2019,All employees,Mean,11.1,Published
+62,"Computer programming, consultancy and related activities",2019,All employees,Mean,14.0,Published
+63,Information service activities,2019,All employees,Mean,17.7,Published
+K,FINANCIAL AND INSURANCE ACTIVITIES,2019,All employees,Mean,32.6,Published
+64,"Financial service activities, except insurance and pension funding",2019,All employees,Mean,35.3,Published
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2019,All employees,Mean,19.9,Published
+66,Activities auxiliary to financial services and insurance activities,2019,All employees,Mean,33.3,Published
+L,REAL ESTATE ACTIVITIES,2019,All employees,Mean,16.3,Published
+68,Real estate activities,2019,All employees,Mean,16.3,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2019,All employees,Mean,22.9,Published
+69,Legal and accounting activities,2019,All employees,Mean,27.0,Published
+70,Activities of head offices; management consultancy activities,2019,All employees,Mean,25.6,Published
+71,Architectural and engineering activities; technical testing and analysis,2019,All employees,Mean,18.9,Published
+72,Scientific research and development,2019,All employees,Mean,12.1,Published
+73,Advertising and market research,2019,All employees,Mean,26.3,Published
+74,"Other professional, scientific and technical activities",2019,All employees,Mean,20.1,Published
+75,Veterinary activities,2019,All employees,Mean,32.2,Published
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2019,All employees,Mean,8.1,Published
+77,Rental and leasing activities,2019,All employees,Mean,-2.1,Published
+78,Employment activities,2019,All employees,Mean,-0.6,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2019,All employees,Mean,21.8,Published
+80,Security and investigation activities,2019,All employees,Mean,9.2,Published
+81,Services to buildings and landscape activities,2019,All employees,Mean,15.9,Published
+82,"Office administrative, office support and other business support activities",2019,All employees,Mean,17.8,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2019,All employees,Mean,9.0,Published
+84,Public administration and defence; compulsory social security,2019,All employees,Mean,9.0,Published
+P,EDUCATION,2019,All employees,Mean,17.0,Published
+85,Education,2019,All employees,Mean,17.0,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2019,All employees,Mean,23.3,Published
+86,Human health activities,2019,All employees,Mean,24.2,Published
+87,Residential care activities,2019,All employees,Mean,14.5,Published
+88,Social work activities without accommodation,2019,All employees,Mean,19.4,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2019,All employees,Mean,25.7,Published
+90,"Creative, arts and entertainment activities",2019,All employees,Mean,25.8,Published
+91,"Libraries, archives, museums and other cultural activities",2019,All employees,Mean,0.7,Published
+92,Gambling and betting activities,2019,All employees,Mean,23.6,Published
+93,Sports activities and amusement and recreation activities,2019,All employees,Mean,31.4,Published
+S,OTHER SERVICE ACTIVITIES,2019,All employees,Mean,18.4,Published
+94,Activities of membership organisations,2019,All employees,Mean,9.0,Published
+95,Repair of computers and personal and household goods,2019,All employees,Mean,15.0,Published
+96,Other personal service activities,2019,All employees,Mean,22.6,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2019,All employees,Mean,0.6,Published
+97,Activities of households as employers of domestic personnel,2019,All employees,Mean,0.6,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2019,All employees,Mean,,Unreliable/unavailable (ONS x)
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2019,All employees,Mean,3.9,Published
+99,Activities of extraterritorial organisations and bodies,2019,All employees,Mean,3.9,Published
+,NOT CLASSIFIED,2019,All employees,Mean,27.4,Published; review industry code
+A,"AGRICULTURE, FORESTRY AND FISHING",2019,Full-Time,Median,10.4,Published
+01,"Crop and animal production, hunting and related service activities",2019,Full-Time,Median,8.5,Published
+02,Forestry and logging,2019,Full-Time,Median,22.6,Published
+03,Fishing and aquaculture,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+B,MINING AND QUARRYING,2019,Full-Time,Median,-17.5,Published
+05,Mining of coal and lignite,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+07,Mining of metal ores,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+08,Other mining and quarrying,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+09,Mining support service activities,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+C,MANUFACTURING,2019,Full-Time,Median,15.5,Published
+10,Manufacture of food products,2019,Full-Time,Median,13.4,Published
+11,Manufacture of beverages,2019,Full-Time,Median,10.3,Published
+12,Manufacture of tobacco products,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+13,Manufacture of textiles,2019,Full-Time,Median,23.4,Published
+14,Manufacture of wearing apparel,2019,Full-Time,Median,2.5,Published
+15,Manufacture of leather and related products,2019,Full-Time,Median,20.4,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2019,Full-Time,Median,-9.2,Published
+17,Manufacture of paper and paper products,2019,Full-Time,Median,1.9,Published
+18,Printing and reproduction of recorded media,2019,Full-Time,Median,2.0,Published
+19,Manufacture of coke and refined petroleum products,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+20,Manufacture of chemicals and chemical products,2019,Full-Time,Median,12.8,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2019,Full-Time,Median,9.4,Published
+22,Manufacture of rubber and plastic products,2019,Full-Time,Median,18.2,Published
+23,Manufacture of other non-metallic mineral products,2019,Full-Time,Median,12.2,Published
+24,Manufacture of basic metals,2019,Full-Time,Median,-16.9,Published
+25,"Manufacture of fabricated metal products, except machinery and equipment",2019,Full-Time,Median,4.0,Published
+26,"Manufacture of computer, electronic and optical products",2019,Full-Time,Median,33.4,Published
+27,Manufacture of electrical equipment,2019,Full-Time,Median,22.2,Published
+28,Manufacture of machinery and equipment n.e.c.,2019,Full-Time,Median,14.4,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2019,Full-Time,Median,9.8,Published
+30,Manufacture of other transport equipment,2019,Full-Time,Median,10.1,Published
+31,Manufacture of furniture,2019,Full-Time,Median,-5.0,Published
+32,Other manufacturing,2019,Full-Time,Median,13.8,Published
+33,Repair and installation of machinery and equipment,2019,Full-Time,Median,16.0,Published
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2019,Full-Time,Median,17.9,Published
+35,"Electricity, gas, steam and air conditioning supply",2019,Full-Time,Median,17.9,Published
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2019,Full-Time,Median,-1.8,Published
+36,"Water collection, treatment and supply",2019,Full-Time,Median,6.1,Published
+37,Sewerage,2019,Full-Time,Median,18.4,Published
+38,"Waste collection, treatment and disposal activities; materials recovery",2019,Full-Time,Median,-20.1,Published
+39,Remediation activities and other waste management services,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+F,CONSTRUCTION,2019,Full-Time,Median,8.6,Published
+41,Construction of buildings,2019,Full-Time,Median,13.9,Published
+42,Civil engineering,2019,Full-Time,Median,3.5,Published
+43,Specialised construction activities,2019,Full-Time,Median,13.5,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2019,Full-Time,Median,10.1,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2019,Full-Time,Median,12.2,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2019,Full-Time,Median,3.0,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2019,Full-Time,Median,10.1,Published
+H,TRANSPORTATION AND STORAGE,2019,Full-Time,Median,1.1,Published
+49,Land transport and transport via pipelines,2019,Full-Time,Median,-1.1,Published
+50,Water transport,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+51,Air transport,2019,Full-Time,Median,48.5,Published
+52,Warehousing and support activities for transportation,2019,Full-Time,Median,3.1,Published
+53,Postal and courier activities,2019,Full-Time,Median,3.2,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2019,Full-Time,Median,5.9,Published
+55,Accommodation,2019,Full-Time,Median,7.7,Published
+56,Food and beverage service activities,2019,Full-Time,Median,5.4,Published
+J,INFORMATION AND COMMUNICATION,2019,Full-Time,Median,14.4,Published
+58,Publishing activities,2019,Full-Time,Median,13.1,Published
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2019,Full-Time,Median,0.9,Published
+60,Programming and broadcasting activities,2019,Full-Time,Median,20.3,Published
+61,Telecommunications,2019,Full-Time,Median,10.9,Published
+62,"Computer programming, consultancy and related activities",2019,Full-Time,Median,14.4,Published
+63,Information service activities,2019,Full-Time,Median,10.2,Published
+K,FINANCIAL AND INSURANCE ACTIVITIES,2019,Full-Time,Median,28.1,Published
+64,"Financial service activities, except insurance and pension funding",2019,Full-Time,Median,32.9,Published
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2019,Full-Time,Median,21.9,Published
+66,Activities auxiliary to financial services and insurance activities,2019,Full-Time,Median,28.8,Published
+L,REAL ESTATE ACTIVITIES,2019,Full-Time,Median,10.0,Published
+68,Real estate activities,2019,Full-Time,Median,10.0,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2019,Full-Time,Median,20.1,Published
+69,Legal and accounting activities,2019,Full-Time,Median,26.2,Published
+70,Activities of head offices; management consultancy activities,2019,Full-Time,Median,18.2,Published
+71,Architectural and engineering activities; technical testing and analysis,2019,Full-Time,Median,16.9,Published
+72,Scientific research and development,2019,Full-Time,Median,11.5,Published
+73,Advertising and market research,2019,Full-Time,Median,15.2,Published
+74,"Other professional, scientific and technical activities",2019,Full-Time,Median,15.8,Published
+75,Veterinary activities,2019,Full-Time,Median,37.4,Published
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2019,Full-Time,Median,4.2,Published
+77,Rental and leasing activities,2019,Full-Time,Median,-2.0,Published
+78,Employment activities,2019,Full-Time,Median,-4.2,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2019,Full-Time,Median,21.0,Published
+80,Security and investigation activities,2019,Full-Time,Median,0.2,Published
+81,Services to buildings and landscape activities,2019,Full-Time,Median,10.0,Published
+82,"Office administrative, office support and other business support activities",2019,Full-Time,Median,14.6,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2019,Full-Time,Median,7.5,Published
+84,Public administration and defence; compulsory social security,2019,Full-Time,Median,7.5,Published
+P,EDUCATION,2019,Full-Time,Median,12.1,Published
+85,Education,2019,Full-Time,Median,12.1,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2019,Full-Time,Median,14.0,Published
+86,Human health activities,2019,Full-Time,Median,15.7,Published
+87,Residential care activities,2019,Full-Time,Median,6.5,Published
+88,Social work activities without accommodation,2019,Full-Time,Median,18.3,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2019,Full-Time,Median,10.1,Published
+90,"Creative, arts and entertainment activities",2019,Full-Time,Median,7.2,Published
+91,"Libraries, archives, museums and other cultural activities",2019,Full-Time,Median,0.2,Published
+92,Gambling and betting activities,2019,Full-Time,Median,16.6,Published
+93,Sports activities and amusement and recreation activities,2019,Full-Time,Median,15.6,Published
+S,OTHER SERVICE ACTIVITIES,2019,Full-Time,Median,12.7,Published
+94,Activities of membership organisations,2019,Full-Time,Median,2.5,Published
+95,Repair of computers and personal and household goods,2019,Full-Time,Median,14.3,Published
+96,Other personal service activities,2019,Full-Time,Median,17.9,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2019,Full-Time,Median,4.0,Published
+97,Activities of households as employers of domestic personnel,2019,Full-Time,Median,4.0,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2019,Full-Time,Median,,Unreliable/unavailable (ONS x)
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2019,Full-Time,Median,-10.7,Published
+99,Activities of extraterritorial organisations and bodies,2019,Full-Time,Median,-10.7,Published
+,NOT CLASSIFIED,2019,Full-Time,Median,,Unreliable/unavailable (ONS x); review industry code
+A,"AGRICULTURE, FORESTRY AND FISHING",2019,Full-Time,Mean,7.7,Published
+01,"Crop and animal production, hunting and related service activities",2019,Full-Time,Mean,5.6,Published
+02,Forestry and logging,2019,Full-Time,Mean,22.1,Published
+03,Fishing and aquaculture,2019,Full-Time,Mean,,Unreliable/unavailable (ONS x)
+B,MINING AND QUARRYING,2019,Full-Time,Mean,-5.0,Published
+05,Mining of coal and lignite,2019,Full-Time,Mean,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2019,Full-Time,Mean,17.5,Published
+07,Mining of metal ores,2019,Full-Time,Mean,,Unreliable/unavailable (ONS x)
+08,Other mining and quarrying,2019,Full-Time,Mean,-1.7,Published
+09,Mining support service activities,2019,Full-Time,Mean,9.9,Published
+C,MANUFACTURING,2019,Full-Time,Mean,12.7,Published
+10,Manufacture of food products,2019,Full-Time,Mean,10.6,Published
+11,Manufacture of beverages,2019,Full-Time,Mean,7.1,Published
+12,Manufacture of tobacco products,2019,Full-Time,Mean,,Unreliable/unavailable (ONS x)
+13,Manufacture of textiles,2019,Full-Time,Mean,29.8,Published
+14,Manufacture of wearing apparel,2019,Full-Time,Mean,17.3,Published
+15,Manufacture of leather and related products,2019,Full-Time,Mean,23.3,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2019,Full-Time,Mean,-3.0,Published
+17,Manufacture of paper and paper products,2019,Full-Time,Mean,6.1,Published
+18,Printing and reproduction of recorded media,2019,Full-Time,Mean,9.7,Published
+19,Manufacture of coke and refined petroleum products,2019,Full-Time,Mean,37.8,Published
+20,Manufacture of chemicals and chemical products,2019,Full-Time,Mean,7.2,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2019,Full-Time,Mean,20.4,Published
+22,Manufacture of rubber and plastic products,2019,Full-Time,Mean,21.0,Published
+23,Manufacture of other non-metallic mineral products,2019,Full-Time,Mean,5.0,Published
+24,Manufacture of basic metals,2019,Full-Time,Mean,-9.7,Published
+25,"Manufacture of fabricated metal products, except machinery and equipment",2019,Full-Time,Mean,6.2,Published
+26,"Manufacture of computer, electronic and optical products",2019,Full-Time,Mean,25.7,Published
+27,Manufacture of electrical equipment,2019,Full-Time,Mean,18.8,Published
+28,Manufacture of machinery and equipment n.e.c.,2019,Full-Time,Mean,10.2,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2019,Full-Time,Mean,6.7,Published
+30,Manufacture of other transport equipment,2019,Full-Time,Mean,12.4,Published
+31,Manufacture of furniture,2019,Full-Time,Mean,-13.4,Published
+32,Other manufacturing,2019,Full-Time,Mean,12.2,Published
+33,Repair and installation of machinery and equipment,2019,Full-Time,Mean,15.3,Published
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2019,Full-Time,Mean,13.9,Published
+35,"Electricity, gas, steam and air conditioning supply",2019,Full-Time,Mean,13.9,Published
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2019,Full-Time,Mean,-8.3,Published
+36,"Water collection, treatment and supply",2019,Full-Time,Mean,-2.9,Published
+37,Sewerage,2019,Full-Time,Mean,26.7,Published
+38,"Waste collection, treatment and disposal activities; materials recovery",2019,Full-Time,Mean,-13.3,Published
+39,Remediation activities and other waste management services,2019,Full-Time,Mean,14.4,Published
+F,CONSTRUCTION,2019,Full-Time,Mean,7.1,Published
+41,Construction of buildings,2019,Full-Time,Mean,10.7,Published
+42,Civil engineering,2019,Full-Time,Mean,7.5,Published
+43,Specialised construction activities,2019,Full-Time,Mean,10.2,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2019,Full-Time,Mean,11.8,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2019,Full-Time,Mean,11.8,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2019,Full-Time,Mean,7.2,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2019,Full-Time,Mean,13.3,Published
+H,TRANSPORTATION AND STORAGE,2019,Full-Time,Mean,1.1,Published
+49,Land transport and transport via pipelines,2019,Full-Time,Mean,1.9,Published
+50,Water transport,2019,Full-Time,Mean,13.3,Published
+51,Air transport,2019,Full-Time,Mean,46.7,Published
+52,Warehousing and support activities for transportation,2019,Full-Time,Mean,0.4,Published
+53,Postal and courier activities,2019,Full-Time,Mean,2.6,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2019,Full-Time,Mean,6.8,Published
+55,Accommodation,2019,Full-Time,Mean,8.3,Published
+56,Food and beverage service activities,2019,Full-Time,Mean,6.4,Published
+J,INFORMATION AND COMMUNICATION,2019,Full-Time,Mean,12.5,Published
+58,Publishing activities,2019,Full-Time,Mean,13.7,Published
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2019,Full-Time,Mean,11.2,Published
+60,Programming and broadcasting activities,2019,Full-Time,Mean,14.5,Published
+61,Telecommunications,2019,Full-Time,Mean,9.6,Published
+62,"Computer programming, consultancy and related activities",2019,Full-Time,Mean,11.3,Published
+63,Information service activities,2019,Full-Time,Mean,15.4,Published
+K,FINANCIAL AND INSURANCE ACTIVITIES,2019,Full-Time,Mean,30.3,Published
+64,"Financial service activities, except insurance and pension funding",2019,Full-Time,Mean,32.3,Published
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2019,Full-Time,Mean,18.1,Published
+66,Activities auxiliary to financial services and insurance activities,2019,Full-Time,Mean,31.9,Published
+L,REAL ESTATE ACTIVITIES,2019,Full-Time,Mean,13.7,Published
+68,Real estate activities,2019,Full-Time,Mean,13.7,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2019,Full-Time,Mean,21.3,Published
+69,Legal and accounting activities,2019,Full-Time,Mean,25.6,Published
+70,Activities of head offices; management consultancy activities,2019,Full-Time,Mean,23.7,Published
+71,Architectural and engineering activities; technical testing and analysis,2019,Full-Time,Mean,18.6,Published
+72,Scientific research and development,2019,Full-Time,Mean,9.6,Published
+73,Advertising and market research,2019,Full-Time,Mean,24.2,Published
+74,"Other professional, scientific and technical activities",2019,Full-Time,Mean,18.6,Published
+75,Veterinary activities,2019,Full-Time,Mean,32.9,Published
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2019,Full-Time,Mean,6.1,Published
+77,Rental and leasing activities,2019,Full-Time,Mean,-3.8,Published
+78,Employment activities,2019,Full-Time,Mean,3.1,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2019,Full-Time,Mean,18.6,Published
+80,Security and investigation activities,2019,Full-Time,Mean,8.8,Published
+81,Services to buildings and landscape activities,2019,Full-Time,Mean,9.3,Published
+82,"Office administrative, office support and other business support activities",2019,Full-Time,Mean,15.4,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2019,Full-Time,Mean,6.2,Published
+84,Public administration and defence; compulsory social security,2019,Full-Time,Mean,6.2,Published
+P,EDUCATION,2019,Full-Time,Mean,12.4,Published
+85,Education,2019,Full-Time,Mean,12.4,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2019,Full-Time,Mean,22.2,Published
+86,Human health activities,2019,Full-Time,Mean,22.2,Published
+87,Residential care activities,2019,Full-Time,Mean,13.9,Published
+88,Social work activities without accommodation,2019,Full-Time,Mean,19.8,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2019,Full-Time,Mean,25.1,Published
+90,"Creative, arts and entertainment activities",2019,Full-Time,Mean,23.0,Published
+91,"Libraries, archives, museums and other cultural activities",2019,Full-Time,Mean,1.9,Published
+92,Gambling and betting activities,2019,Full-Time,Mean,22.1,Published
+93,Sports activities and amusement and recreation activities,2019,Full-Time,Mean,31.4,Published
+S,OTHER SERVICE ACTIVITIES,2019,Full-Time,Mean,14.5,Published
+94,Activities of membership organisations,2019,Full-Time,Mean,5.9,Published
+95,Repair of computers and personal and household goods,2019,Full-Time,Mean,10.1,Published
+96,Other personal service activities,2019,Full-Time,Mean,20.2,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2019,Full-Time,Mean,5.5,Published
+97,Activities of households as employers of domestic personnel,2019,Full-Time,Mean,5.5,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2019,Full-Time,Mean,,Unreliable/unavailable (ONS x)
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2019,Full-Time,Mean,3.9,Published
+99,Activities of extraterritorial organisations and bodies,2019,Full-Time,Mean,3.9,Published
+,NOT CLASSIFIED,2019,Full-Time,Mean,29.5,Published; review industry code
+A,"AGRICULTURE, FORESTRY AND FISHING",2019,Part-Time,Median,-2.6,Published
+01,"Crop and animal production, hunting and related service activities",2019,Part-Time,Median,-6.3,Published
+02,Forestry and logging,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+03,Fishing and aquaculture,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+B,MINING AND QUARRYING,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+05,Mining of coal and lignite,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+07,Mining of metal ores,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+08,Other mining and quarrying,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+09,Mining support service activities,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+C,MANUFACTURING,2019,Part-Time,Median,12.4,Published
+10,Manufacture of food products,2019,Part-Time,Median,3.6,Published
+11,Manufacture of beverages,2019,Part-Time,Median,8.4,Published
+12,Manufacture of tobacco products,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+13,Manufacture of textiles,2019,Part-Time,Median,6.6,Published
+14,Manufacture of wearing apparel,2019,Part-Time,Median,0.0,Published
+15,Manufacture of leather and related products,2019,Part-Time,Median,-1.4,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+17,Manufacture of paper and paper products,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+18,Printing and reproduction of recorded media,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+19,Manufacture of coke and refined petroleum products,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+20,Manufacture of chemicals and chemical products,2019,Part-Time,Median,-28.6,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+22,Manufacture of rubber and plastic products,2019,Part-Time,Median,7.9,Published
+23,Manufacture of other non-metallic mineral products,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+24,Manufacture of basic metals,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+25,"Manufacture of fabricated metal products, except machinery and equipment",2019,Part-Time,Median,22.5,Published
+26,"Manufacture of computer, electronic and optical products",2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+27,Manufacture of electrical equipment,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+28,Manufacture of machinery and equipment n.e.c.,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2019,Part-Time,Median,30.5,Published
+30,Manufacture of other transport equipment,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+31,Manufacture of furniture,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+32,Other manufacturing,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+33,Repair and installation of machinery and equipment,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+35,"Electricity, gas, steam and air conditioning supply",2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2019,Part-Time,Median,-5.9,Published
+36,"Water collection, treatment and supply",2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+37,Sewerage,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+38,"Waste collection, treatment and disposal activities; materials recovery",2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+39,Remediation activities and other waste management services,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+F,CONSTRUCTION,2019,Part-Time,Median,5.0,Published
+41,Construction of buildings,2019,Part-Time,Median,-8.6,Published
+42,Civil engineering,2019,Part-Time,Median,21.0,Published
+43,Specialised construction activities,2019,Part-Time,Median,5.6,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2019,Part-Time,Median,1.5,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2019,Part-Time,Median,-13.5,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2019,Part-Time,Median,-4.7,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2019,Part-Time,Median,1.8,Published
+H,TRANSPORTATION AND STORAGE,2019,Part-Time,Median,2.9,Published
+49,Land transport and transport via pipelines,2019,Part-Time,Median,5.4,Published
+50,Water transport,2019,Part-Time,Median,-3.8,Published
+51,Air transport,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+52,Warehousing and support activities for transportation,2019,Part-Time,Median,-16.9,Published
+53,Postal and courier activities,2019,Part-Time,Median,0.3,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2019,Part-Time,Median,-0.1,Published
+55,Accommodation,2019,Part-Time,Median,-0.7,Published
+56,Food and beverage service activities,2019,Part-Time,Median,0.0,Published
+J,INFORMATION AND COMMUNICATION,2019,Part-Time,Median,15.5,Published
+58,Publishing activities,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2019,Part-Time,Median,6.3,Published
+60,Programming and broadcasting activities,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+61,Telecommunications,2019,Part-Time,Median,-24.2,Published
+62,"Computer programming, consultancy and related activities",2019,Part-Time,Median,27.7,Published
+63,Information service activities,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+K,FINANCIAL AND INSURANCE ACTIVITIES,2019,Part-Time,Median,-9.4,Published
+64,"Financial service activities, except insurance and pension funding",2019,Part-Time,Median,-24.1,Published
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2019,Part-Time,Median,-16.9,Published
+66,Activities auxiliary to financial services and insurance activities,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+L,REAL ESTATE ACTIVITIES,2019,Part-Time,Median,11.6,Published
+68,Real estate activities,2019,Part-Time,Median,11.6,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2019,Part-Time,Median,20.5,Published
+69,Legal and accounting activities,2019,Part-Time,Median,26.6,Published
+70,Activities of head offices; management consultancy activities,2019,Part-Time,Median,29.6,Published
+71,Architectural and engineering activities; technical testing and analysis,2019,Part-Time,Median,17.3,Published
+72,Scientific research and development,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+73,Advertising and market research,2019,Part-Time,Median,10.4,Published
+74,"Other professional, scientific and technical activities",2019,Part-Time,Median,-0.1,Published
+75,Veterinary activities,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2019,Part-Time,Median,-1.8,Published
+77,Rental and leasing activities,2019,Part-Time,Median,-14.5,Published
+78,Employment activities,2019,Part-Time,Median,-17.2,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+80,Security and investigation activities,2019,Part-Time,Median,0.3,Published
+81,Services to buildings and landscape activities,2019,Part-Time,Median,2.2,Published
+82,"Office administrative, office support and other business support activities",2019,Part-Time,Median,0.9,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2019,Part-Time,Median,20.8,Published
+84,Public administration and defence; compulsory social security,2019,Part-Time,Median,20.8,Published
+P,EDUCATION,2019,Part-Time,Median,34.3,Published
+85,Education,2019,Part-Time,Median,34.3,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2019,Part-Time,Median,2.5,Published
+86,Human health activities,2019,Part-Time,Median,17.4,Published
+87,Residential care activities,2019,Part-Time,Median,4.5,Published
+88,Social work activities without accommodation,2019,Part-Time,Median,1.0,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2019,Part-Time,Median,0.5,Published
+90,"Creative, arts and entertainment activities",2019,Part-Time,Median,6.4,Published
+91,"Libraries, archives, museums and other cultural activities",2019,Part-Time,Median,-4.6,Published
+92,Gambling and betting activities,2019,Part-Time,Median,7.6,Published
+93,Sports activities and amusement and recreation activities,2019,Part-Time,Median,0.0,Published
+S,OTHER SERVICE ACTIVITIES,2019,Part-Time,Median,8.3,Published
+94,Activities of membership organisations,2019,Part-Time,Median,9.7,Published
+95,Repair of computers and personal and household goods,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+96,Other personal service activities,2019,Part-Time,Median,5.1,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2019,Part-Time,Median,-9.0,Published
+97,Activities of households as employers of domestic personnel,2019,Part-Time,Median,-9.0,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+99,Activities of extraterritorial organisations and bodies,2019,Part-Time,Median,,Unreliable/unavailable (ONS x)
+,NOT CLASSIFIED,2019,Part-Time,Median,-36.7,Published; review industry code
+A,"AGRICULTURE, FORESTRY AND FISHING",2019,Part-Time,Mean,11.6,Published
+01,"Crop and animal production, hunting and related service activities",2019,Part-Time,Mean,11.9,Published
+02,Forestry and logging,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+03,Fishing and aquaculture,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+B,MINING AND QUARRYING,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+05,Mining of coal and lignite,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+06,Extraction of crude petroleum and natural gas,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+07,Mining of metal ores,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+08,Other mining and quarrying,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+09,Mining support service activities,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+C,MANUFACTURING,2019,Part-Time,Mean,15.4,Published
+10,Manufacture of food products,2019,Part-Time,Mean,19.0,Published
+11,Manufacture of beverages,2019,Part-Time,Mean,2.4,Published
+12,Manufacture of tobacco products,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+13,Manufacture of textiles,2019,Part-Time,Mean,11.2,Published
+14,Manufacture of wearing apparel,2019,Part-Time,Mean,-20.3,Published
+15,Manufacture of leather and related products,2019,Part-Time,Mean,5.3,Published
+16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+17,Manufacture of paper and paper products,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+18,Printing and reproduction of recorded media,2019,Part-Time,Mean,20.0,Published
+19,Manufacture of coke and refined petroleum products,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+20,Manufacture of chemicals and chemical products,2019,Part-Time,Mean,-32.8,Published
+21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+22,Manufacture of rubber and plastic products,2019,Part-Time,Mean,8.0,Published
+23,Manufacture of other non-metallic mineral products,2019,Part-Time,Mean,-49.6,Published
+24,Manufacture of basic metals,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+25,"Manufacture of fabricated metal products, except machinery and equipment",2019,Part-Time,Mean,20.6,Published
+26,"Manufacture of computer, electronic and optical products",2019,Part-Time,Mean,25.2,Published
+27,Manufacture of electrical equipment,2019,Part-Time,Mean,10.4,Published
+28,Manufacture of machinery and equipment n.e.c.,2019,Part-Time,Mean,25.6,Published
+29,"Manufacture of motor vehicles, trailers and semi-trailers",2019,Part-Time,Mean,27.2,Published
+30,Manufacture of other transport equipment,2019,Part-Time,Mean,18.5,Published
+31,Manufacture of furniture,2019,Part-Time,Mean,-64.6,Published
+32,Other manufacturing,2019,Part-Time,Mean,-2.0,Published
+33,Repair and installation of machinery and equipment,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+D,"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+35,"Electricity, gas, steam and air conditioning supply",2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+E,"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",2019,Part-Time,Mean,-0.5,Published
+36,"Water collection, treatment and supply",2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+37,Sewerage,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+38,"Waste collection, treatment and disposal activities; materials recovery",2019,Part-Time,Mean,-4.1,Published
+39,Remediation activities and other waste management services,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+F,CONSTRUCTION,2019,Part-Time,Mean,8.5,Published
+41,Construction of buildings,2019,Part-Time,Mean,-6.2,Published
+42,Civil engineering,2019,Part-Time,Mean,21.3,Published
+43,Specialised construction activities,2019,Part-Time,Mean,11.6,Published
+G,WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,2019,Part-Time,Mean,2.6,Published
+45,Wholesale and retail trade and repair of motor vehicles and motorcycles,2019,Part-Time,Mean,-0.8,Published
+46,"Wholesale trade, except of motor vehicles and motorcycles",2019,Part-Time,Mean,-1.9,Published
+47,"Retail trade, except of motor vehicles and motorcycles",2019,Part-Time,Mean,2.0,Published
+H,TRANSPORTATION AND STORAGE,2019,Part-Time,Mean,4.9,Published
+49,Land transport and transport via pipelines,2019,Part-Time,Mean,8.2,Published
+50,Water transport,2019,Part-Time,Mean,13.9,Published
+51,Air transport,2019,Part-Time,Mean,17.7,Published
+52,Warehousing and support activities for transportation,2019,Part-Time,Mean,13.1,Published
+53,Postal and courier activities,2019,Part-Time,Mean,6.3,Published
+I,ACCOMMODATION AND FOOD SERVICE ACTIVITIES,2019,Part-Time,Mean,0.0,Published
+55,Accommodation,2019,Part-Time,Mean,4.7,Published
+56,Food and beverage service activities,2019,Part-Time,Mean,-0.3,Published
+J,INFORMATION AND COMMUNICATION,2019,Part-Time,Mean,6.1,Published
+58,Publishing activities,2019,Part-Time,Mean,25.1,Published
+59,"Motion picture, video and television programme production, sound recording and music publishing activities",2019,Part-Time,Mean,15.7,Published
+60,Programming and broadcasting activities,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+61,Telecommunications,2019,Part-Time,Mean,3.3,Published
+62,"Computer programming, consultancy and related activities",2019,Part-Time,Mean,11.6,Published
+63,Information service activities,2019,Part-Time,Mean,26.1,Published
+K,FINANCIAL AND INSURANCE ACTIVITIES,2019,Part-Time,Mean,22.3,Published
+64,"Financial service activities, except insurance and pension funding",2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+65,"Insurance, reinsurance and pension funding, except compulsory social security",2019,Part-Time,Mean,-31.9,Published
+66,Activities auxiliary to financial services and insurance activities,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+L,REAL ESTATE ACTIVITIES,2019,Part-Time,Mean,24.4,Published
+68,Real estate activities,2019,Part-Time,Mean,24.4,Published
+M,"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",2019,Part-Time,Mean,23.5,Published
+69,Legal and accounting activities,2019,Part-Time,Mean,30.2,Published
+70,Activities of head offices; management consultancy activities,2019,Part-Time,Mean,23.8,Published
+71,Architectural and engineering activities; technical testing and analysis,2019,Part-Time,Mean,14.1,Published
+72,Scientific research and development,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+73,Advertising and market research,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+74,"Other professional, scientific and technical activities",2019,Part-Time,Mean,-0.3,Published
+75,Veterinary activities,2019,Part-Time,Mean,6.8,Published
+N,ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,2019,Part-Time,Mean,-5.3,Published
+77,Rental and leasing activities,2019,Part-Time,Mean,-15.8,Published
+78,Employment activities,2019,Part-Time,Mean,-22.0,Published
+79,"Travel agency, tour operator and other reservation service and related activities",2019,Part-Time,Mean,7.2,Published
+80,Security and investigation activities,2019,Part-Time,Mean,0.2,Published
+81,Services to buildings and landscape activities,2019,Part-Time,Mean,3.2,Published
+82,"Office administrative, office support and other business support activities",2019,Part-Time,Mean,16.2,Published
+O,PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,2019,Part-Time,Mean,23.2,Published
+84,Public administration and defence; compulsory social security,2019,Part-Time,Mean,23.2,Published
+P,EDUCATION,2019,Part-Time,Mean,27.7,Published
+85,Education,2019,Part-Time,Mean,27.7,Published
+Q,HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,2019,Part-Time,Mean,19.9,Published
+86,Human health activities,2019,Part-Time,Mean,33.3,Published
+87,Residential care activities,2019,Part-Time,Mean,8.1,Published
+88,Social work activities without accommodation,2019,Part-Time,Mean,6.7,Published
+R,"ARTS, ENTERTAINMENT AND RECREATION",2019,Part-Time,Mean,5.2,Published
+90,"Creative, arts and entertainment activities",2019,Part-Time,Mean,11.7,Published
+91,"Libraries, archives, museums and other cultural activities",2019,Part-Time,Mean,-22.7,Published
+92,Gambling and betting activities,2019,Part-Time,Mean,22.3,Published
+93,Sports activities and amusement and recreation activities,2019,Part-Time,Mean,3.7,Published
+S,OTHER SERVICE ACTIVITIES,2019,Part-Time,Mean,14.4,Published
+94,Activities of membership organisations,2019,Part-Time,Mean,3.9,Published
+95,Repair of computers and personal and household goods,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+96,Other personal service activities,2019,Part-Time,Mean,16.8,Published
+T,ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,2019,Part-Time,Mean,-12.7,Published
+97,Activities of households as employers of domestic personnel,2019,Part-Time,Mean,-12.7,Published
+98,Undifferentiated goods- and services-producing activities of private households for own use,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+U,ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+99,Activities of extraterritorial organisations and bodies,2019,Part-Time,Mean,,Unreliable/unavailable (ONS x)
+,NOT CLASSIFIED,2019,Part-Time,Mean,-27.1,Published; review industry code
