@@ -1,0 +1,661 @@
+industry,industry_code,working_pattern,year,measure,pay_gap,quality_flag,ons_x_marker
+"AGRICULTURE, FORESTRY AND FISHING",A,All,2023,Median,7.3,Published,False
+"AGRICULTURE, FORESTRY AND FISHING",A,All,2023,Mean,8.5,Published,False
+"Crop and animal production, hunting and related service activities",1,All,2023,Median,7.6,Published,False
+"Crop and animal production, hunting and related service activities",1,All,2023,Mean,6.4,Published,False
+Forestry and logging,2,All,2023,Median,6.6,Published,False
+Forestry and logging,2,All,2023,Mean,0.1,Published,False
+Fishing and aquaculture,3,All,2023,Median,23.4,Published,False
+Fishing and aquaculture,3,All,2023,Mean,36.4,Published,False
+MINING AND QUARRYING,B,All,2023,Median,10.4,Published,False
+MINING AND QUARRYING,B,All,2023,Mean,-14.1,Published,False
+Mining of coal and lignite,5,All,2023,Median,,Unreliable/unavailable (ONS x),True
+Mining of coal and lignite,5,All,2023,Mean,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,All,2023,Median,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,All,2023,Mean,-7.6,Published,False
+Mining of metal ores,7,All,2023,Median,,Unreliable/unavailable (ONS x),True
+Mining of metal ores,7,All,2023,Mean,,Unreliable/unavailable (ONS x),True
+Other mining and quarrying,8,All,2023,Median,5.9,Published,False
+Other mining and quarrying,8,All,2023,Mean,-15.4,Published,False
+Mining support service activities,9,All,2023,Median,,Unreliable/unavailable (ONS x),True
+Mining support service activities,9,All,2023,Mean,9.8,Published,False
+MANUFACTURING,C,All,2023,Median,16.1,Published,False
+MANUFACTURING,C,All,2023,Mean,10.9,Published,False
+Manufacture of food products,10,All,2023,Median,9.6,Published,False
+Manufacture of food products,10,All,2023,Mean,7.8,Published,False
+Manufacture of beverages,11,All,2023,Median,5.4,Published,False
+Manufacture of beverages,11,All,2023,Mean,2.0,Published,False
+Manufacture of tobacco products,12,All,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of tobacco products,12,All,2023,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of textiles,13,All,2023,Median,13.3,Published,False
+Manufacture of textiles,13,All,2023,Mean,14.2,Published,False
+Manufacture of wearing apparel,14,All,2023,Median,4.5,Published,False
+Manufacture of wearing apparel,14,All,2023,Mean,5.4,Published,False
+Manufacture of leather and related products,15,All,2023,Median,14.5,Published,False
+Manufacture of leather and related products,15,All,2023,Mean,-10.3,Published,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,All,2023,Median,9.8,Published,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,All,2023,Mean,8.3,Published,False
+Manufacture of paper and paper products,17,All,2023,Median,12.3,Published,False
+Manufacture of paper and paper products,17,All,2023,Mean,1.5,Published,False
+Printing and reproduction of recorded media,18,All,2023,Median,5.5,Published,False
+Printing and reproduction of recorded media,18,All,2023,Mean,6.3,Published,False
+Manufacture of coke and refined petroleum products,19,All,2023,Median,42.9,Published,False
+Manufacture of coke and refined petroleum products,19,All,2023,Mean,35.0,Published,False
+Manufacture of chemicals and chemical products,20,All,2023,Median,16.8,Published,False
+Manufacture of chemicals and chemical products,20,All,2023,Mean,9.4,Published,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,All,2023,Median,11.9,Published,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,All,2023,Mean,7.8,Published,False
+Manufacture of rubber and plastic products,22,All,2023,Median,10.2,Published,False
+Manufacture of rubber and plastic products,22,All,2023,Mean,5.9,Published,False
+Manufacture of other non-metallic mineral products,23,All,2023,Median,12.1,Published,False
+Manufacture of other non-metallic mineral products,23,All,2023,Mean,9.6,Published,False
+Manufacture of basic metals,24,All,2023,Median,-14.4,Published,False
+Manufacture of basic metals,24,All,2023,Mean,-10.3,Published,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,All,2023,Median,12.2,Published,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,All,2023,Mean,11.5,Published,False
+"Manufacture of computer, electronic and optical products",26,All,2023,Median,30.9,Published,False
+"Manufacture of computer, electronic and optical products",26,All,2023,Mean,23.5,Published,False
+Manufacture of electrical equipment,27,All,2023,Median,18.8,Published,False
+Manufacture of electrical equipment,27,All,2023,Mean,17.8,Published,False
+Manufacture of machinery and equipment n.e.c.,28,All,2023,Median,13.3,Published,False
+Manufacture of machinery and equipment n.e.c.,28,All,2023,Mean,7.4,Published,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,All,2023,Median,11.7,Published,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,All,2023,Mean,3.2,Published,False
+Manufacture of other transport equipment,30,All,2023,Median,5.4,Published,False
+Manufacture of other transport equipment,30,All,2023,Mean,3.6,Published,False
+Manufacture of furniture,31,All,2023,Median,9.5,Published,False
+Manufacture of furniture,31,All,2023,Mean,7.3,Published,False
+Other manufacturing,32,All,2023,Median,10.1,Published,False
+Other manufacturing,32,All,2023,Mean,11.3,Published,False
+Repair and installation of machinery and equipment,33,All,2023,Median,18.0,Published,False
+Repair and installation of machinery and equipment,33,All,2023,Mean,17.2,Published,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,All,2023,Median,26.0,Published,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,All,2023,Mean,14.8,Published,False
+"Electricity, gas, steam and air conditioning supply",35,All,2023,Median,26.0,Published,False
+"Electricity, gas, steam and air conditioning supply",35,All,2023,Mean,14.8,Published,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,All,2023,Median,-1.8,Published,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,All,2023,Mean,-6.9,Published,False
+"Water collection, treatment and supply",36,All,2023,Median,6.6,Published,False
+"Water collection, treatment and supply",36,All,2023,Mean,-3.4,Published,False
+Sewerage,37,All,2023,Median,-5.8,Published,False
+Sewerage,37,All,2023,Mean,-17.3,Published,False
+"Waste collection, treatment and disposal activities; materials recovery",38,All,2023,Median,-8.0,Published,False
+"Waste collection, treatment and disposal activities; materials recovery",38,All,2023,Mean,-4.8,Published,False
+Remediation activities and other waste management services,39,All,2023,Median,21.3,Published,False
+Remediation activities and other waste management services,39,All,2023,Mean,19.2,Published,False
+CONSTRUCTION,F,All,2023,Median,16.3,Published,False
+CONSTRUCTION,F,All,2023,Mean,10.8,Published,False
+Construction of buildings,41,All,2023,Median,20.7,Published,False
+Construction of buildings,41,All,2023,Mean,14.3,Published,False
+Civil engineering,42,All,2023,Median,13.6,Published,False
+Civil engineering,42,All,2023,Mean,9.9,Published,False
+Specialised construction activities,43,All,2023,Median,17.6,Published,False
+Specialised construction activities,43,All,2023,Mean,10.1,Published,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,All,2023,Median,13.2,Published,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,All,2023,Mean,13.3,Published,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,All,2023,Median,7.7,Published,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,All,2023,Mean,5.1,Published,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,All,2023,Median,6.9,Published,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,All,2023,Mean,8.2,Published,False
+"Retail trade, except of motor vehicles and motorcycles",47,All,2023,Median,6.7,Published,False
+"Retail trade, except of motor vehicles and motorcycles",47,All,2023,Mean,12.8,Published,False
+TRANSPORTATION AND STORAGE,H,All,2023,Median,6.1,Published,False
+TRANSPORTATION AND STORAGE,H,All,2023,Mean,7.9,Published,False
+Land transport and transport via pipelines,49,All,2023,Median,7.7,Published,False
+Land transport and transport via pipelines,49,All,2023,Mean,6.8,Published,False
+Water transport,50,All,2023,Median,5.2,Published,False
+Water transport,50,All,2023,Mean,17.0,Published,False
+Air transport,51,All,2023,Median,30.9,Published,False
+Air transport,51,All,2023,Mean,47.8,Published,False
+Warehousing and support activities for transportation,52,All,2023,Median,7.6,Published,False
+Warehousing and support activities for transportation,52,All,2023,Mean,7.9,Published,False
+Postal and courier activities,53,All,2023,Median,3.7,Published,False
+Postal and courier activities,53,All,2023,Mean,6.4,Published,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,All,2023,Median,3.6,Published,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,All,2023,Mean,7.5,Published,False
+Accommodation,55,All,2023,Median,5.1,Published,False
+Accommodation,55,All,2023,Mean,11.0,Published,False
+Food and beverage service activities,56,All,2023,Median,3.2,Published,False
+Food and beverage service activities,56,All,2023,Mean,6.4,Published,False
+INFORMATION AND COMMUNICATION,J,All,2023,Median,16.0,Published,False
+INFORMATION AND COMMUNICATION,J,All,2023,Mean,12.6,Published,False
+Publishing activities,58,All,2023,Median,12.5,Published,False
+Publishing activities,58,All,2023,Mean,13.6,Published,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,All,2023,Median,14.0,Published,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,All,2023,Mean,12.4,Published,False
+Programming and broadcasting activities,60,All,2023,Median,7.9,Published,False
+Programming and broadcasting activities,60,All,2023,Mean,5.4,Published,False
+Telecommunications,61,All,2023,Median,10.5,Published,False
+Telecommunications,61,All,2023,Mean,6.4,Published,False
+"Computer programming, consultancy and related activities",62,All,2023,Median,19.6,Published,False
+"Computer programming, consultancy and related activities",62,All,2023,Mean,13.9,Published,False
+Information service activities,63,All,2023,Median,21.3,Published,False
+Information service activities,63,All,2023,Mean,18.1,Published,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,All,2023,Median,27.3,Published,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,All,2023,Mean,24.5,Published,False
+"Financial service activities, except insurance and pension funding",64,All,2023,Median,33.5,Published,False
+"Financial service activities, except insurance and pension funding",64,All,2023,Mean,25.1,Published,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,All,2023,Median,14.0,Published,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,All,2023,Mean,12.4,Published,False
+Activities auxiliary to financial services and insurance activities,66,All,2023,Median,23.9,Published,False
+Activities auxiliary to financial services and insurance activities,66,All,2023,Mean,26.2,Published,False
+REAL ESTATE ACTIVITIES,L,All,2023,Median,9.7,Published,False
+REAL ESTATE ACTIVITIES,L,All,2023,Mean,13.1,Published,False
+Real estate activities,68,All,2023,Median,9.7,Published,False
+Real estate activities,68,All,2023,Mean,13.1,Published,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,All,2023,Median,18.7,Published,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,All,2023,Mean,16.4,Published,False
+Legal and accounting activities,69,All,2023,Median,22.4,Published,False
+Legal and accounting activities,69,All,2023,Mean,21.5,Published,False
+Activities of head offices; management consultancy activities,70,All,2023,Median,16.1,Published,False
+Activities of head offices; management consultancy activities,70,All,2023,Mean,16.8,Published,False
+Architectural and engineering activities; technical testing and analysis,71,All,2023,Median,15.9,Published,False
+Architectural and engineering activities; technical testing and analysis,71,All,2023,Mean,15.4,Published,False
+Scientific research and development,72,All,2023,Median,14.2,Published,False
+Scientific research and development,72,All,2023,Mean,10.7,Published,False
+Advertising and market research,73,All,2023,Median,14.2,Published,False
+Advertising and market research,73,All,2023,Mean,19.0,Published,False
+"Other professional, scientific and technical activities",74,All,2023,Median,20.5,Published,False
+"Other professional, scientific and technical activities",74,All,2023,Mean,17.9,Published,False
+Veterinary activities,75,All,2023,Median,35.8,Published,False
+Veterinary activities,75,All,2023,Mean,24.2,Published,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,All,2023,Median,5.0,Published,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,All,2023,Mean,6.8,Published,False
+Rental and leasing activities,77,All,2023,Median,-1.5,Published,False
+Rental and leasing activities,77,All,2023,Mean,-0.1,Published,False
+Employment activities,78,All,2023,Median,-7.4,Published,False
+Employment activities,78,All,2023,Mean,1.3,Published,False
+"Travel agency, tour operator and other reservation service and related activities",79,All,2023,Median,19.5,Published,False
+"Travel agency, tour operator and other reservation service and related activities",79,All,2023,Mean,23.9,Published,False
+Security and investigation activities,80,All,2023,Median,5.2,Published,False
+Security and investigation activities,80,All,2023,Mean,10.1,Published,False
+Services to buildings and landscape activities,81,All,2023,Median,8.4,Published,False
+Services to buildings and landscape activities,81,All,2023,Mean,11.1,Published,False
+"Office administrative, office support and other business support activities",82,All,2023,Median,16.1,Published,False
+"Office administrative, office support and other business support activities",82,All,2023,Mean,16.0,Published,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,All,2023,Median,8.9,Published,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,All,2023,Mean,5.7,Published,False
+Public administration and defence; compulsory social security,84,All,2023,Median,8.9,Published,False
+Public administration and defence; compulsory social security,84,All,2023,Mean,5.7,Published,False
+EDUCATION,P,All,2023,Median,20.1,Published,False
+EDUCATION,P,All,2023,Mean,14.2,Published,False
+Education,85,All,2023,Median,20.1,Published,False
+Education,85,All,2023,Mean,14.2,Published,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,All,2023,Median,13.7,Published,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,All,2023,Mean,18.7,Published,False
+Human health activities,86,All,2023,Median,16.1,Published,False
+Human health activities,86,All,2023,Mean,21.5,Published,False
+Residential care activities,87,All,2023,Median,2.8,Published,False
+Residential care activities,87,All,2023,Mean,4.3,Published,False
+Social work activities without accommodation,88,All,2023,Median,9.8,Published,False
+Social work activities without accommodation,88,All,2023,Mean,13.4,Published,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,All,2023,Median,6.6,Published,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,All,2023,Mean,15.0,Published,False
+"Creative, arts and entertainment activities",90,All,2023,Median,9.9,Published,False
+"Creative, arts and entertainment activities",90,All,2023,Mean,20.0,Published,False
+"Libraries, archives, museums and other cultural activities",91,All,2023,Median,2.6,Published,False
+"Libraries, archives, museums and other cultural activities",91,All,2023,Mean,7.3,Published,False
+Gambling and betting activities,92,All,2023,Median,2.8,Published,False
+Gambling and betting activities,92,All,2023,Mean,10.3,Published,False
+Sports activities and amusement and recreation activities,93,All,2023,Median,7.8,Published,False
+Sports activities and amusement and recreation activities,93,All,2023,Mean,14.9,Published,False
+OTHER SERVICE ACTIVITIES,S,All,2023,Median,14.2,Published,False
+OTHER SERVICE ACTIVITIES,S,All,2023,Mean,13.7,Published,False
+Activities of membership organisations,94,All,2023,Median,7.0,Published,False
+Activities of membership organisations,94,All,2023,Mean,3.2,Published,False
+Repair of computers and personal and household goods,95,All,2023,Median,35.7,Published,False
+Repair of computers and personal and household goods,95,All,2023,Mean,18.6,Published,False
+Other personal service activities,96,All,2023,Median,11.7,Published,False
+Other personal service activities,96,All,2023,Mean,18.7,Published,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,All,2023,Median,-7.6,Published,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,All,2023,Mean,-3.6,Published,False
+Activities of households as employers of domestic personnel,97,All,2023,Median,-7.6,Published,False
+Activities of households as employers of domestic personnel,97,All,2023,Mean,-3.6,Published,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,All,2023,Median,,Unreliable/unavailable (ONS x),True
+Undifferentiated goods- and services-producing activities of private households for own use,98,All,2023,Mean,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,All,2023,Median,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,All,2023,Mean,2.1,Published,False
+Activities of extraterritorial organisations and bodies,99,All,2023,Median,,Unreliable/unavailable (ONS x),True
+Activities of extraterritorial organisations and bodies,99,All,2023,Mean,2.1,Published,False
+NOT CLASSIFIED,,All,2023,Median,-5.1,Published; review industry code,False
+NOT CLASSIFIED,,All,2023,Mean,0.6,Published; review industry code,False
+"AGRICULTURE, FORESTRY AND FISHING",A,Full-Time,2023,Median,8.9,Published,False
+"AGRICULTURE, FORESTRY AND FISHING",A,Full-Time,2023,Mean,7.9,Published,False
+"Crop and animal production, hunting and related service activities",1,Full-Time,2023,Median,8.9,Published,False
+"Crop and animal production, hunting and related service activities",1,Full-Time,2023,Mean,6.1,Published,False
+Forestry and logging,2,Full-Time,2023,Median,3.2,Published,False
+Forestry and logging,2,Full-Time,2023,Mean,-2.8,Published,False
+Fishing and aquaculture,3,Full-Time,2023,Median,24.7,Published,False
+Fishing and aquaculture,3,Full-Time,2023,Mean,37.7,Published,False
+MINING AND QUARRYING,B,Full-Time,2023,Median,-1.0,Published,False
+MINING AND QUARRYING,B,Full-Time,2023,Mean,-14.0,Published,False
+Mining of coal and lignite,5,Full-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Mining of coal and lignite,5,Full-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,Full-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,Full-Time,2023,Mean,-6.0,Published,False
+Mining of metal ores,7,Full-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Mining of metal ores,7,Full-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Other mining and quarrying,8,Full-Time,2023,Median,-1.6,Published,False
+Other mining and quarrying,8,Full-Time,2023,Mean,-22.5,Published,False
+Mining support service activities,9,Full-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Mining support service activities,9,Full-Time,2023,Mean,4.9,Published,False
+MANUFACTURING,C,Full-Time,2023,Median,13.7,Published,False
+MANUFACTURING,C,Full-Time,2023,Mean,9.4,Published,False
+Manufacture of food products,10,Full-Time,2023,Median,9.3,Published,False
+Manufacture of food products,10,Full-Time,2023,Mean,7.0,Published,False
+Manufacture of beverages,11,Full-Time,2023,Median,3.6,Published,False
+Manufacture of beverages,11,Full-Time,2023,Mean,1.0,Published,False
+Manufacture of tobacco products,12,Full-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of tobacco products,12,Full-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of textiles,13,Full-Time,2023,Median,12.9,Published,False
+Manufacture of textiles,13,Full-Time,2023,Mean,9.9,Published,False
+Manufacture of wearing apparel,14,Full-Time,2023,Median,-0.9,Published,False
+Manufacture of wearing apparel,14,Full-Time,2023,Mean,4.3,Published,False
+Manufacture of leather and related products,15,Full-Time,2023,Median,7.4,Published,False
+Manufacture of leather and related products,15,Full-Time,2023,Mean,-15.5,Published,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Full-Time,2023,Median,1.1,Published,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Full-Time,2023,Mean,4.5,Published,False
+Manufacture of paper and paper products,17,Full-Time,2023,Median,11.8,Published,False
+Manufacture of paper and paper products,17,Full-Time,2023,Mean,-0.5,Published,False
+Printing and reproduction of recorded media,18,Full-Time,2023,Median,6.8,Published,False
+Printing and reproduction of recorded media,18,Full-Time,2023,Mean,6.7,Published,False
+Manufacture of coke and refined petroleum products,19,Full-Time,2023,Median,43.2,Published,False
+Manufacture of coke and refined petroleum products,19,Full-Time,2023,Mean,37.7,Published,False
+Manufacture of chemicals and chemical products,20,Full-Time,2023,Median,16.8,Published,False
+Manufacture of chemicals and chemical products,20,Full-Time,2023,Mean,8.1,Published,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Full-Time,2023,Median,11.6,Published,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Full-Time,2023,Mean,7.9,Published,False
+Manufacture of rubber and plastic products,22,Full-Time,2023,Median,7.8,Published,False
+Manufacture of rubber and plastic products,22,Full-Time,2023,Mean,3.2,Published,False
+Manufacture of other non-metallic mineral products,23,Full-Time,2023,Median,13.5,Published,False
+Manufacture of other non-metallic mineral products,23,Full-Time,2023,Mean,8.7,Published,False
+Manufacture of basic metals,24,Full-Time,2023,Median,-20.5,Published,False
+Manufacture of basic metals,24,Full-Time,2023,Mean,-10.5,Published,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,Full-Time,2023,Median,7.8,Published,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,Full-Time,2023,Mean,9.6,Published,False
+"Manufacture of computer, electronic and optical products",26,Full-Time,2023,Median,29.1,Published,False
+"Manufacture of computer, electronic and optical products",26,Full-Time,2023,Mean,22.1,Published,False
+Manufacture of electrical equipment,27,Full-Time,2023,Median,16.6,Published,False
+Manufacture of electrical equipment,27,Full-Time,2023,Mean,17.3,Published,False
+Manufacture of machinery and equipment n.e.c.,28,Full-Time,2023,Median,12.0,Published,False
+Manufacture of machinery and equipment n.e.c.,28,Full-Time,2023,Mean,5.9,Published,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Full-Time,2023,Median,6.1,Published,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Full-Time,2023,Mean,0.9,Published,False
+Manufacture of other transport equipment,30,Full-Time,2023,Median,5.5,Published,False
+Manufacture of other transport equipment,30,Full-Time,2023,Mean,3.5,Published,False
+Manufacture of furniture,31,Full-Time,2023,Median,10.4,Published,False
+Manufacture of furniture,31,Full-Time,2023,Mean,8.8,Published,False
+Other manufacturing,32,Full-Time,2023,Median,7.4,Published,False
+Other manufacturing,32,Full-Time,2023,Mean,9.2,Published,False
+Repair and installation of machinery and equipment,33,Full-Time,2023,Median,19.3,Published,False
+Repair and installation of machinery and equipment,33,Full-Time,2023,Mean,17.5,Published,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Full-Time,2023,Median,21.0,Published,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Full-Time,2023,Mean,12.5,Published,False
+"Electricity, gas, steam and air conditioning supply",35,Full-Time,2023,Median,21.0,Published,False
+"Electricity, gas, steam and air conditioning supply",35,Full-Time,2023,Mean,12.5,Published,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Full-Time,2023,Median,-4.4,Published,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Full-Time,2023,Mean,-8.0,Published,False
+"Water collection, treatment and supply",36,Full-Time,2023,Median,6.6,Published,False
+"Water collection, treatment and supply",36,Full-Time,2023,Mean,-4.4,Published,False
+Sewerage,37,Full-Time,2023,Median,-10.6,Published,False
+Sewerage,37,Full-Time,2023,Mean,-20.9,Published,False
+"Waste collection, treatment and disposal activities; materials recovery",38,Full-Time,2023,Median,-11.1,Published,False
+"Waste collection, treatment and disposal activities; materials recovery",38,Full-Time,2023,Mean,-5.7,Published,False
+Remediation activities and other waste management services,39,Full-Time,2023,Median,26.5,Published,False
+Remediation activities and other waste management services,39,Full-Time,2023,Mean,28.4,Published,False
+CONSTRUCTION,F,Full-Time,2023,Median,11.2,Published,False
+CONSTRUCTION,F,Full-Time,2023,Mean,7.4,Published,False
+Construction of buildings,41,Full-Time,2023,Median,15.7,Published,False
+Construction of buildings,41,Full-Time,2023,Mean,11.6,Published,False
+Civil engineering,42,Full-Time,2023,Median,13.2,Published,False
+Civil engineering,42,Full-Time,2023,Mean,8.5,Published,False
+Specialised construction activities,43,Full-Time,2023,Median,13.3,Published,False
+Specialised construction activities,43,Full-Time,2023,Mean,6.9,Published,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Full-Time,2023,Median,6.8,Published,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Full-Time,2023,Mean,9.0,Published,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Full-Time,2023,Median,5.2,Published,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Full-Time,2023,Mean,3.6,Published,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Full-Time,2023,Median,5.3,Published,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Full-Time,2023,Mean,7.0,Published,False
+"Retail trade, except of motor vehicles and motorcycles",47,Full-Time,2023,Median,6.4,Published,False
+"Retail trade, except of motor vehicles and motorcycles",47,Full-Time,2023,Mean,10.2,Published,False
+TRANSPORTATION AND STORAGE,H,Full-Time,2023,Median,2.8,Published,False
+TRANSPORTATION AND STORAGE,H,Full-Time,2023,Mean,5.0,Published,False
+Land transport and transport via pipelines,49,Full-Time,2023,Median,1.8,Published,False
+Land transport and transport via pipelines,49,Full-Time,2023,Mean,4.4,Published,False
+Water transport,50,Full-Time,2023,Median,1.6,Published,False
+Water transport,50,Full-Time,2023,Mean,14.8,Published,False
+Air transport,51,Full-Time,2023,Median,28.0,Published,False
+Air transport,51,Full-Time,2023,Mean,35.2,Published,False
+Warehousing and support activities for transportation,52,Full-Time,2023,Median,3.9,Published,False
+Warehousing and support activities for transportation,52,Full-Time,2023,Mean,6.4,Published,False
+Postal and courier activities,53,Full-Time,2023,Median,4.3,Published,False
+Postal and courier activities,53,Full-Time,2023,Mean,6.3,Published,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Full-Time,2023,Median,3.6,Published,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Full-Time,2023,Mean,4.3,Published,False
+Accommodation,55,Full-Time,2023,Median,6.3,Published,False
+Accommodation,55,Full-Time,2023,Mean,9.5,Published,False
+Food and beverage service activities,56,Full-Time,2023,Median,2.7,Published,False
+Food and beverage service activities,56,Full-Time,2023,Mean,2.2,Published,False
+INFORMATION AND COMMUNICATION,J,Full-Time,2023,Median,12.0,Published,False
+INFORMATION AND COMMUNICATION,J,Full-Time,2023,Mean,11.5,Published,False
+Publishing activities,58,Full-Time,2023,Median,11.6,Published,False
+Publishing activities,58,Full-Time,2023,Mean,13.6,Published,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Full-Time,2023,Median,1.4,Published,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Full-Time,2023,Mean,13.4,Published,False
+Programming and broadcasting activities,60,Full-Time,2023,Median,8.7,Published,False
+Programming and broadcasting activities,60,Full-Time,2023,Mean,7.6,Published,False
+Telecommunications,61,Full-Time,2023,Median,8.4,Published,False
+Telecommunications,61,Full-Time,2023,Mean,5.1,Published,False
+"Computer programming, consultancy and related activities",62,Full-Time,2023,Median,15.5,Published,False
+"Computer programming, consultancy and related activities",62,Full-Time,2023,Mean,12.5,Published,False
+Information service activities,63,Full-Time,2023,Median,15.1,Published,False
+Information service activities,63,Full-Time,2023,Mean,15.9,Published,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,Full-Time,2023,Median,21.5,Published,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,Full-Time,2023,Mean,22.1,Published,False
+"Financial service activities, except insurance and pension funding",64,Full-Time,2023,Median,26.4,Published,False
+"Financial service activities, except insurance and pension funding",64,Full-Time,2023,Mean,21.8,Published,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Full-Time,2023,Median,12.2,Published,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Full-Time,2023,Mean,11.8,Published,False
+Activities auxiliary to financial services and insurance activities,66,Full-Time,2023,Median,20.9,Published,False
+Activities auxiliary to financial services and insurance activities,66,Full-Time,2023,Mean,24.9,Published,False
+REAL ESTATE ACTIVITIES,L,Full-Time,2023,Median,5.0,Published,False
+REAL ESTATE ACTIVITIES,L,Full-Time,2023,Mean,11.5,Published,False
+Real estate activities,68,Full-Time,2023,Median,5.0,Published,False
+Real estate activities,68,Full-Time,2023,Mean,11.5,Published,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Full-Time,2023,Median,14.6,Published,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Full-Time,2023,Mean,14.7,Published,False
+Legal and accounting activities,69,Full-Time,2023,Median,20.5,Published,False
+Legal and accounting activities,69,Full-Time,2023,Mean,20.6,Published,False
+Activities of head offices; management consultancy activities,70,Full-Time,2023,Median,13.2,Published,False
+Activities of head offices; management consultancy activities,70,Full-Time,2023,Mean,14.4,Published,False
+Architectural and engineering activities; technical testing and analysis,71,Full-Time,2023,Median,11.7,Published,False
+Architectural and engineering activities; technical testing and analysis,71,Full-Time,2023,Mean,14.2,Published,False
+Scientific research and development,72,Full-Time,2023,Median,11.2,Published,False
+Scientific research and development,72,Full-Time,2023,Mean,9.0,Published,False
+Advertising and market research,73,Full-Time,2023,Median,13.8,Published,False
+Advertising and market research,73,Full-Time,2023,Mean,18.7,Published,False
+"Other professional, scientific and technical activities",74,Full-Time,2023,Median,15.9,Published,False
+"Other professional, scientific and technical activities",74,Full-Time,2023,Mean,17.5,Published,False
+Veterinary activities,75,Full-Time,2023,Median,30.3,Published,False
+Veterinary activities,75,Full-Time,2023,Mean,24.2,Published,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Full-Time,2023,Median,3.3,Published,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Full-Time,2023,Mean,5.3,Published,False
+Rental and leasing activities,77,Full-Time,2023,Median,-9.0,Published,False
+Rental and leasing activities,77,Full-Time,2023,Mean,-2.5,Published,False
+Employment activities,78,Full-Time,2023,Median,-0.8,Published,False
+Employment activities,78,Full-Time,2023,Mean,4.6,Published,False
+"Travel agency, tour operator and other reservation service and related activities",79,Full-Time,2023,Median,20.9,Published,False
+"Travel agency, tour operator and other reservation service and related activities",79,Full-Time,2023,Mean,24.3,Published,False
+Security and investigation activities,80,Full-Time,2023,Median,5.5,Published,False
+Security and investigation activities,80,Full-Time,2023,Mean,11.7,Published,False
+Services to buildings and landscape activities,81,Full-Time,2023,Median,4.8,Published,False
+Services to buildings and landscape activities,81,Full-Time,2023,Mean,5.8,Published,False
+"Office administrative, office support and other business support activities",82,Full-Time,2023,Median,14.4,Published,False
+"Office administrative, office support and other business support activities",82,Full-Time,2023,Mean,13.6,Published,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Full-Time,2023,Median,5.8,Published,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Full-Time,2023,Mean,4.0,Published,False
+Public administration and defence; compulsory social security,84,Full-Time,2023,Median,5.8,Published,False
+Public administration and defence; compulsory social security,84,Full-Time,2023,Mean,4.0,Published,False
+EDUCATION,P,Full-Time,2023,Median,11.1,Published,False
+EDUCATION,P,Full-Time,2023,Mean,10.9,Published,False
+Education,85,Full-Time,2023,Median,11.1,Published,False
+Education,85,Full-Time,2023,Mean,10.9,Published,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Full-Time,2023,Median,9.0,Published,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Full-Time,2023,Mean,15.1,Published,False
+Human health activities,86,Full-Time,2023,Median,13.5,Published,False
+Human health activities,86,Full-Time,2023,Mean,16.9,Published,False
+Residential care activities,87,Full-Time,2023,Median,1.2,Published,False
+Residential care activities,87,Full-Time,2023,Mean,3.1,Published,False
+Social work activities without accommodation,88,Full-Time,2023,Median,10.0,Published,False
+Social work activities without accommodation,88,Full-Time,2023,Mean,12.7,Published,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Full-Time,2023,Median,5.3,Published,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Full-Time,2023,Mean,11.9,Published,False
+"Creative, arts and entertainment activities",90,Full-Time,2023,Median,-1.9,Published,False
+"Creative, arts and entertainment activities",90,Full-Time,2023,Mean,16.1,Published,False
+"Libraries, archives, museums and other cultural activities",91,Full-Time,2023,Median,5.3,Published,False
+"Libraries, archives, museums and other cultural activities",91,Full-Time,2023,Mean,8.3,Published,False
+Gambling and betting activities,92,Full-Time,2023,Median,-2.9,Published,False
+Gambling and betting activities,92,Full-Time,2023,Mean,5.7,Published,False
+Sports activities and amusement and recreation activities,93,Full-Time,2023,Median,9.3,Published,False
+Sports activities and amusement and recreation activities,93,Full-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+OTHER SERVICE ACTIVITIES,S,Full-Time,2023,Median,9.5,Published,False
+OTHER SERVICE ACTIVITIES,S,Full-Time,2023,Mean,10.3,Published,False
+Activities of membership organisations,94,Full-Time,2023,Median,0.4,Published,False
+Activities of membership organisations,94,Full-Time,2023,Mean,-0.9,Published,False
+Repair of computers and personal and household goods,95,Full-Time,2023,Median,19.5,Published,False
+Repair of computers and personal and household goods,95,Full-Time,2023,Mean,12.5,Published,False
+Other personal service activities,96,Full-Time,2023,Median,12.9,Published,False
+Other personal service activities,96,Full-Time,2023,Mean,18.3,Published,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Full-Time,2023,Median,1.4,Published,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Full-Time,2023,Mean,0.0,Published,False
+Activities of households as employers of domestic personnel,97,Full-Time,2023,Median,1.4,Published,False
+Activities of households as employers of domestic personnel,97,Full-Time,2023,Mean,0.0,Published,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,Full-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Undifferentiated goods- and services-producing activities of private households for own use,98,Full-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Full-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Full-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Activities of extraterritorial organisations and bodies,99,Full-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Activities of extraterritorial organisations and bodies,99,Full-Time,2023,Mean,7.2,Published,False
+NOT CLASSIFIED,,Full-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+NOT CLASSIFIED,,Full-Time,2023,Mean,-1.9,Published; review industry code,False
+"AGRICULTURE, FORESTRY AND FISHING",A,Part-Time,2023,Median,-0.6,Published,False
+"AGRICULTURE, FORESTRY AND FISHING",A,Part-Time,2023,Mean,2.2,Published,False
+"Crop and animal production, hunting and related service activities",1,Part-Time,2023,Median,-0.1,Published,False
+"Crop and animal production, hunting and related service activities",1,Part-Time,2023,Mean,2.9,Published,False
+Forestry and logging,2,Part-Time,2023,Median,-16.1,Published,False
+Forestry and logging,2,Part-Time,2023,Mean,-5.6,Published,False
+Fishing and aquaculture,3,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Fishing and aquaculture,3,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+MINING AND QUARRYING,B,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+MINING AND QUARRYING,B,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Mining of coal and lignite,5,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Mining of coal and lignite,5,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Mining of metal ores,7,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Mining of metal ores,7,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Other mining and quarrying,8,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Other mining and quarrying,8,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Mining support service activities,9,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Mining support service activities,9,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+MANUFACTURING,C,Part-Time,2023,Median,5.9,Published,False
+MANUFACTURING,C,Part-Time,2023,Mean,12.2,Published,False
+Manufacture of food products,10,Part-Time,2023,Median,-0.5,Published,False
+Manufacture of food products,10,Part-Time,2023,Mean,-2.9,Published,False
+Manufacture of beverages,11,Part-Time,2023,Median,2.5,Published,False
+Manufacture of beverages,11,Part-Time,2023,Mean,0.0,Published,False
+Manufacture of tobacco products,12,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of tobacco products,12,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of textiles,13,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of textiles,13,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of wearing apparel,14,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of wearing apparel,14,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of leather and related products,15,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of leather and related products,15,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Part-Time,2023,Median,-15.2,Published,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Part-Time,2023,Mean,0.3,Published,False
+Manufacture of paper and paper products,17,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of paper and paper products,17,Part-Time,2023,Mean,12.9,Published,False
+Printing and reproduction of recorded media,18,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Printing and reproduction of recorded media,18,Part-Time,2023,Mean,-13.1,Published,False
+Manufacture of coke and refined petroleum products,19,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of coke and refined petroleum products,19,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of chemicals and chemical products,20,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of chemicals and chemical products,20,Part-Time,2023,Mean,13.5,Published,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Part-Time,2023,Mean,-32.7,Published,False
+Manufacture of rubber and plastic products,22,Part-Time,2023,Median,11.6,Published,False
+Manufacture of rubber and plastic products,22,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of other non-metallic mineral products,23,Part-Time,2023,Median,-26.6,Published,False
+Manufacture of other non-metallic mineral products,23,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of basic metals,24,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of basic metals,24,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+"Manufacture of fabricated metal products, except machinery and equipment",25,Part-Time,2023,Median,12.6,Published,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,Part-Time,2023,Mean,12.0,Published,False
+"Manufacture of computer, electronic and optical products",26,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+"Manufacture of computer, electronic and optical products",26,Part-Time,2023,Mean,34.0,Published,False
+Manufacture of electrical equipment,27,Part-Time,2023,Median,13.0,Published,False
+Manufacture of electrical equipment,27,Part-Time,2023,Mean,0.1,Published,False
+Manufacture of machinery and equipment n.e.c.,28,Part-Time,2023,Median,22.4,Published,False
+Manufacture of machinery and equipment n.e.c.,28,Part-Time,2023,Mean,14.8,Published,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Part-Time,2023,Mean,32.4,Published,False
+Manufacture of other transport equipment,30,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of other transport equipment,30,Part-Time,2023,Mean,-0.2,Published,False
+Manufacture of furniture,31,Part-Time,2023,Median,-7.2,Published,False
+Manufacture of furniture,31,Part-Time,2023,Mean,-17.2,Published,False
+Other manufacturing,32,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Other manufacturing,32,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Repair and installation of machinery and equipment,33,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Repair and installation of machinery and equipment,33,Part-Time,2023,Mean,-14.4,Published,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+"Electricity, gas, steam and air conditioning supply",35,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+"Electricity, gas, steam and air conditioning supply",35,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Part-Time,2023,Median,-7.0,Published,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Part-Time,2023,Mean,-24.5,Published,False
+"Water collection, treatment and supply",36,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+"Water collection, treatment and supply",36,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Sewerage,37,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Sewerage,37,Part-Time,2023,Mean,-12.0,Published,False
+"Waste collection, treatment and disposal activities; materials recovery",38,Part-Time,2023,Median,-9.3,Published,False
+"Waste collection, treatment and disposal activities; materials recovery",38,Part-Time,2023,Mean,-14.5,Published,False
+Remediation activities and other waste management services,39,Part-Time,2023,Median,-34.7,Published,False
+Remediation activities and other waste management services,39,Part-Time,2023,Mean,-31.8,Published,False
+CONSTRUCTION,F,Part-Time,2023,Median,3.1,Published,False
+CONSTRUCTION,F,Part-Time,2023,Mean,-0.4,Published,False
+Construction of buildings,41,Part-Time,2023,Median,-13.9,Published,False
+Construction of buildings,41,Part-Time,2023,Mean,-3.2,Published,False
+Civil engineering,42,Part-Time,2023,Median,-0.8,Published,False
+Civil engineering,42,Part-Time,2023,Mean,-6.5,Published,False
+Specialised construction activities,43,Part-Time,2023,Median,8.9,Published,False
+Specialised construction activities,43,Part-Time,2023,Mean,1.5,Published,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Part-Time,2023,Median,0.2,Published,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Part-Time,2023,Mean,2.8,Published,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Part-Time,2023,Median,-8.7,Published,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Part-Time,2023,Mean,1.1,Published,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Part-Time,2023,Median,-0.7,Published,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Part-Time,2023,Mean,-2.1,Published,False
+"Retail trade, except of motor vehicles and motorcycles",47,Part-Time,2023,Median,0.2,Published,False
+"Retail trade, except of motor vehicles and motorcycles",47,Part-Time,2023,Mean,3.0,Published,False
+TRANSPORTATION AND STORAGE,H,Part-Time,2023,Median,3.5,Published,False
+TRANSPORTATION AND STORAGE,H,Part-Time,2023,Mean,24.6,Published,False
+Land transport and transport via pipelines,49,Part-Time,2023,Median,7.1,Published,False
+Land transport and transport via pipelines,49,Part-Time,2023,Mean,3.7,Published,False
+Water transport,50,Part-Time,2023,Median,-35.7,Published,False
+Water transport,50,Part-Time,2023,Mean,-35.0,Published,False
+Air transport,51,Part-Time,2023,Median,66.0,Published,False
+Air transport,51,Part-Time,2023,Mean,64.3,Published,False
+Warehousing and support activities for transportation,52,Part-Time,2023,Median,-3.9,Published,False
+Warehousing and support activities for transportation,52,Part-Time,2023,Mean,0.3,Published,False
+Postal and courier activities,53,Part-Time,2023,Median,0.0,Published,False
+Postal and courier activities,53,Part-Time,2023,Mean,-2.5,Published,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Part-Time,2023,Median,0.0,Published,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Part-Time,2023,Mean,2.1,Published,False
+Accommodation,55,Part-Time,2023,Median,-0.7,Published,False
+Accommodation,55,Part-Time,2023,Mean,-0.8,Published,False
+Food and beverage service activities,56,Part-Time,2023,Median,-0.1,Published,False
+Food and beverage service activities,56,Part-Time,2023,Mean,3.7,Published,False
+INFORMATION AND COMMUNICATION,J,Part-Time,2023,Median,11.4,Published,False
+INFORMATION AND COMMUNICATION,J,Part-Time,2023,Mean,10.6,Published,False
+Publishing activities,58,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Publishing activities,58,Part-Time,2023,Mean,-1.7,Published,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Part-Time,2023,Median,0.2,Published,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Programming and broadcasting activities,60,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Programming and broadcasting activities,60,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Telecommunications,61,Part-Time,2023,Median,10.6,Published,False
+Telecommunications,61,Part-Time,2023,Mean,3.7,Published,False
+"Computer programming, consultancy and related activities",62,Part-Time,2023,Median,25.2,Published,False
+"Computer programming, consultancy and related activities",62,Part-Time,2023,Mean,23.0,Published,False
+Information service activities,63,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Information service activities,63,Part-Time,2023,Mean,14.1,Published,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,Part-Time,2023,Median,22.4,Published,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,Part-Time,2023,Mean,18.7,Published,False
+"Financial service activities, except insurance and pension funding",64,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+"Financial service activities, except insurance and pension funding",64,Part-Time,2023,Mean,31.2,Published,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Part-Time,2023,Mean,-4.6,Published,False
+Activities auxiliary to financial services and insurance activities,66,Part-Time,2023,Median,24.7,Published,False
+Activities auxiliary to financial services and insurance activities,66,Part-Time,2023,Mean,11.8,Published,False
+REAL ESTATE ACTIVITIES,L,Part-Time,2023,Median,-3.3,Published,False
+REAL ESTATE ACTIVITIES,L,Part-Time,2023,Mean,3.7,Published,False
+Real estate activities,68,Part-Time,2023,Median,-3.3,Published,False
+Real estate activities,68,Part-Time,2023,Mean,3.7,Published,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Part-Time,2023,Median,13.9,Published,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Part-Time,2023,Mean,12.6,Published,False
+Legal and accounting activities,69,Part-Time,2023,Median,11.1,Published,False
+Legal and accounting activities,69,Part-Time,2023,Mean,7.7,Published,False
+Activities of head offices; management consultancy activities,70,Part-Time,2023,Median,12.0,Published,False
+Activities of head offices; management consultancy activities,70,Part-Time,2023,Mean,24.7,Published,False
+Architectural and engineering activities; technical testing and analysis,71,Part-Time,2023,Median,26.5,Published,False
+Architectural and engineering activities; technical testing and analysis,71,Part-Time,2023,Mean,17.0,Published,False
+Scientific research and development,72,Part-Time,2023,Median,25.9,Published,False
+Scientific research and development,72,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Advertising and market research,73,Part-Time,2023,Median,-15.8,Published,False
+Advertising and market research,73,Part-Time,2023,Mean,-26.3,Published,False
+"Other professional, scientific and technical activities",74,Part-Time,2023,Median,-14.7,Published,False
+"Other professional, scientific and technical activities",74,Part-Time,2023,Mean,-16.3,Published,False
+Veterinary activities,75,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Veterinary activities,75,Part-Time,2023,Mean,17.5,Published,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Part-Time,2023,Median,-1.8,Published,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Part-Time,2023,Mean,-3.2,Published,False
+Rental and leasing activities,77,Part-Time,2023,Median,-10.2,Published,False
+Rental and leasing activities,77,Part-Time,2023,Mean,-4.9,Published,False
+Employment activities,78,Part-Time,2023,Median,-17.6,Published,False
+Employment activities,78,Part-Time,2023,Mean,-9.6,Published,False
+"Travel agency, tour operator and other reservation service and related activities",79,Part-Time,2023,Median,12.5,Published,False
+"Travel agency, tour operator and other reservation service and related activities",79,Part-Time,2023,Mean,-11.5,Published,False
+Security and investigation activities,80,Part-Time,2023,Median,2.6,Published,False
+Security and investigation activities,80,Part-Time,2023,Mean,-10.8,Published,False
+Services to buildings and landscape activities,81,Part-Time,2023,Median,0.0,Published,False
+Services to buildings and landscape activities,81,Part-Time,2023,Mean,-1.7,Published,False
+"Office administrative, office support and other business support activities",82,Part-Time,2023,Median,-0.9,Published,False
+"Office administrative, office support and other business support activities",82,Part-Time,2023,Mean,12.0,Published,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Part-Time,2023,Median,2.8,Published,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Part-Time,2023,Mean,7.2,Published,False
+Public administration and defence; compulsory social security,84,Part-Time,2023,Median,2.8,Published,False
+Public administration and defence; compulsory social security,84,Part-Time,2023,Mean,7.2,Published,False
+EDUCATION,P,Part-Time,2023,Median,23.2,Published,False
+EDUCATION,P,Part-Time,2023,Mean,20.0,Published,False
+Education,85,Part-Time,2023,Median,23.2,Published,False
+Education,85,Part-Time,2023,Mean,20.0,Published,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Part-Time,2023,Median,10.6,Published,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Part-Time,2023,Mean,37.0,Published,False
+Human health activities,86,Part-Time,2023,Median,21.4,Published,False
+Human health activities,86,Part-Time,2023,Mean,48.9,Published,False
+Residential care activities,87,Part-Time,2023,Median,2.0,Published,False
+Residential care activities,87,Part-Time,2023,Mean,1.1,Published,False
+Social work activities without accommodation,88,Part-Time,2023,Median,0.7,Published,False
+Social work activities without accommodation,88,Part-Time,2023,Mean,8.1,Published,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Part-Time,2023,Median,-1.6,Published,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Part-Time,2023,Mean,-1.1,Published,False
+"Creative, arts and entertainment activities",90,Part-Time,2023,Median,-7.5,Published,False
+"Creative, arts and entertainment activities",90,Part-Time,2023,Mean,3.1,Published,False
+"Libraries, archives, museums and other cultural activities",91,Part-Time,2023,Median,-7.1,Published,False
+"Libraries, archives, museums and other cultural activities",91,Part-Time,2023,Mean,-20.7,Published,False
+Gambling and betting activities,92,Part-Time,2023,Median,-3.2,Published,False
+Gambling and betting activities,92,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Sports activities and amusement and recreation activities,93,Part-Time,2023,Median,1.7,Published,False
+Sports activities and amusement and recreation activities,93,Part-Time,2023,Mean,2.5,Published,False
+OTHER SERVICE ACTIVITIES,S,Part-Time,2023,Median,-0.5,Published,False
+OTHER SERVICE ACTIVITIES,S,Part-Time,2023,Mean,3.5,Published,False
+Activities of membership organisations,94,Part-Time,2023,Median,-0.2,Published,False
+Activities of membership organisations,94,Part-Time,2023,Mean,0.6,Published,False
+Repair of computers and personal and household goods,95,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Repair of computers and personal and household goods,95,Part-Time,2023,Mean,32.8,Published,False
+Other personal service activities,96,Part-Time,2023,Median,-3.7,Published,False
+Other personal service activities,96,Part-Time,2023,Mean,1.5,Published,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Part-Time,2023,Median,-7.3,Published,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Part-Time,2023,Mean,-13.7,Published,False
+Activities of households as employers of domestic personnel,97,Part-Time,2023,Median,-7.3,Published,False
+Activities of households as employers of domestic personnel,97,Part-Time,2023,Mean,-13.7,Published,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Undifferentiated goods- and services-producing activities of private households for own use,98,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+Activities of extraterritorial organisations and bodies,99,Part-Time,2023,Median,,Unreliable/unavailable (ONS x),True
+Activities of extraterritorial organisations and bodies,99,Part-Time,2023,Mean,,Unreliable/unavailable (ONS x),True
+NOT CLASSIFIED,,Part-Time,2023,Median,-6.0,Published; review industry code,False
+NOT CLASSIFIED,,Part-Time,2023,Mean,-3.6,Published; review industry code,False
