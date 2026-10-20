@@ -1,0 +1,43 @@
+industry_code,industry,year,working_pattern,gap_measure,gap_percent,quality_flag,code_note
+,NOT CLASSIFIED,2019,All employees,Median,0.9,Published,review industry code
+,NOT CLASSIFIED,2019,All employees,Mean,27.4,Published,review industry code
+,NOT CLASSIFIED,2019,Full-Time,Median,,Unreliable/unavailable (ONS x),review industry code
+,NOT CLASSIFIED,2019,Full-Time,Mean,29.5,Published,review industry code
+,NOT CLASSIFIED,2019,Part-Time,Median,-36.7,Published,review industry code
+,NOT CLASSIFIED,2019,Part-Time,Mean,-27.1,Published,review industry code
+,NOT CLASSIFIED,2020,All employees,Median,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2020,All employees,Mean,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2020,Full-Time,Median,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2020,Full-Time,Mean,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2020,Part-Time,Median,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2020,Part-Time,Mean,-23.3,Published,Missing industry code
+,NOT CLASSIFIED,2021,All employees,Median,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2021,All employees,Mean,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2021,Full-Time,Median,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2021,Full-Time,Mean,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2021,Part-Time,Median,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2021,Part-Time,Mean,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2022,All employees,Median,-2.0,Published,Missing industry code
+,NOT CLASSIFIED,2022,All employees,Mean,-16.5,Published,Missing industry code
+,NOT CLASSIFIED,2022,Full-Time,Median,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2022,Full-Time,Mean,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2022,Part-Time,Median,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2022,Part-Time,Mean,,Unreliable/unavailable (ONS x),Missing industry code
+,NOT CLASSIFIED,2023,All employees,Median,-5.1,Published,review industry code
+,NOT CLASSIFIED,2023,All employees,Mean,0.6,Published,review industry code
+,NOT CLASSIFIED,2023,Full-Time,Median,,Unreliable/unavailable (ONS x),
+,NOT CLASSIFIED,2023,Full-Time,Mean,-1.9,Published,review industry code
+,NOT CLASSIFIED,2023,Part-Time,Median,-6.0,Published,review industry code
+,NOT CLASSIFIED,2023,Part-Time,Mean,-3.6,Published,review industry code
+,NOT CLASSIFIED,2024,All employees,Median,6.1,Published,
+,NOT CLASSIFIED,2024,All employees,Mean,17.3,Published,
+,NOT CLASSIFIED,2024,Full-Time,Median,3.7,Published,
+,NOT CLASSIFIED,2024,Full-Time,Mean,17.9,Published,
+,NOT CLASSIFIED,2024,Part-Time,Median,,Unreliable/unavailable (ONS x),
+,NOT CLASSIFIED,2024,Part-Time,Mean,-22.7,Published,
+,NOT CLASSIFIED,2025,All employees,Median,-17.9,Published,review industry code
+,NOT CLASSIFIED,2025,All employees,Mean,-8.8,Published,review industry code
+,NOT CLASSIFIED,2025,Full-Time,Median,-21.2,Published,review industry code
+,NOT CLASSIFIED,2025,Full-Time,Mean,-4.1,Published,review industry code
+,NOT CLASSIFIED,2025,Part-Time,Median,,Unreliable/unavailable (ONS x),review industry code
+,NOT CLASSIFIED,2025,Part-Time,Mean,,Unreliable/unavailable (ONS x),review industry code
