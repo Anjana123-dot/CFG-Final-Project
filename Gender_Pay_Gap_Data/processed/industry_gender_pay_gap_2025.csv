@@ -1,0 +1,119 @@
+industry,industry_code,median_pay_gap_pct,mean_pay_gap_pct
+ALL EMPLOYEES,,12.8,13.4
+All Industries and Services,,12.8,13.4
+All Index of Production Industries,,13.7,7.1
+All Manufacturing,,14.8,8.1
+All Service Industries,,12.5,15.2
+"AGRICULTURE, FORESTRY AND FISHING ",A ,3.4,2.8
+"Crop and animal production, hunting and related service activities ",01,3.5,1.0
+Forestry and logging ,02,2.4,1.8
+Fishing and aquaculture ,03,,16.7
+MINING AND QUARRYING ,B ,23.1,13.9
+Mining of coal and lignite ,05,,
+Extraction of crude petroleum and natural gas ,06,,
+Mining of metal ores ,07,,
+Other mining and quarrying ,08,12.6,10.1
+Mining support service activities ,09,30.5,31.1
+MANUFACTURING ,C ,14.8,8.1
+Manufacture of food products ,10,8.4,6.6
+Manufacture of beverages ,11,-7.1,-12.1
+Manufacture of tobacco products ,12,,
+Manufacture of textiles ,13,9.5,11.5
+Manufacture of wearing apparel ,14,8.0,13.1
+Manufacture of leather and related products ,15,2.1,9.4
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials ",16,8.3,3.1
+Manufacture of paper and paper products ,17,11.3,-13.3
+Printing and reproduction of recorded media ,18,13.2,8.3
+Manufacture of coke and refined petroleum products ,19,29.4,30.3
+Manufacture of chemicals and chemical products ,20,13.0,8.7
+Manufacture of basic pharmaceutical products and pharmaceutical preparations ,21,13.4,10.1
+Manufacture of rubber and plastic products ,22,15.0,12.1
+Manufacture of other non-metallic mineral products ,23,13.3,5.1
+Manufacture of basic metals ,24,-22.5,-19.9
+"Manufacture of fabricated metal products, except machinery and equipment ",25,11.8,7.2
+"Manufacture of computer, electronic and optical products ",26,23.6,18.8
+Manufacture of electrical equipment ,27,22.4,13.0
+Manufacture of machinery and equipment n.e.c. ,28,17.3,17.8
+"Manufacture of motor vehicles, trailers and semi-trailers ",29,2.7,4.2
+Manufacture of other transport equipment ,30,8.7,6.8
+Manufacture of furniture ,31,-0.3,-6.7
+Other manufacturing ,32,18.9,16.2
+Repair and installation of machinery and equipment ,33,23.3,19.9
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY ",D ,12.1,11.5
+"Electricity, gas, steam and air conditioning supply ",35,12.1,11.5
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES ",E ,-1.5,-7.5
+"Water collection, treatment and supply ",36,2.9,-6.5
+Sewerage ,37,-20.0,-21.4
+"Waste collection, treatment and disposal activities; materials recovery ",38,0.3,-1.6
+Remediation activities and other waste management services ,39,,-12.9
+CONSTRUCTION ,F ,17.1,11.5
+Construction of buildings ,41,22.2,14.1
+Civil engineering ,42,19.0,14.5
+Specialised construction activities ,43,16.5,11.5
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES ,G,10.5,12.0
+Wholesale and retail trade and repair of motor vehicles and motorcycles ,45,9.3,9.2
+"Wholesale trade, except of motor vehicles and motorcycles ",46,2.1,3.5
+"Retail trade, except of motor vehicles and motorcycles ",47,6.3,12.6
+TRANSPORTATION AND STORAGE ,H ,4.2,6.7
+Land transport and transport via pipelines ,49,6.2,4.4
+Water transport ,50,,21.3
+Air transport ,51,20.1,42.7
+Warehousing and support activities for transportation ,52,5.3,8.4
+Postal and courier activities ,53,2.5,2.3
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES ,I ,3.0,4.8
+Accommodation ,55,3.8,7.5
+Food and beverage service activities ,56,2.0,3.9
+INFORMATION AND COMMUNICATION ,J ,13.6,10.6
+Publishing activities ,58,17.3,11.2
+"Motion picture, video and television programme production, sound recording and music publishing activities ",59,-8.2,8.1
+Programming and broadcasting activities ,60,-4.4,0.5
+Telecommunications ,61,9.9,6.3
+"Computer programming, consultancy and related activities ",62,18.0,12.4
+Information service activities ,63,13.0,13.4
+FINANCIAL AND INSURANCE ACTIVITIES ,K ,27.2,27.9
+"Financial service activities, except insurance and pension funding ",64,31.6,25.3
+"Insurance, reinsurance and pension funding, except compulsory social security ",65,14.5,20.2
+Activities auxiliary to financial services and insurance activities ,66,28.2,34.2
+REAL ESTATE ACTIVITIES ,L ,11.7,14.2
+Real estate activities ,68,11.7,14.2
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES ",M ,18.6,16.5
+Legal and accounting activities ,69,21.6,20.9
+Activities of head offices; management consultancy activities ,70,18.2,15.9
+Architectural and engineering activities; technical testing and analysis ,71,15.6,16.1
+Scientific research and development ,72,15.0,12.6
+Advertising and market research ,73,24.5,23.0
+"Other professional, scientific and technical activities ",74,20.7,15.0
+Veterinary activities ,75,,28.2
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES ,N ,7.2,10.0
+Rental and leasing activities ,77,4.9,1.0
+Employment activities ,78,-3.8,8.3
+"Travel agency, tour operator and other reservation service and related activities ",79,15.5,24.2
+Security and investigation activities ,80,0.6,4.9
+Services to buildings and landscape activities ,81,9.0,12.5
+"Office administrative, office support and other business support activities ",82,20.4,19.4
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY ,O ,8.5,4.0
+Public administration and defence; compulsory social security ,84,8.5,4.0
+EDUCATION ,P ,17.0,12.1
+Education ,85,17.0,12.1
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES ,Q ,12.8,19.3
+Human health activities ,86,14.4,22.1
+Residential care activities ,87,2.0,6.0
+Social work activities without accommodation ,88,7.6,12.1
+"ARTS, ENTERTAINMENT AND RECREATION ",R,5.7,26.5
+"Creative, arts and entertainment activities ",90,6.2,13.4
+"Libraries, archives, museums and other cultural activities ",91,2.9,7.8
+Gambling and betting activities ,92,6.3,20.0
+Sports activities and amusement and recreation activities ,93,5.5,33.5
+OTHER SERVICE ACTIVITIES ,S ,13.1,11.1
+Activities of membership organisations ,94,11.5,4.2
+Repair of computers and personal and household goods ,95,26.6,18.0
+Other personal service activities ,96,9.7,12.6
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE ,T ,-4.2,-1.0
+Activities of households as employers of domestic personnel ,97,-4.2,-1.0
+Undifferentiated goods- and services-producing activities of private households for own use ,98,,
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES ,U ,6.9,1.9
+Activities of extraterritorial organisations and bodies ,99,6.9,1.9
+NOT CLASSIFIED,,-17.9,-8.8
+^  Gender pay gap defined as the difference between men's and women's hourly earnings as a percentage of men's earnings.,,,
+^^ Employees on adult rates whose pay for the survey pay-period was not affected by absence.,,,
+"Source: Annual Survey of Hours and Earnings, Office for National Statistics.",,,

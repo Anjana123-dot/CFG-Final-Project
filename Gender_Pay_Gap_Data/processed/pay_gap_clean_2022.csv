@@ -1,0 +1,661 @@
+industry,industry_code,working_pattern,year,measure,pay_gap,quality_flag,ons_x_marker
+"AGRICULTURE, FORESTRY AND FISHING",A,All employees,2022,Median,11.0,OK,False
+"Crop and animal production, hunting and related service activities",1,All employees,2022,Median,10.6,OK,False
+Forestry and logging,2,All employees,2022,Median,3.0,OK,False
+Fishing and aquaculture,3,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+MINING AND QUARRYING,B,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+Mining of coal and lignite,5,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+Mining of metal ores,7,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+Other mining and quarrying,8,All employees,2022,Median,15.4,OK,False
+Mining support service activities,9,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+MANUFACTURING,C,All employees,2022,Median,16.7,OK,False
+Manufacture of food products,10,All employees,2022,Median,12.0,OK,False
+Manufacture of beverages,11,All employees,2022,Median,13.0,OK,False
+Manufacture of tobacco products,12,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of textiles,13,All employees,2022,Median,17.3,OK,False
+Manufacture of wearing apparel,14,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of leather and related products,15,All employees,2022,Median,4.3,OK,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,All employees,2022,Median,-1.6,OK,False
+Manufacture of paper and paper products,17,All employees,2022,Median,12.6,OK,False
+Printing and reproduction of recorded media,18,All employees,2022,Median,4.4,OK,False
+Manufacture of coke and refined petroleum products,19,All employees,2022,Median,42.8,OK,False
+Manufacture of chemicals and chemical products,20,All employees,2022,Median,19.0,OK,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,All employees,2022,Median,13.9,OK,False
+Manufacture of rubber and plastic products,22,All employees,2022,Median,9.9,OK,False
+Manufacture of other non-metallic mineral products,23,All employees,2022,Median,16.9,OK,False
+Manufacture of basic metals,24,All employees,2022,Median,-20.7,OK,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,All employees,2022,Median,13.0,OK,False
+"Manufacture of computer, electronic and optical products",26,All employees,2022,Median,32.0,OK,False
+Manufacture of electrical equipment,27,All employees,2022,Median,16.6,OK,False
+Manufacture of machinery and equipment n.e.c.,28,All employees,2022,Median,8.2,OK,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,All employees,2022,Median,12.8,OK,False
+Manufacture of other transport equipment,30,All employees,2022,Median,9.0,OK,False
+Manufacture of furniture,31,All employees,2022,Median,4.5,OK,False
+Other manufacturing,32,All employees,2022,Median,11.9,OK,False
+Repair and installation of machinery and equipment,33,All employees,2022,Median,27.9,OK,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,All employees,2022,Median,26.9,OK,False
+"Electricity, gas, steam and air conditioning supply",35,All employees,2022,Median,26.9,OK,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,All employees,2022,Median,10.9,OK,False
+"Water collection, treatment and supply",36,All employees,2022,Median,20.6,OK,False
+Sewerage,37,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+"Waste collection, treatment and disposal activities; materials recovery",38,All employees,2022,Median,6.1,OK,False
+Remediation activities and other waste management services,39,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+CONSTRUCTION,F,All employees,2022,Median,15.8,OK,False
+Construction of buildings,41,All employees,2022,Median,18.4,OK,False
+Civil engineering,42,All employees,2022,Median,15.8,OK,False
+Specialised construction activities,43,All employees,2022,Median,16.5,OK,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,All employees,2022,Median,13.2,OK,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,All employees,2022,Median,8.7,OK,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,All employees,2022,Median,6.3,OK,False
+"Retail trade, except of motor vehicles and motorcycles",47,All employees,2022,Median,8.5,OK,False
+TRANSPORTATION AND STORAGE,H,All employees,2022,Median,9.5,OK,False
+Land transport and transport via pipelines,49,All employees,2022,Median,12.9,OK,False
+Water transport,50,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+Air transport,51,All employees,2022,Median,35.1,OK,False
+Warehousing and support activities for transportation,52,All employees,2022,Median,9.3,OK,False
+Postal and courier activities,53,All employees,2022,Median,5.4,OK,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,All employees,2022,Median,0.7,OK,False
+Accommodation,55,All employees,2022,Median,4.1,OK,False
+Food and beverage service activities,56,All employees,2022,Median,2.1,OK,False
+INFORMATION AND COMMUNICATION,J,All employees,2022,Median,17.7,OK,False
+Publishing activities,58,All employees,2022,Median,24.5,OK,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,All employees,2022,Median,19.5,OK,False
+Programming and broadcasting activities,60,All employees,2022,Median,15.2,OK,False
+Telecommunications,61,All employees,2022,Median,11.9,OK,False
+"Computer programming, consultancy and related activities",62,All employees,2022,Median,20.2,OK,False
+Information service activities,63,All employees,2022,Median,24.2,OK,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,All employees,2022,Median,31.2,OK,False
+"Financial service activities, except insurance and pension funding",64,All employees,2022,Median,36.6,OK,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,All employees,2022,Median,17.0,OK,False
+Activities auxiliary to financial services and insurance activities,66,All employees,2022,Median,27.9,OK,False
+REAL ESTATE ACTIVITIES,L,All employees,2022,Median,14.6,OK,False
+Real estate activities,68,All employees,2022,Median,14.6,OK,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,All employees,2022,Median,19.9,OK,False
+Legal and accounting activities,69,All employees,2022,Median,22.8,OK,False
+Activities of head offices; management consultancy activities,70,All employees,2022,Median,19.7,OK,False
+Architectural and engineering activities; technical testing and analysis,71,All employees,2022,Median,19.0,OK,False
+Scientific research and development,72,All employees,2022,Median,11.4,OK,False
+Advertising and market research,73,All employees,2022,Median,19.2,OK,False
+"Other professional, scientific and technical activities",74,All employees,2022,Median,14.0,OK,False
+Veterinary activities,75,All employees,2022,Median,40.1,OK,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,All employees,2022,Median,6.3,OK,False
+Rental and leasing activities,77,All employees,2022,Median,9.4,OK,False
+Employment activities,78,All employees,2022,Median,-8.3,OK,False
+"Travel agency, tour operator and other reservation service and related activities",79,All employees,2022,Median,25.8,OK,False
+Security and investigation activities,80,All employees,2022,Median,1.7,OK,False
+Services to buildings and landscape activities,81,All employees,2022,Median,11.5,OK,False
+"Office administrative, office support and other business support activities",82,All employees,2022,Median,14.2,OK,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,All employees,2022,Median,11.1,OK,False
+Public administration and defence; compulsory social security,84,All employees,2022,Median,11.1,OK,False
+EDUCATION,P,All employees,2022,Median,22.2,OK,False
+Education,85,All employees,2022,Median,22.2,OK,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,All employees,2022,Median,14.0,OK,False
+Human health activities,86,All employees,2022,Median,17.0,OK,False
+Residential care activities,87,All employees,2022,Median,5.2,OK,False
+Social work activities without accommodation,88,All employees,2022,Median,10.0,OK,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,All employees,2022,Median,8.3,OK,False
+"Creative, arts and entertainment activities",90,All employees,2022,Median,2.8,OK,False
+"Libraries, archives, museums and other cultural activities",91,All employees,2022,Median,11.7,OK,False
+Gambling and betting activities,92,All employees,2022,Median,11.2,OK,False
+Sports activities and amusement and recreation activities,93,All employees,2022,Median,9.0,OK,False
+OTHER SERVICE ACTIVITIES,S,All employees,2022,Median,16.7,OK,False
+Activities of membership organisations,94,All employees,2022,Median,9.8,OK,False
+Repair of computers and personal and household goods,95,All employees,2022,Median,12.8,OK,False
+Other personal service activities,96,All employees,2022,Median,16.1,OK,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,All employees,2022,Median,-1.9,OK,False
+Activities of households as employers of domestic personnel,97,All employees,2022,Median,-1.9,OK,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+Activities of extraterritorial organisations and bodies,99,All employees,2022,Median,,Unreliable/unavailable (ONS x),True
+NOT CLASSIFIED,,All employees,2022,Median,-2.0,Missing industry code,False
+"AGRICULTURE, FORESTRY AND FISHING",A,All employees,2022,Mean,2.6,OK,False
+"Crop and animal production, hunting and related service activities",1,All employees,2022,Mean,0.9,OK,False
+Forestry and logging,2,All employees,2022,Mean,-11.3,OK,False
+Fishing and aquaculture,3,All employees,2022,Mean,31.1,OK,False
+MINING AND QUARRYING,B,All employees,2022,Mean,-2.6,OK,False
+Mining of coal and lignite,5,All employees,2022,Mean,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,All employees,2022,Mean,-19.5,OK,False
+Mining of metal ores,7,All employees,2022,Mean,,Unreliable/unavailable (ONS x),True
+Other mining and quarrying,8,All employees,2022,Mean,21.5,OK,False
+Mining support service activities,9,All employees,2022,Mean,11.9,OK,False
+MANUFACTURING,C,All employees,2022,Mean,11.3,OK,False
+Manufacture of food products,10,All employees,2022,Mean,10.4,OK,False
+Manufacture of beverages,11,All employees,2022,Mean,15.4,OK,False
+Manufacture of tobacco products,12,All employees,2022,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of textiles,13,All employees,2022,Mean,19.1,OK,False
+Manufacture of wearing apparel,14,All employees,2022,Mean,22.9,OK,False
+Manufacture of leather and related products,15,All employees,2022,Mean,-2.2,OK,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,All employees,2022,Mean,1.4,OK,False
+Manufacture of paper and paper products,17,All employees,2022,Mean,3.3,OK,False
+Printing and reproduction of recorded media,18,All employees,2022,Mean,12.7,OK,False
+Manufacture of coke and refined petroleum products,19,All employees,2022,Mean,37.2,OK,False
+Manufacture of chemicals and chemical products,20,All employees,2022,Mean,9.3,OK,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,All employees,2022,Mean,4.7,OK,False
+Manufacture of rubber and plastic products,22,All employees,2022,Mean,9.4,OK,False
+Manufacture of other non-metallic mineral products,23,All employees,2022,Mean,9.6,OK,False
+Manufacture of basic metals,24,All employees,2022,Mean,-12.9,OK,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,All employees,2022,Mean,10.1,OK,False
+"Manufacture of computer, electronic and optical products",26,All employees,2022,Mean,25.1,OK,False
+Manufacture of electrical equipment,27,All employees,2022,Mean,14.6,OK,False
+Manufacture of machinery and equipment n.e.c.,28,All employees,2022,Mean,5.2,OK,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,All employees,2022,Mean,3.5,OK,False
+Manufacture of other transport equipment,30,All employees,2022,Mean,4.7,OK,False
+Manufacture of furniture,31,All employees,2022,Mean,-6.7,OK,False
+Other manufacturing,32,All employees,2022,Mean,17.0,OK,False
+Repair and installation of machinery and equipment,33,All employees,2022,Mean,20.6,OK,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,All employees,2022,Mean,15.1,OK,False
+"Electricity, gas, steam and air conditioning supply",35,All employees,2022,Mean,15.1,OK,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,All employees,2022,Mean,-1.8,OK,False
+"Water collection, treatment and supply",36,All employees,2022,Mean,4.0,OK,False
+Sewerage,37,All employees,2022,Mean,-12.3,OK,False
+"Waste collection, treatment and disposal activities; materials recovery",38,All employees,2022,Mean,-2.5,OK,False
+Remediation activities and other waste management services,39,All employees,2022,Mean,12.9,OK,False
+CONSTRUCTION,F,All employees,2022,Mean,12.8,OK,False
+Construction of buildings,41,All employees,2022,Mean,13.9,OK,False
+Civil engineering,42,All employees,2022,Mean,12.2,OK,False
+Specialised construction activities,43,All employees,2022,Mean,14.7,OK,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,All employees,2022,Mean,14.0,OK,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,All employees,2022,Mean,4.8,OK,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,All employees,2022,Mean,8.5,OK,False
+"Retail trade, except of motor vehicles and motorcycles",47,All employees,2022,Mean,13.5,OK,False
+TRANSPORTATION AND STORAGE,H,All employees,2022,Mean,5.1,OK,False
+Land transport and transport via pipelines,49,All employees,2022,Mean,6.2,OK,False
+Water transport,50,All employees,2022,Mean,25.5,OK,False
+Air transport,51,All employees,2022,Mean,42.2,OK,False
+Warehousing and support activities for transportation,52,All employees,2022,Mean,1.5,OK,False
+Postal and courier activities,53,All employees,2022,Mean,5.1,OK,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,All employees,2022,Mean,6.0,OK,False
+Accommodation,55,All employees,2022,Mean,9.3,OK,False
+Food and beverage service activities,56,All employees,2022,Mean,5.2,OK,False
+INFORMATION AND COMMUNICATION,J,All employees,2022,Mean,12.8,OK,False
+Publishing activities,58,All employees,2022,Mean,25.8,OK,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,All employees,2022,Mean,-13.2,OK,False
+Programming and broadcasting activities,60,All employees,2022,Mean,12.2,OK,False
+Telecommunications,61,All employees,2022,Mean,8.9,OK,False
+"Computer programming, consultancy and related activities",62,All employees,2022,Mean,13.2,OK,False
+Information service activities,63,All employees,2022,Mean,12.4,OK,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,All employees,2022,Mean,28.8,OK,False
+"Financial service activities, except insurance and pension funding",64,All employees,2022,Mean,30.8,OK,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,All employees,2022,Mean,11.8,OK,False
+Activities auxiliary to financial services and insurance activities,66,All employees,2022,Mean,31.0,OK,False
+REAL ESTATE ACTIVITIES,L,All employees,2022,Mean,17.5,OK,False
+Real estate activities,68,All employees,2022,Mean,17.5,OK,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,All employees,2022,Mean,18.2,OK,False
+Legal and accounting activities,69,All employees,2022,Mean,21.9,OK,False
+Activities of head offices; management consultancy activities,70,All employees,2022,Mean,20.3,OK,False
+Architectural and engineering activities; technical testing and analysis,71,All employees,2022,Mean,18.9,OK,False
+Scientific research and development,72,All employees,2022,Mean,10.1,OK,False
+Advertising and market research,73,All employees,2022,Mean,20.5,OK,False
+"Other professional, scientific and technical activities",74,All employees,2022,Mean,16.6,OK,False
+Veterinary activities,75,All employees,2022,Mean,29.9,OK,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,All employees,2022,Mean,9.4,OK,False
+Rental and leasing activities,77,All employees,2022,Mean,3.1,OK,False
+Employment activities,78,All employees,2022,Mean,0.1,OK,False
+"Travel agency, tour operator and other reservation service and related activities",79,All employees,2022,Mean,29.0,OK,False
+Security and investigation activities,80,All employees,2022,Mean,-3.1,OK,False
+Services to buildings and landscape activities,81,All employees,2022,Mean,13.2,OK,False
+"Office administrative, office support and other business support activities",82,All employees,2022,Mean,23.7,OK,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,All employees,2022,Mean,6.8,OK,False
+Public administration and defence; compulsory social security,84,All employees,2022,Mean,6.8,OK,False
+EDUCATION,P,All employees,2022,Mean,16.1,OK,False
+Education,85,All employees,2022,Mean,16.1,OK,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,All employees,2022,Mean,18.7,OK,False
+Human health activities,86,All employees,2022,Mean,20.8,OK,False
+Residential care activities,87,All employees,2022,Mean,6.3,OK,False
+Social work activities without accommodation,88,All employees,2022,Mean,14.4,OK,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,All employees,2022,Mean,20.3,OK,False
+"Creative, arts and entertainment activities",90,All employees,2022,Mean,20.3,OK,False
+"Libraries, archives, museums and other cultural activities",91,All employees,2022,Mean,8.2,OK,False
+Gambling and betting activities,92,All employees,2022,Mean,27.5,OK,False
+Sports activities and amusement and recreation activities,93,All employees,2022,Mean,23.0,OK,False
+OTHER SERVICE ACTIVITIES,S,All employees,2022,Mean,13.6,OK,False
+Activities of membership organisations,94,All employees,2022,Mean,4.7,OK,False
+Repair of computers and personal and household goods,95,All employees,2022,Mean,14.4,OK,False
+Other personal service activities,96,All employees,2022,Mean,20.6,OK,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,All employees,2022,Mean,7.0,OK,False
+Activities of households as employers of domestic personnel,97,All employees,2022,Mean,7.0,OK,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,All employees,2022,Mean,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,All employees,2022,Mean,4.5,OK,False
+Activities of extraterritorial organisations and bodies,99,All employees,2022,Mean,4.5,OK,False
+NOT CLASSIFIED,,All employees,2022,Mean,-16.5,Missing industry code,False
+"AGRICULTURE, FORESTRY AND FISHING",A,Full-Time,2022,Median,8.1,OK,False
+"Crop and animal production, hunting and related service activities",1,Full-Time,2022,Median,10.2,OK,False
+Forestry and logging,2,Full-Time,2022,Median,-11.8,OK,False
+Fishing and aquaculture,3,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+MINING AND QUARRYING,B,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Mining of coal and lignite,5,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,Full-Time,2022,Median,-25.2,OK,False
+Mining of metal ores,7,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Other mining and quarrying,8,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Mining support service activities,9,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+MANUFACTURING,C,Full-Time,2022,Median,14.1,OK,False
+Manufacture of food products,10,Full-Time,2022,Median,10.5,OK,False
+Manufacture of beverages,11,Full-Time,2022,Median,9.3,OK,False
+Manufacture of tobacco products,12,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of textiles,13,Full-Time,2022,Median,13.9,OK,False
+Manufacture of wearing apparel,14,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of leather and related products,15,Full-Time,2022,Median,10.6,OK,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Full-Time,2022,Median,-3.2,OK,False
+Manufacture of paper and paper products,17,Full-Time,2022,Median,13.1,OK,False
+Printing and reproduction of recorded media,18,Full-Time,2022,Median,3.8,OK,False
+Manufacture of coke and refined petroleum products,19,Full-Time,2022,Median,45.2,OK,False
+Manufacture of chemicals and chemical products,20,Full-Time,2022,Median,18.8,OK,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Full-Time,2022,Median,13.1,OK,False
+Manufacture of rubber and plastic products,22,Full-Time,2022,Median,9.2,OK,False
+Manufacture of other non-metallic mineral products,23,Full-Time,2022,Median,15.0,OK,False
+Manufacture of basic metals,24,Full-Time,2022,Median,-25.0,OK,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,Full-Time,2022,Median,7.7,OK,False
+"Manufacture of computer, electronic and optical products",26,Full-Time,2022,Median,31.4,OK,False
+Manufacture of electrical equipment,27,Full-Time,2022,Median,13.6,OK,False
+Manufacture of machinery and equipment n.e.c.,28,Full-Time,2022,Median,9.1,OK,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Full-Time,2022,Median,8.0,OK,False
+Manufacture of other transport equipment,30,Full-Time,2022,Median,8.9,OK,False
+Manufacture of furniture,31,Full-Time,2022,Median,4.8,OK,False
+Other manufacturing,32,Full-Time,2022,Median,8.3,OK,False
+Repair and installation of machinery and equipment,33,Full-Time,2022,Median,27.5,OK,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Full-Time,2022,Median,24.2,OK,False
+"Electricity, gas, steam and air conditioning supply",35,Full-Time,2022,Median,24.2,OK,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Full-Time,2022,Median,5.5,OK,False
+"Water collection, treatment and supply",36,Full-Time,2022,Median,15.5,OK,False
+Sewerage,37,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+"Waste collection, treatment and disposal activities; materials recovery",38,Full-Time,2022,Median,-3.5,OK,False
+Remediation activities and other waste management services,39,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+CONSTRUCTION,F,Full-Time,2022,Median,10.2,OK,False
+Construction of buildings,41,Full-Time,2022,Median,11.6,OK,False
+Civil engineering,42,Full-Time,2022,Median,10.4,OK,False
+Specialised construction activities,43,Full-Time,2022,Median,13.2,OK,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Full-Time,2022,Median,8.2,OK,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Full-Time,2022,Median,8.3,OK,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Full-Time,2022,Median,3.2,OK,False
+"Retail trade, except of motor vehicles and motorcycles",47,Full-Time,2022,Median,6.7,OK,False
+TRANSPORTATION AND STORAGE,H,Full-Time,2022,Median,4.9,OK,False
+Land transport and transport via pipelines,49,Full-Time,2022,Median,2.8,OK,False
+Water transport,50,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Air transport,51,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Warehousing and support activities for transportation,52,Full-Time,2022,Median,5.5,OK,False
+Postal and courier activities,53,Full-Time,2022,Median,3.1,OK,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Full-Time,2022,Median,1.6,OK,False
+Accommodation,55,Full-Time,2022,Median,1.3,OK,False
+Food and beverage service activities,56,Full-Time,2022,Median,0.6,OK,False
+INFORMATION AND COMMUNICATION,J,Full-Time,2022,Median,14.3,OK,False
+Publishing activities,58,Full-Time,2022,Median,23.0,OK,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Full-Time,2022,Median,2.2,OK,False
+Programming and broadcasting activities,60,Full-Time,2022,Median,13.6,OK,False
+Telecommunications,61,Full-Time,2022,Median,12.7,OK,False
+"Computer programming, consultancy and related activities",62,Full-Time,2022,Median,14.6,OK,False
+Information service activities,63,Full-Time,2022,Median,21.5,OK,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,Full-Time,2022,Median,25.4,OK,False
+"Financial service activities, except insurance and pension funding",64,Full-Time,2022,Median,27.4,OK,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Full-Time,2022,Median,12.2,OK,False
+Activities auxiliary to financial services and insurance activities,66,Full-Time,2022,Median,24.9,OK,False
+REAL ESTATE ACTIVITIES,L,Full-Time,2022,Median,12.0,OK,False
+Real estate activities,68,Full-Time,2022,Median,12.0,OK,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Full-Time,2022,Median,16.6,OK,False
+Legal and accounting activities,69,Full-Time,2022,Median,20.4,OK,False
+Activities of head offices; management consultancy activities,70,Full-Time,2022,Median,15.0,OK,False
+Architectural and engineering activities; technical testing and analysis,71,Full-Time,2022,Median,17.1,OK,False
+Scientific research and development,72,Full-Time,2022,Median,11.3,OK,False
+Advertising and market research,73,Full-Time,2022,Median,16.1,OK,False
+"Other professional, scientific and technical activities",74,Full-Time,2022,Median,9.6,OK,False
+Veterinary activities,75,Full-Time,2022,Median,36.5,OK,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Full-Time,2022,Median,2.8,OK,False
+Rental and leasing activities,77,Full-Time,2022,Median,1.6,OK,False
+Employment activities,78,Full-Time,2022,Median,-4.9,OK,False
+"Travel agency, tour operator and other reservation service and related activities",79,Full-Time,2022,Median,19.7,OK,False
+Security and investigation activities,80,Full-Time,2022,Median,-3.8,OK,False
+Services to buildings and landscape activities,81,Full-Time,2022,Median,7.5,OK,False
+"Office administrative, office support and other business support activities",82,Full-Time,2022,Median,12.5,OK,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Full-Time,2022,Median,8.9,OK,False
+Public administration and defence; compulsory social security,84,Full-Time,2022,Median,8.9,OK,False
+EDUCATION,P,Full-Time,2022,Median,12.6,OK,False
+Education,85,Full-Time,2022,Median,12.6,OK,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Full-Time,2022,Median,12.0,OK,False
+Human health activities,86,Full-Time,2022,Median,15.8,OK,False
+Residential care activities,87,Full-Time,2022,Median,3.5,OK,False
+Social work activities without accommodation,88,Full-Time,2022,Median,12.2,OK,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Full-Time,2022,Median,7.1,OK,False
+"Creative, arts and entertainment activities",90,Full-Time,2022,Median,7.6,OK,False
+"Libraries, archives, museums and other cultural activities",91,Full-Time,2022,Median,2.6,OK,False
+Gambling and betting activities,92,Full-Time,2022,Median,11.6,OK,False
+Sports activities and amusement and recreation activities,93,Full-Time,2022,Median,10.7,OK,False
+OTHER SERVICE ACTIVITIES,S,Full-Time,2022,Median,8.9,OK,False
+Activities of membership organisations,94,Full-Time,2022,Median,3.1,OK,False
+Repair of computers and personal and household goods,95,Full-Time,2022,Median,8.3,OK,False
+Other personal service activities,96,Full-Time,2022,Median,15.7,OK,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Full-Time,2022,Median,4.2,OK,False
+Activities of households as employers of domestic personnel,97,Full-Time,2022,Median,4.2,OK,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Activities of extraterritorial organisations and bodies,99,Full-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+NOT CLASSIFIED,,Full-Time,2022,Median,,Missing industry code; Unreliable/unavailable (ONS x),True
+"AGRICULTURE, FORESTRY AND FISHING",A,Full-Time,2022,Mean,0.5,OK,False
+"Crop and animal production, hunting and related service activities",1,Full-Time,2022,Mean,-1.5,OK,False
+Forestry and logging,2,Full-Time,2022,Mean,-9.0,OK,False
+Fishing and aquaculture,3,Full-Time,2022,Mean,31.3,OK,False
+MINING AND QUARRYING,B,Full-Time,2022,Mean,2.1,OK,False
+Mining of coal and lignite,5,Full-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,Full-Time,2022,Mean,-22.7,OK,False
+Mining of metal ores,7,Full-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Other mining and quarrying,8,Full-Time,2022,Mean,19.3,OK,False
+Mining support service activities,9,Full-Time,2022,Mean,5.8,OK,False
+MANUFACTURING,C,Full-Time,2022,Mean,10.1,OK,False
+Manufacture of food products,10,Full-Time,2022,Mean,9.4,OK,False
+Manufacture of beverages,11,Full-Time,2022,Mean,13.7,OK,False
+Manufacture of tobacco products,12,Full-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of textiles,13,Full-Time,2022,Mean,19.1,OK,False
+Manufacture of wearing apparel,14,Full-Time,2022,Mean,33.4,OK,False
+Manufacture of leather and related products,15,Full-Time,2022,Mean,-3.1,OK,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Full-Time,2022,Mean,-0.1,OK,False
+Manufacture of paper and paper products,17,Full-Time,2022,Mean,4.1,OK,False
+Printing and reproduction of recorded media,18,Full-Time,2022,Mean,13.7,OK,False
+Manufacture of coke and refined petroleum products,19,Full-Time,2022,Mean,39.4,OK,False
+Manufacture of chemicals and chemical products,20,Full-Time,2022,Mean,11.5,OK,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Full-Time,2022,Mean,3.9,OK,False
+Manufacture of rubber and plastic products,22,Full-Time,2022,Mean,8.1,OK,False
+Manufacture of other non-metallic mineral products,23,Full-Time,2022,Mean,7.2,OK,False
+Manufacture of basic metals,24,Full-Time,2022,Mean,-13.9,OK,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,Full-Time,2022,Mean,8.4,OK,False
+"Manufacture of computer, electronic and optical products",26,Full-Time,2022,Mean,23.6,OK,False
+Manufacture of electrical equipment,27,Full-Time,2022,Mean,13.0,OK,False
+Manufacture of machinery and equipment n.e.c.,28,Full-Time,2022,Mean,4.3,OK,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Full-Time,2022,Mean,0.8,OK,False
+Manufacture of other transport equipment,30,Full-Time,2022,Mean,3.4,OK,False
+Manufacture of furniture,31,Full-Time,2022,Mean,-6.8,OK,False
+Other manufacturing,32,Full-Time,2022,Mean,15.3,OK,False
+Repair and installation of machinery and equipment,33,Full-Time,2022,Mean,19.2,OK,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Full-Time,2022,Mean,13.1,OK,False
+"Electricity, gas, steam and air conditioning supply",35,Full-Time,2022,Mean,13.1,OK,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Full-Time,2022,Mean,-3.6,OK,False
+"Water collection, treatment and supply",36,Full-Time,2022,Mean,4.4,OK,False
+Sewerage,37,Full-Time,2022,Mean,-14.2,OK,False
+"Waste collection, treatment and disposal activities; materials recovery",38,Full-Time,2022,Mean,-5.4,OK,False
+Remediation activities and other waste management services,39,Full-Time,2022,Mean,15.5,OK,False
+CONSTRUCTION,F,Full-Time,2022,Mean,9.5,OK,False
+Construction of buildings,41,Full-Time,2022,Mean,10.6,OK,False
+Civil engineering,42,Full-Time,2022,Mean,9.8,OK,False
+Specialised construction activities,43,Full-Time,2022,Mean,14.0,OK,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Full-Time,2022,Mean,9.3,OK,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Full-Time,2022,Mean,4.2,OK,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Full-Time,2022,Mean,7.4,OK,False
+"Retail trade, except of motor vehicles and motorcycles",47,Full-Time,2022,Mean,10.3,OK,False
+TRANSPORTATION AND STORAGE,H,Full-Time,2022,Mean,1.5,OK,False
+Land transport and transport via pipelines,49,Full-Time,2022,Mean,2.6,OK,False
+Water transport,50,Full-Time,2022,Mean,22.1,OK,False
+Air transport,51,Full-Time,2022,Mean,36.4,OK,False
+Warehousing and support activities for transportation,52,Full-Time,2022,Mean,-0.8,OK,False
+Postal and courier activities,53,Full-Time,2022,Mean,2.8,OK,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Full-Time,2022,Mean,3.2,OK,False
+Accommodation,55,Full-Time,2022,Mean,7.1,OK,False
+Food and beverage service activities,56,Full-Time,2022,Mean,1.9,OK,False
+INFORMATION AND COMMUNICATION,J,Full-Time,2022,Mean,11.0,OK,False
+Publishing activities,58,Full-Time,2022,Mean,25.4,OK,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Full-Time,2022,Mean,-22.8,OK,False
+Programming and broadcasting activities,60,Full-Time,2022,Mean,11.7,OK,False
+Telecommunications,61,Full-Time,2022,Mean,8.0,OK,False
+"Computer programming, consultancy and related activities",62,Full-Time,2022,Mean,11.1,OK,False
+Information service activities,63,Full-Time,2022,Mean,12.3,OK,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,Full-Time,2022,Mean,26.1,OK,False
+"Financial service activities, except insurance and pension funding",64,Full-Time,2022,Mean,27.5,OK,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Full-Time,2022,Mean,10.1,OK,False
+Activities auxiliary to financial services and insurance activities,66,Full-Time,2022,Mean,29.1,OK,False
+REAL ESTATE ACTIVITIES,L,Full-Time,2022,Mean,16.8,OK,False
+Real estate activities,68,Full-Time,2022,Mean,16.8,OK,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Full-Time,2022,Mean,16.9,OK,False
+Legal and accounting activities,69,Full-Time,2022,Mean,21.7,OK,False
+Activities of head offices; management consultancy activities,70,Full-Time,2022,Mean,16.8,OK,False
+Architectural and engineering activities; technical testing and analysis,71,Full-Time,2022,Mean,17.6,OK,False
+Scientific research and development,72,Full-Time,2022,Mean,9.9,OK,False
+Advertising and market research,73,Full-Time,2022,Mean,20.1,OK,False
+"Other professional, scientific and technical activities",74,Full-Time,2022,Mean,16.0,OK,False
+Veterinary activities,75,Full-Time,2022,Mean,30.0,OK,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Full-Time,2022,Mean,8.0,OK,False
+Rental and leasing activities,77,Full-Time,2022,Mean,0.3,OK,False
+Employment activities,78,Full-Time,2022,Mean,2.7,OK,False
+"Travel agency, tour operator and other reservation service and related activities",79,Full-Time,2022,Mean,25.3,OK,False
+Security and investigation activities,80,Full-Time,2022,Mean,-3.8,OK,False
+Services to buildings and landscape activities,81,Full-Time,2022,Mean,6.4,OK,False
+"Office administrative, office support and other business support activities",82,Full-Time,2022,Mean,22.9,OK,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Full-Time,2022,Mean,5.2,OK,False
+Public administration and defence; compulsory social security,84,Full-Time,2022,Mean,5.2,OK,False
+EDUCATION,P,Full-Time,2022,Mean,12.8,OK,False
+Education,85,Full-Time,2022,Mean,12.8,OK,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Full-Time,2022,Mean,18.2,OK,False
+Human health activities,86,Full-Time,2022,Mean,20.3,OK,False
+Residential care activities,87,Full-Time,2022,Mean,4.5,OK,False
+Social work activities without accommodation,88,Full-Time,2022,Mean,13.9,OK,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Full-Time,2022,Mean,20.1,OK,False
+"Creative, arts and entertainment activities",90,Full-Time,2022,Mean,18.2,OK,False
+"Libraries, archives, museums and other cultural activities",91,Full-Time,2022,Mean,6.2,OK,False
+Gambling and betting activities,92,Full-Time,2022,Mean,26.3,OK,False
+Sports activities and amusement and recreation activities,93,Full-Time,2022,Mean,23.7,OK,False
+OTHER SERVICE ACTIVITIES,S,Full-Time,2022,Mean,10.0,OK,False
+Activities of membership organisations,94,Full-Time,2022,Mean,0.0,OK,False
+Repair of computers and personal and household goods,95,Full-Time,2022,Mean,12.7,OK,False
+Other personal service activities,96,Full-Time,2022,Mean,19.7,OK,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Full-Time,2022,Mean,13.2,OK,False
+Activities of households as employers of domestic personnel,97,Full-Time,2022,Mean,13.2,OK,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,Full-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Full-Time,2022,Mean,8.2,OK,False
+Activities of extraterritorial organisations and bodies,99,Full-Time,2022,Mean,8.2,OK,False
+NOT CLASSIFIED,,Full-Time,2022,Mean,,Missing industry code; Unreliable/unavailable (ONS x),True
+"AGRICULTURE, FORESTRY AND FISHING",A,Part-Time,2022,Median,7.0,OK,False
+"Crop and animal production, hunting and related service activities",1,Part-Time,2022,Median,4.7,OK,False
+Forestry and logging,2,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Fishing and aquaculture,3,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+MINING AND QUARRYING,B,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Mining of coal and lignite,5,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Mining of metal ores,7,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Other mining and quarrying,8,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Mining support service activities,9,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+MANUFACTURING,C,Part-Time,2022,Median,11.2,OK,False
+Manufacture of food products,10,Part-Time,2022,Median,5.7,OK,False
+Manufacture of beverages,11,Part-Time,2022,Median,1.8,OK,False
+Manufacture of tobacco products,12,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of textiles,13,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of wearing apparel,14,Part-Time,2022,Median,-16.1,OK,False
+Manufacture of leather and related products,15,Part-Time,2022,Median,-2.0,OK,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of paper and paper products,17,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Printing and reproduction of recorded media,18,Part-Time,2022,Median,10.2,OK,False
+Manufacture of coke and refined petroleum products,19,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of chemicals and chemical products,20,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of rubber and plastic products,22,Part-Time,2022,Median,18.2,OK,False
+Manufacture of other non-metallic mineral products,23,Part-Time,2022,Median,-2.9,OK,False
+Manufacture of basic metals,24,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+"Manufacture of fabricated metal products, except machinery and equipment",25,Part-Time,2022,Median,13.1,OK,False
+"Manufacture of computer, electronic and optical products",26,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of electrical equipment,27,Part-Time,2022,Median,9.7,OK,False
+Manufacture of machinery and equipment n.e.c.,28,Part-Time,2022,Median,-19.1,OK,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Part-Time,2022,Median,49.8,OK,False
+Manufacture of other transport equipment,30,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Manufacture of furniture,31,Part-Time,2022,Median,-16.4,OK,False
+Other manufacturing,32,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Repair and installation of machinery and equipment,33,Part-Time,2022,Median,34.3,OK,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+"Electricity, gas, steam and air conditioning supply",35,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Part-Time,2022,Median,-1.6,OK,False
+"Water collection, treatment and supply",36,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Sewerage,37,Part-Time,2022,Median,5.6,OK,False
+"Waste collection, treatment and disposal activities; materials recovery",38,Part-Time,2022,Median,-4.5,OK,False
+Remediation activities and other waste management services,39,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+CONSTRUCTION,F,Part-Time,2022,Median,-3.9,OK,False
+Construction of buildings,41,Part-Time,2022,Median,-19.5,OK,False
+Civil engineering,42,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Specialised construction activities,43,Part-Time,2022,Median,-2.1,OK,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Part-Time,2022,Median,0.9,OK,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Part-Time,2022,Median,-15.1,OK,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Part-Time,2022,Median,-9.3,OK,False
+"Retail trade, except of motor vehicles and motorcycles",47,Part-Time,2022,Median,1.5,OK,False
+TRANSPORTATION AND STORAGE,H,Part-Time,2022,Median,6.2,OK,False
+Land transport and transport via pipelines,49,Part-Time,2022,Median,9.6,OK,False
+Water transport,50,Part-Time,2022,Median,-6.3,OK,False
+Air transport,51,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Warehousing and support activities for transportation,52,Part-Time,2022,Median,0.0,OK,False
+Postal and courier activities,53,Part-Time,2022,Median,0.0,OK,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Part-Time,2022,Median,-1.3,OK,False
+Accommodation,55,Part-Time,2022,Median,-0.9,OK,False
+Food and beverage service activities,56,Part-Time,2022,Median,-0.1,OK,False
+INFORMATION AND COMMUNICATION,J,Part-Time,2022,Median,7.9,OK,False
+Publishing activities,58,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Part-Time,2022,Median,2.2,OK,False
+Programming and broadcasting activities,60,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Telecommunications,61,Part-Time,2022,Median,-18.9,OK,False
+"Computer programming, consultancy and related activities",62,Part-Time,2022,Median,20.4,OK,False
+Information service activities,63,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+FINANCIAL AND INSURANCE ACTIVITIES,K,Part-Time,2022,Median,28.9,OK,False
+"Financial service activities, except insurance and pension funding",64,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Activities auxiliary to financial services and insurance activities,66,Part-Time,2022,Median,30.8,OK,False
+REAL ESTATE ACTIVITIES,L,Part-Time,2022,Median,5.4,OK,False
+Real estate activities,68,Part-Time,2022,Median,5.4,OK,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Part-Time,2022,Median,16.7,OK,False
+Legal and accounting activities,69,Part-Time,2022,Median,4.5,OK,False
+Activities of head offices; management consultancy activities,70,Part-Time,2022,Median,18.2,OK,False
+Architectural and engineering activities; technical testing and analysis,71,Part-Time,2022,Median,31.1,OK,False
+Scientific research and development,72,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Advertising and market research,73,Part-Time,2022,Median,-17.3,OK,False
+"Other professional, scientific and technical activities",74,Part-Time,2022,Median,-7.4,OK,False
+Veterinary activities,75,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Part-Time,2022,Median,-3.3,OK,False
+Rental and leasing activities,77,Part-Time,2022,Median,-9.7,OK,False
+Employment activities,78,Part-Time,2022,Median,-15.7,OK,False
+"Travel agency, tour operator and other reservation service and related activities",79,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Security and investigation activities,80,Part-Time,2022,Median,0.5,OK,False
+Services to buildings and landscape activities,81,Part-Time,2022,Median,0.0,OK,False
+"Office administrative, office support and other business support activities",82,Part-Time,2022,Median,-2.1,OK,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Part-Time,2022,Median,11.4,OK,False
+Public administration and defence; compulsory social security,84,Part-Time,2022,Median,11.4,OK,False
+EDUCATION,P,Part-Time,2022,Median,27.0,OK,False
+Education,85,Part-Time,2022,Median,27.0,OK,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Part-Time,2022,Median,3.0,OK,False
+Human health activities,86,Part-Time,2022,Median,8.5,OK,False
+Residential care activities,87,Part-Time,2022,Median,0.7,OK,False
+Social work activities without accommodation,88,Part-Time,2022,Median,2.4,OK,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Part-Time,2022,Median,2.0,OK,False
+"Creative, arts and entertainment activities",90,Part-Time,2022,Median,-22.9,OK,False
+"Libraries, archives, museums and other cultural activities",91,Part-Time,2022,Median,5.2,OK,False
+Gambling and betting activities,92,Part-Time,2022,Median,2.5,OK,False
+Sports activities and amusement and recreation activities,93,Part-Time,2022,Median,3.0,OK,False
+OTHER SERVICE ACTIVITIES,S,Part-Time,2022,Median,-0.2,OK,False
+Activities of membership organisations,94,Part-Time,2022,Median,0.0,OK,False
+Repair of computers and personal and household goods,95,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Other personal service activities,96,Part-Time,2022,Median,1.1,OK,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Part-Time,2022,Median,-7.4,OK,False
+Activities of households as employers of domestic personnel,97,Part-Time,2022,Median,-7.4,OK,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+Activities of extraterritorial organisations and bodies,99,Part-Time,2022,Median,,Unreliable/unavailable (ONS x),True
+NOT CLASSIFIED,,Part-Time,2022,Median,,Missing industry code; Unreliable/unavailable (ONS x),True
+"AGRICULTURE, FORESTRY AND FISHING",A,Part-Time,2022,Mean,2.0,OK,False
+"Crop and animal production, hunting and related service activities",1,Part-Time,2022,Mean,1.6,OK,False
+Forestry and logging,2,Part-Time,2022,Mean,-23.4,OK,False
+Fishing and aquaculture,3,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+MINING AND QUARRYING,B,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Mining of coal and lignite,5,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Extraction of crude petroleum and natural gas,6,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Mining of metal ores,7,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Other mining and quarrying,8,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Mining support service activities,9,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+MANUFACTURING,C,Part-Time,2022,Mean,15.0,OK,False
+Manufacture of food products,10,Part-Time,2022,Mean,10.2,OK,False
+Manufacture of beverages,11,Part-Time,2022,Mean,1.0,OK,False
+Manufacture of tobacco products,12,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of textiles,13,Part-Time,2022,Mean,14.2,OK,False
+Manufacture of wearing apparel,14,Part-Time,2022,Mean,-50.1,OK,False
+Manufacture of leather and related products,15,Part-Time,2022,Mean,-18.7,OK,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Part-Time,2022,Mean,-4.9,OK,False
+Manufacture of paper and paper products,17,Part-Time,2022,Mean,-14.3,OK,False
+Printing and reproduction of recorded media,18,Part-Time,2022,Mean,0.2,OK,False
+Manufacture of coke and refined petroleum products,19,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of chemicals and chemical products,20,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of rubber and plastic products,22,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of other non-metallic mineral products,23,Part-Time,2022,Mean,-4.3,OK,False
+Manufacture of basic metals,24,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+"Manufacture of fabricated metal products, except machinery and equipment",25,Part-Time,2022,Mean,15.0,OK,False
+"Manufacture of computer, electronic and optical products",26,Part-Time,2022,Mean,37.0,OK,False
+Manufacture of electrical equipment,27,Part-Time,2022,Mean,19.8,OK,False
+Manufacture of machinery and equipment n.e.c.,28,Part-Time,2022,Mean,-1.2,OK,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Part-Time,2022,Mean,38.3,OK,False
+Manufacture of other transport equipment,30,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Manufacture of furniture,31,Part-Time,2022,Mean,-29.7,OK,False
+Other manufacturing,32,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Repair and installation of machinery and equipment,33,Part-Time,2022,Mean,23.5,OK,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+"Electricity, gas, steam and air conditioning supply",35,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Part-Time,2022,Mean,-18.7,OK,False
+"Water collection, treatment and supply",36,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Sewerage,37,Part-Time,2022,Mean,5.8,OK,False
+"Waste collection, treatment and disposal activities; materials recovery",38,Part-Time,2022,Mean,-23.5,OK,False
+Remediation activities and other waste management services,39,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+CONSTRUCTION,F,Part-Time,2022,Mean,-1.9,OK,False
+Construction of buildings,41,Part-Time,2022,Mean,-0.6,OK,False
+Civil engineering,42,Part-Time,2022,Mean,16.2,OK,False
+Specialised construction activities,43,Part-Time,2022,Mean,-6.0,OK,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Part-Time,2022,Mean,1.7,OK,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Part-Time,2022,Mean,-11.6,OK,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Part-Time,2022,Mean,-0.6,OK,False
+"Retail trade, except of motor vehicles and motorcycles",47,Part-Time,2022,Mean,2.0,OK,False
+TRANSPORTATION AND STORAGE,H,Part-Time,2022,Mean,5.5,OK,False
+Land transport and transport via pipelines,49,Part-Time,2022,Mean,2.4,OK,False
+Water transport,50,Part-Time,2022,Mean,-3.9,OK,False
+Air transport,51,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Warehousing and support activities for transportation,52,Part-Time,2022,Mean,4.2,OK,False
+Postal and courier activities,53,Part-Time,2022,Mean,0.4,OK,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Part-Time,2022,Mean,-0.1,OK,False
+Accommodation,55,Part-Time,2022,Mean,-1.0,OK,False
+Food and beverage service activities,56,Part-Time,2022,Mean,0.8,OK,False
+INFORMATION AND COMMUNICATION,J,Part-Time,2022,Mean,14.9,OK,False
+Publishing activities,58,Part-Time,2022,Mean,25.1,OK,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Programming and broadcasting activities,60,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Telecommunications,61,Part-Time,2022,Mean,-8.0,OK,False
+"Computer programming, consultancy and related activities",62,Part-Time,2022,Mean,25.1,OK,False
+Information service activities,63,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+FINANCIAL AND INSURANCE ACTIVITIES,K,Part-Time,2022,Mean,29.0,OK,False
+"Financial service activities, except insurance and pension funding",64,Part-Time,2022,Mean,38.6,OK,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Part-Time,2022,Mean,-11.7,OK,False
+Activities auxiliary to financial services and insurance activities,66,Part-Time,2022,Mean,21.4,OK,False
+REAL ESTATE ACTIVITIES,L,Part-Time,2022,Mean,-2.3,OK,False
+Real estate activities,68,Part-Time,2022,Mean,-2.3,OK,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Part-Time,2022,Mean,9.1,OK,False
+Legal and accounting activities,69,Part-Time,2022,Mean,3.8,OK,False
+Activities of head offices; management consultancy activities,70,Part-Time,2022,Mean,15.5,OK,False
+Architectural and engineering activities; technical testing and analysis,71,Part-Time,2022,Mean,26.1,OK,False
+Scientific research and development,72,Part-Time,2022,Mean,9.6,OK,False
+Advertising and market research,73,Part-Time,2022,Mean,-15.4,OK,False
+"Other professional, scientific and technical activities",74,Part-Time,2022,Mean,-3.3,OK,False
+Veterinary activities,75,Part-Time,2022,Mean,31.5,OK,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Part-Time,2022,Mean,-6.2,OK,False
+Rental and leasing activities,77,Part-Time,2022,Mean,-11.2,OK,False
+Employment activities,78,Part-Time,2022,Mean,-11.2,OK,False
+"Travel agency, tour operator and other reservation service and related activities",79,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Security and investigation activities,80,Part-Time,2022,Mean,-10.3,OK,False
+Services to buildings and landscape activities,81,Part-Time,2022,Mean,0.6,OK,False
+"Office administrative, office support and other business support activities",82,Part-Time,2022,Mean,-8.7,OK,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Part-Time,2022,Mean,7.3,OK,False
+Public administration and defence; compulsory social security,84,Part-Time,2022,Mean,7.3,OK,False
+EDUCATION,P,Part-Time,2022,Mean,22.6,OK,False
+Education,85,Part-Time,2022,Mean,22.6,OK,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Part-Time,2022,Mean,13.5,OK,False
+Human health activities,86,Part-Time,2022,Mean,20.2,OK,False
+Residential care activities,87,Part-Time,2022,Mean,4.7,OK,False
+Social work activities without accommodation,88,Part-Time,2022,Mean,7.6,OK,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Part-Time,2022,Mean,-0.1,OK,False
+"Creative, arts and entertainment activities",90,Part-Time,2022,Mean,-0.2,OK,False
+"Libraries, archives, museums and other cultural activities",91,Part-Time,2022,Mean,9.7,OK,False
+Gambling and betting activities,92,Part-Time,2022,Mean,19.7,OK,False
+Sports activities and amusement and recreation activities,93,Part-Time,2022,Mean,-2.1,OK,False
+OTHER SERVICE ACTIVITIES,S,Part-Time,2022,Mean,6.2,OK,False
+Activities of membership organisations,94,Part-Time,2022,Mean,0.6,OK,False
+Repair of computers and personal and household goods,95,Part-Time,2022,Mean,8.9,OK,False
+Other personal service activities,96,Part-Time,2022,Mean,9.9,OK,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Part-Time,2022,Mean,-9.9,OK,False
+Activities of households as employers of domestic personnel,97,Part-Time,2022,Mean,-9.9,OK,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+Activities of extraterritorial organisations and bodies,99,Part-Time,2022,Mean,,Unreliable/unavailable (ONS x),True
+NOT CLASSIFIED,,Part-Time,2022,Mean,,Missing industry code; Unreliable/unavailable (ONS x),True

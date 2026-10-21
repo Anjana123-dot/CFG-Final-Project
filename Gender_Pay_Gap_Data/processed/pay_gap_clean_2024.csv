@@ -1,0 +1,661 @@
+industry,industry_code,working_pattern,year,measure,pay_gap,quality_flag,ons_x_marker
+"AGRICULTURE, FORESTRY AND FISHING",A,All,2024,Median,5.1,not_x_marked,False
+"Crop and animal production, hunting and related service activities",1,All,2024,Median,5.0,not_x_marked,False
+Forestry and logging,2,All,2024,Median,-0.3,not_x_marked,False
+Fishing and aquaculture,3,All,2024,Median,17.4,not_x_marked,False
+MINING AND QUARRYING,B,All,2024,Median,,unreliable_or_unavailable,True
+Mining of coal and lignite,5,All,2024,Median,,unreliable_or_unavailable,True
+Extraction of crude petroleum and natural gas,6,All,2024,Median,,unreliable_or_unavailable,True
+Mining of metal ores,7,All,2024,Median,,unreliable_or_unavailable,True
+Other mining and quarrying,8,All,2024,Median,-1.1,not_x_marked,False
+Mining support service activities,9,All,2024,Median,,unreliable_or_unavailable,True
+MANUFACTURING,C,All,2024,Median,14.9,not_x_marked,False
+Manufacture of food products,10,All,2024,Median,10.1,not_x_marked,False
+Manufacture of beverages,11,All,2024,Median,-2.6,not_x_marked,False
+Manufacture of tobacco products,12,All,2024,Median,,unreliable_or_unavailable,True
+Manufacture of textiles,13,All,2024,Median,13.5,not_x_marked,False
+Manufacture of wearing apparel,14,All,2024,Median,5.3,not_x_marked,False
+Manufacture of leather and related products,15,All,2024,Median,2.8,not_x_marked,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,All,2024,Median,5.6,not_x_marked,False
+Manufacture of paper and paper products,17,All,2024,Median,15.4,not_x_marked,False
+Printing and reproduction of recorded media,18,All,2024,Median,12.6,not_x_marked,False
+Manufacture of coke and refined petroleum products,19,All,2024,Median,32.6,not_x_marked,False
+Manufacture of chemicals and chemical products,20,All,2024,Median,15.6,not_x_marked,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,All,2024,Median,13.7,not_x_marked,False
+Manufacture of rubber and plastic products,22,All,2024,Median,13.6,not_x_marked,False
+Manufacture of other non-metallic mineral products,23,All,2024,Median,9.5,not_x_marked,False
+Manufacture of basic metals,24,All,2024,Median,-21.2,not_x_marked,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,All,2024,Median,9.7,not_x_marked,False
+"Manufacture of computer, electronic and optical products",26,All,2024,Median,26.9,not_x_marked,False
+Manufacture of electrical equipment,27,All,2024,Median,24.2,not_x_marked,False
+Manufacture of machinery and equipment n.e.c.,28,All,2024,Median,5.7,not_x_marked,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,All,2024,Median,12.1,not_x_marked,False
+Manufacture of other transport equipment,30,All,2024,Median,3.4,not_x_marked,False
+Manufacture of furniture,31,All,2024,Median,-0.9,not_x_marked,False
+Other manufacturing,32,All,2024,Median,16.8,not_x_marked,False
+Repair and installation of machinery and equipment,33,All,2024,Median,16.9,not_x_marked,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,All,2024,Median,16.5,not_x_marked,False
+"Electricity, gas, steam and air conditioning supply",35,All,2024,Median,16.5,not_x_marked,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,All,2024,Median,-2.8,not_x_marked,False
+"Water collection, treatment and supply",36,All,2024,Median,2.6,not_x_marked,False
+Sewerage,37,All,2024,Median,5.2,not_x_marked,False
+"Waste collection, treatment and disposal activities; materials recovery",38,All,2024,Median,-9.8,not_x_marked,False
+Remediation activities and other waste management services,39,All,2024,Median,20.3,not_x_marked,False
+CONSTRUCTION,F,All,2024,Median,15.8,not_x_marked,False
+Construction of buildings,41,All,2024,Median,21.1,not_x_marked,False
+Civil engineering,42,All,2024,Median,17.9,not_x_marked,False
+Specialised construction activities,43,All,2024,Median,15.8,not_x_marked,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,All,2024,Median,12.5,not_x_marked,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,All,2024,Median,8.5,not_x_marked,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,All,2024,Median,7.0,not_x_marked,False
+"Retail trade, except of motor vehicles and motorcycles",47,All,2024,Median,7.3,not_x_marked,False
+TRANSPORTATION AND STORAGE,H,All,2024,Median,4.8,not_x_marked,False
+Land transport and transport via pipelines,49,All,2024,Median,6.6,not_x_marked,False
+Water transport,50,All,2024,Median,,unreliable_or_unavailable,True
+Air transport,51,All,2024,Median,23.7,not_x_marked,False
+Warehousing and support activities for transportation,52,All,2024,Median,6.5,not_x_marked,False
+Postal and courier activities,53,All,2024,Median,2.9,not_x_marked,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,All,2024,Median,2.3,not_x_marked,False
+Accommodation,55,All,2024,Median,3.9,not_x_marked,False
+Food and beverage service activities,56,All,2024,Median,2.3,not_x_marked,False
+INFORMATION AND COMMUNICATION,J,All,2024,Median,16.9,not_x_marked,False
+Publishing activities,58,All,2024,Median,18.2,not_x_marked,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,All,2024,Median,12.2,not_x_marked,False
+Programming and broadcasting activities,60,All,2024,Median,-5.2,not_x_marked,False
+Telecommunications,61,All,2024,Median,12.6,not_x_marked,False
+"Computer programming, consultancy and related activities",62,All,2024,Median,19.5,not_x_marked,False
+Information service activities,63,All,2024,Median,13.1,not_x_marked,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,All,2024,Median,30.2,not_x_marked,False
+"Financial service activities, except insurance and pension funding",64,All,2024,Median,32.8,not_x_marked,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,All,2024,Median,24.3,not_x_marked,False
+Activities auxiliary to financial services and insurance activities,66,All,2024,Median,30.1,not_x_marked,False
+REAL ESTATE ACTIVITIES,L,All,2024,Median,8.3,not_x_marked,False
+Real estate activities,68,All,2024,Median,8.3,not_x_marked,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,All,2024,Median,19.7,not_x_marked,False
+Legal and accounting activities,69,All,2024,Median,27.5,not_x_marked,False
+Activities of head offices; management consultancy activities,70,All,2024,Median,18.2,not_x_marked,False
+Architectural and engineering activities; technical testing and analysis,71,All,2024,Median,12.6,not_x_marked,False
+Scientific research and development,72,All,2024,Median,16.2,not_x_marked,False
+Advertising and market research,73,All,2024,Median,15.8,not_x_marked,False
+"Other professional, scientific and technical activities",74,All,2024,Median,17.9,not_x_marked,False
+Veterinary activities,75,All,2024,Median,38.2,not_x_marked,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,All,2024,Median,6.4,not_x_marked,False
+Rental and leasing activities,77,All,2024,Median,7.6,not_x_marked,False
+Employment activities,78,All,2024,Median,-7.1,not_x_marked,False
+"Travel agency, tour operator and other reservation service and related activities",79,All,2024,Median,30.0,not_x_marked,False
+Security and investigation activities,80,All,2024,Median,1.2,not_x_marked,False
+Services to buildings and landscape activities,81,All,2024,Median,8.7,not_x_marked,False
+"Office administrative, office support and other business support activities",82,All,2024,Median,18.5,not_x_marked,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,All,2024,Median,9.6,not_x_marked,False
+Public administration and defence; compulsory social security,84,All,2024,Median,9.6,not_x_marked,False
+EDUCATION,P,All,2024,Median,17.2,not_x_marked,False
+Education,85,All,2024,Median,17.2,not_x_marked,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,All,2024,Median,11.4,not_x_marked,False
+Human health activities,86,All,2024,Median,13.7,not_x_marked,False
+Residential care activities,87,All,2024,Median,2.7,not_x_marked,False
+Social work activities without accommodation,88,All,2024,Median,8.4,not_x_marked,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,All,2024,Median,6.2,not_x_marked,False
+"Creative, arts and entertainment activities",90,All,2024,Median,3.2,not_x_marked,False
+"Libraries, archives, museums and other cultural activities",91,All,2024,Median,6.5,not_x_marked,False
+Gambling and betting activities,92,All,2024,Median,5.8,not_x_marked,False
+Sports activities and amusement and recreation activities,93,All,2024,Median,6.9,not_x_marked,False
+OTHER SERVICE ACTIVITIES,S,All,2024,Median,14.3,not_x_marked,False
+Activities of membership organisations,94,All,2024,Median,8.4,not_x_marked,False
+Repair of computers and personal and household goods,95,All,2024,Median,32.5,not_x_marked,False
+Other personal service activities,96,All,2024,Median,11.0,not_x_marked,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,All,2024,Median,-3.2,not_x_marked,False
+Activities of households as employers of domestic personnel,97,All,2024,Median,-3.2,not_x_marked,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,All,2024,Median,,unreliable_or_unavailable,True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,All,2024,Median,,unreliable_or_unavailable,True
+Activities of extraterritorial organisations and bodies,99,All,2024,Median,,unreliable_or_unavailable,True
+NOT CLASSIFIED,,All,2024,Median,6.1,not_x_marked,False
+"AGRICULTURE, FORESTRY AND FISHING",A,All,2024,Mean,6.5,not_x_marked,False
+"Crop and animal production, hunting and related service activities",1,All,2024,Mean,4.9,not_x_marked,False
+Forestry and logging,2,All,2024,Mean,-1.5,not_x_marked,False
+Fishing and aquaculture,3,All,2024,Mean,29.1,not_x_marked,False
+MINING AND QUARRYING,B,All,2024,Mean,1.2,not_x_marked,False
+Mining of coal and lignite,5,All,2024,Mean,,unreliable_or_unavailable,True
+Extraction of crude petroleum and natural gas,6,All,2024,Mean,-6.1,not_x_marked,False
+Mining of metal ores,7,All,2024,Mean,,unreliable_or_unavailable,True
+Other mining and quarrying,8,All,2024,Mean,-8.2,not_x_marked,False
+Mining support service activities,9,All,2024,Mean,21.2,not_x_marked,False
+MANUFACTURING,C,All,2024,Mean,9.9,not_x_marked,False
+Manufacture of food products,10,All,2024,Mean,9.4,not_x_marked,False
+Manufacture of beverages,11,All,2024,Mean,-7.1,not_x_marked,False
+Manufacture of tobacco products,12,All,2024,Mean,,unreliable_or_unavailable,True
+Manufacture of textiles,13,All,2024,Mean,14.3,not_x_marked,False
+Manufacture of wearing apparel,14,All,2024,Mean,10.5,not_x_marked,False
+Manufacture of leather and related products,15,All,2024,Mean,-2.0,not_x_marked,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,All,2024,Mean,-2.4,not_x_marked,False
+Manufacture of paper and paper products,17,All,2024,Mean,7.4,not_x_marked,False
+Printing and reproduction of recorded media,18,All,2024,Mean,7.5,not_x_marked,False
+Manufacture of coke and refined petroleum products,19,All,2024,Mean,32.0,not_x_marked,False
+Manufacture of chemicals and chemical products,20,All,2024,Mean,6.9,not_x_marked,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,All,2024,Mean,11.1,not_x_marked,False
+Manufacture of rubber and plastic products,22,All,2024,Mean,12.2,not_x_marked,False
+Manufacture of other non-metallic mineral products,23,All,2024,Mean,5.1,not_x_marked,False
+Manufacture of basic metals,24,All,2024,Mean,-12.0,not_x_marked,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,All,2024,Mean,11.9,not_x_marked,False
+"Manufacture of computer, electronic and optical products",26,All,2024,Mean,20.3,not_x_marked,False
+Manufacture of electrical equipment,27,All,2024,Mean,18.2,not_x_marked,False
+Manufacture of machinery and equipment n.e.c.,28,All,2024,Mean,8.9,not_x_marked,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,All,2024,Mean,7.2,not_x_marked,False
+Manufacture of other transport equipment,30,All,2024,Mean,4.5,not_x_marked,False
+Manufacture of furniture,31,All,2024,Mean,-0.7,not_x_marked,False
+Other manufacturing,32,All,2024,Mean,17.4,not_x_marked,False
+Repair and installation of machinery and equipment,33,All,2024,Mean,14.3,not_x_marked,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,All,2024,Mean,11.1,not_x_marked,False
+"Electricity, gas, steam and air conditioning supply",35,All,2024,Mean,11.1,not_x_marked,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,All,2024,Mean,-7.7,not_x_marked,False
+"Water collection, treatment and supply",36,All,2024,Mean,1.7,not_x_marked,False
+Sewerage,37,All,2024,Mean,-1.8,not_x_marked,False
+"Waste collection, treatment and disposal activities; materials recovery",38,All,2024,Mean,-15.5,not_x_marked,False
+Remediation activities and other waste management services,39,All,2024,Mean,26.9,not_x_marked,False
+CONSTRUCTION,F,All,2024,Mean,12.2,not_x_marked,False
+Construction of buildings,41,All,2024,Mean,18.1,not_x_marked,False
+Civil engineering,42,All,2024,Mean,15.5,not_x_marked,False
+Specialised construction activities,43,All,2024,Mean,8.1,not_x_marked,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,All,2024,Mean,14.3,not_x_marked,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,All,2024,Mean,9.9,not_x_marked,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,All,2024,Mean,9.0,not_x_marked,False
+"Retail trade, except of motor vehicles and motorcycles",47,All,2024,Mean,13.2,not_x_marked,False
+TRANSPORTATION AND STORAGE,H,All,2024,Mean,5.6,not_x_marked,False
+Land transport and transport via pipelines,49,All,2024,Mean,4.2,not_x_marked,False
+Water transport,50,All,2024,Mean,-3.3,not_x_marked,False
+Air transport,51,All,2024,Mean,44.1,not_x_marked,False
+Warehousing and support activities for transportation,52,All,2024,Mean,5.0,not_x_marked,False
+Postal and courier activities,53,All,2024,Mean,5.5,not_x_marked,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,All,2024,Mean,6.6,not_x_marked,False
+Accommodation,55,All,2024,Mean,9.0,not_x_marked,False
+Food and beverage service activities,56,All,2024,Mean,6.0,not_x_marked,False
+INFORMATION AND COMMUNICATION,J,All,2024,Mean,13.8,not_x_marked,False
+Publishing activities,58,All,2024,Mean,16.6,not_x_marked,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,All,2024,Mean,4.1,not_x_marked,False
+Programming and broadcasting activities,60,All,2024,Mean,13.6,not_x_marked,False
+Telecommunications,61,All,2024,Mean,8.7,not_x_marked,False
+"Computer programming, consultancy and related activities",62,All,2024,Mean,13.8,not_x_marked,False
+Information service activities,63,All,2024,Mean,23.1,not_x_marked,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,All,2024,Mean,29.5,not_x_marked,False
+"Financial service activities, except insurance and pension funding",64,All,2024,Mean,29.3,not_x_marked,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,All,2024,Mean,20.2,not_x_marked,False
+Activities auxiliary to financial services and insurance activities,66,All,2024,Mean,33.1,not_x_marked,False
+REAL ESTATE ACTIVITIES,L,All,2024,Mean,8.7,not_x_marked,False
+Real estate activities,68,All,2024,Mean,8.7,not_x_marked,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,All,2024,Mean,18.6,not_x_marked,False
+Legal and accounting activities,69,All,2024,Mean,25.7,not_x_marked,False
+Activities of head offices; management consultancy activities,70,All,2024,Mean,19.5,not_x_marked,False
+Architectural and engineering activities; technical testing and analysis,71,All,2024,Mean,14.8,not_x_marked,False
+Scientific research and development,72,All,2024,Mean,10.7,not_x_marked,False
+Advertising and market research,73,All,2024,Mean,13.6,not_x_marked,False
+"Other professional, scientific and technical activities",74,All,2024,Mean,19.6,not_x_marked,False
+Veterinary activities,75,All,2024,Mean,29.7,not_x_marked,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,All,2024,Mean,10.1,not_x_marked,False
+Rental and leasing activities,77,All,2024,Mean,3.1,not_x_marked,False
+Employment activities,78,All,2024,Mean,4.0,not_x_marked,False
+"Travel agency, tour operator and other reservation service and related activities",79,All,2024,Mean,32.3,not_x_marked,False
+Security and investigation activities,80,All,2024,Mean,8.6,not_x_marked,False
+Services to buildings and landscape activities,81,All,2024,Mean,14.2,not_x_marked,False
+"Office administrative, office support and other business support activities",82,All,2024,Mean,20.2,not_x_marked,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,All,2024,Mean,6.3,not_x_marked,False
+Public administration and defence; compulsory social security,84,All,2024,Mean,6.3,not_x_marked,False
+EDUCATION,P,All,2024,Mean,12.6,not_x_marked,False
+Education,85,All,2024,Mean,12.6,not_x_marked,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,All,2024,Mean,17.6,not_x_marked,False
+Human health activities,86,All,2024,Mean,20.0,not_x_marked,False
+Residential care activities,87,All,2024,Mean,5.6,not_x_marked,False
+Social work activities without accommodation,88,All,2024,Mean,13.6,not_x_marked,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,All,2024,Mean,15.3,not_x_marked,False
+"Creative, arts and entertainment activities",90,All,2024,Mean,4.5,not_x_marked,False
+"Libraries, archives, museums and other cultural activities",91,All,2024,Mean,6.1,not_x_marked,False
+Gambling and betting activities,92,All,2024,Mean,12.0,not_x_marked,False
+Sports activities and amusement and recreation activities,93,All,2024,Mean,,unreliable_or_unavailable,True
+OTHER SERVICE ACTIVITIES,S,All,2024,Mean,11.5,not_x_marked,False
+Activities of membership organisations,94,All,2024,Mean,5.5,not_x_marked,False
+Repair of computers and personal and household goods,95,All,2024,Mean,17.7,not_x_marked,False
+Other personal service activities,96,All,2024,Mean,11.9,not_x_marked,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,All,2024,Mean,0.5,not_x_marked,False
+Activities of households as employers of domestic personnel,97,All,2024,Mean,0.5,not_x_marked,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,All,2024,Mean,,unreliable_or_unavailable,True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,All,2024,Mean,,unreliable_or_unavailable,True
+Activities of extraterritorial organisations and bodies,99,All,2024,Mean,,unreliable_or_unavailable,True
+NOT CLASSIFIED,,All,2024,Mean,17.3,not_x_marked,False
+"AGRICULTURE, FORESTRY AND FISHING",A,Full-Time,2024,Median,2.0,not_x_marked,False
+"Crop and animal production, hunting and related service activities",1,Full-Time,2024,Median,3.5,not_x_marked,False
+Forestry and logging,2,Full-Time,2024,Median,-0.6,not_x_marked,False
+Fishing and aquaculture,3,Full-Time,2024,Median,15.8,not_x_marked,False
+MINING AND QUARRYING,B,Full-Time,2024,Median,,unreliable_or_unavailable,True
+Mining of coal and lignite,5,Full-Time,2024,Median,,unreliable_or_unavailable,True
+Extraction of crude petroleum and natural gas,6,Full-Time,2024,Median,,unreliable_or_unavailable,True
+Mining of metal ores,7,Full-Time,2024,Median,,unreliable_or_unavailable,True
+Other mining and quarrying,8,Full-Time,2024,Median,,unreliable_or_unavailable,True
+Mining support service activities,9,Full-Time,2024,Median,,unreliable_or_unavailable,True
+MANUFACTURING,C,Full-Time,2024,Median,11.3,not_x_marked,False
+Manufacture of food products,10,Full-Time,2024,Median,10.1,not_x_marked,False
+Manufacture of beverages,11,Full-Time,2024,Median,-8.1,not_x_marked,False
+Manufacture of tobacco products,12,Full-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of textiles,13,Full-Time,2024,Median,11.4,not_x_marked,False
+Manufacture of wearing apparel,14,Full-Time,2024,Median,7.2,not_x_marked,False
+Manufacture of leather and related products,15,Full-Time,2024,Median,8.4,not_x_marked,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Full-Time,2024,Median,-2.0,not_x_marked,False
+Manufacture of paper and paper products,17,Full-Time,2024,Median,17.2,not_x_marked,False
+Printing and reproduction of recorded media,18,Full-Time,2024,Median,9.8,not_x_marked,False
+Manufacture of coke and refined petroleum products,19,Full-Time,2024,Median,33.5,not_x_marked,False
+Manufacture of chemicals and chemical products,20,Full-Time,2024,Median,14.3,not_x_marked,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Full-Time,2024,Median,13.3,not_x_marked,False
+Manufacture of rubber and plastic products,22,Full-Time,2024,Median,11.3,not_x_marked,False
+Manufacture of other non-metallic mineral products,23,Full-Time,2024,Median,9.4,not_x_marked,False
+Manufacture of basic metals,24,Full-Time,2024,Median,-21.4,not_x_marked,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,Full-Time,2024,Median,5.6,not_x_marked,False
+"Manufacture of computer, electronic and optical products",26,Full-Time,2024,Median,26.4,not_x_marked,False
+Manufacture of electrical equipment,27,Full-Time,2024,Median,24.1,not_x_marked,False
+Manufacture of machinery and equipment n.e.c.,28,Full-Time,2024,Median,4.6,not_x_marked,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Full-Time,2024,Median,10.8,not_x_marked,False
+Manufacture of other transport equipment,30,Full-Time,2024,Median,3.0,not_x_marked,False
+Manufacture of furniture,31,Full-Time,2024,Median,-1.6,not_x_marked,False
+Other manufacturing,32,Full-Time,2024,Median,13.5,not_x_marked,False
+Repair and installation of machinery and equipment,33,Full-Time,2024,Median,16.9,not_x_marked,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Full-Time,2024,Median,9.8,not_x_marked,False
+"Electricity, gas, steam and air conditioning supply",35,Full-Time,2024,Median,9.8,not_x_marked,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Full-Time,2024,Median,-5.6,not_x_marked,False
+"Water collection, treatment and supply",36,Full-Time,2024,Median,2.7,not_x_marked,False
+Sewerage,37,Full-Time,2024,Median,5.8,not_x_marked,False
+"Waste collection, treatment and disposal activities; materials recovery",38,Full-Time,2024,Median,-16.5,not_x_marked,False
+Remediation activities and other waste management services,39,Full-Time,2024,Median,24.6,not_x_marked,False
+CONSTRUCTION,F,Full-Time,2024,Median,11.0,not_x_marked,False
+Construction of buildings,41,Full-Time,2024,Median,15.1,not_x_marked,False
+Civil engineering,42,Full-Time,2024,Median,14.3,not_x_marked,False
+Specialised construction activities,43,Full-Time,2024,Median,12.7,not_x_marked,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Full-Time,2024,Median,6.7,not_x_marked,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Full-Time,2024,Median,7.2,not_x_marked,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Full-Time,2024,Median,3.2,not_x_marked,False
+"Retail trade, except of motor vehicles and motorcycles",47,Full-Time,2024,Median,5.5,not_x_marked,False
+TRANSPORTATION AND STORAGE,H,Full-Time,2024,Median,1.3,not_x_marked,False
+Land transport and transport via pipelines,49,Full-Time,2024,Median,-0.9,not_x_marked,False
+Water transport,50,Full-Time,2024,Median,,unreliable_or_unavailable,True
+Air transport,51,Full-Time,2024,Median,25.1,not_x_marked,False
+Warehousing and support activities for transportation,52,Full-Time,2024,Median,3.2,not_x_marked,False
+Postal and courier activities,53,Full-Time,2024,Median,3.2,not_x_marked,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Full-Time,2024,Median,3.5,not_x_marked,False
+Accommodation,55,Full-Time,2024,Median,3.5,not_x_marked,False
+Food and beverage service activities,56,Full-Time,2024,Median,3.7,not_x_marked,False
+INFORMATION AND COMMUNICATION,J,Full-Time,2024,Median,13.5,not_x_marked,False
+Publishing activities,58,Full-Time,2024,Median,18.6,not_x_marked,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Full-Time,2024,Median,-3.7,not_x_marked,False
+Programming and broadcasting activities,60,Full-Time,2024,Median,-4.1,not_x_marked,False
+Telecommunications,61,Full-Time,2024,Median,10.2,not_x_marked,False
+"Computer programming, consultancy and related activities",62,Full-Time,2024,Median,15.8,not_x_marked,False
+Information service activities,63,Full-Time,2024,Median,14.1,not_x_marked,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,Full-Time,2024,Median,25.7,not_x_marked,False
+"Financial service activities, except insurance and pension funding",64,Full-Time,2024,Median,26.7,not_x_marked,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Full-Time,2024,Median,20.2,not_x_marked,False
+Activities auxiliary to financial services and insurance activities,66,Full-Time,2024,Median,27.3,not_x_marked,False
+REAL ESTATE ACTIVITIES,L,Full-Time,2024,Median,3.8,not_x_marked,False
+Real estate activities,68,Full-Time,2024,Median,3.8,not_x_marked,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Full-Time,2024,Median,16.7,not_x_marked,False
+Legal and accounting activities,69,Full-Time,2024,Median,24.2,not_x_marked,False
+Activities of head offices; management consultancy activities,70,Full-Time,2024,Median,17.2,not_x_marked,False
+Architectural and engineering activities; technical testing and analysis,71,Full-Time,2024,Median,10.4,not_x_marked,False
+Scientific research and development,72,Full-Time,2024,Median,16.2,not_x_marked,False
+Advertising and market research,73,Full-Time,2024,Median,14.9,not_x_marked,False
+"Other professional, scientific and technical activities",74,Full-Time,2024,Median,12.1,not_x_marked,False
+Veterinary activities,75,Full-Time,2024,Median,36.7,not_x_marked,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Full-Time,2024,Median,3.2,not_x_marked,False
+Rental and leasing activities,77,Full-Time,2024,Median,-1.1,not_x_marked,False
+Employment activities,78,Full-Time,2024,Median,-3.5,not_x_marked,False
+"Travel agency, tour operator and other reservation service and related activities",79,Full-Time,2024,Median,28.5,not_x_marked,False
+Security and investigation activities,80,Full-Time,2024,Median,4.1,not_x_marked,False
+Services to buildings and landscape activities,81,Full-Time,2024,Median,8.5,not_x_marked,False
+"Office administrative, office support and other business support activities",82,Full-Time,2024,Median,16.5,not_x_marked,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Full-Time,2024,Median,6.7,not_x_marked,False
+Public administration and defence; compulsory social security,84,Full-Time,2024,Median,6.7,not_x_marked,False
+EDUCATION,P,Full-Time,2024,Median,9.8,not_x_marked,False
+Education,85,Full-Time,2024,Median,9.8,not_x_marked,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Full-Time,2024,Median,9.7,not_x_marked,False
+Human health activities,86,Full-Time,2024,Median,13.0,not_x_marked,False
+Residential care activities,87,Full-Time,2024,Median,1.7,not_x_marked,False
+Social work activities without accommodation,88,Full-Time,2024,Median,9.2,not_x_marked,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Full-Time,2024,Median,7.2,not_x_marked,False
+"Creative, arts and entertainment activities",90,Full-Time,2024,Median,5.1,not_x_marked,False
+"Libraries, archives, museums and other cultural activities",91,Full-Time,2024,Median,5.6,not_x_marked,False
+Gambling and betting activities,92,Full-Time,2024,Median,0.9,not_x_marked,False
+Sports activities and amusement and recreation activities,93,Full-Time,2024,Median,9.2,not_x_marked,False
+OTHER SERVICE ACTIVITIES,S,Full-Time,2024,Median,7.5,not_x_marked,False
+Activities of membership organisations,94,Full-Time,2024,Median,2.5,not_x_marked,False
+Repair of computers and personal and household goods,95,Full-Time,2024,Median,26.1,not_x_marked,False
+Other personal service activities,96,Full-Time,2024,Median,6.5,not_x_marked,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Full-Time,2024,Median,-1.3,not_x_marked,False
+Activities of households as employers of domestic personnel,97,Full-Time,2024,Median,-1.3,not_x_marked,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,Full-Time,2024,Median,,unreliable_or_unavailable,True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Full-Time,2024,Median,,unreliable_or_unavailable,True
+Activities of extraterritorial organisations and bodies,99,Full-Time,2024,Median,,unreliable_or_unavailable,True
+NOT CLASSIFIED,,Full-Time,2024,Median,3.7,not_x_marked,False
+"AGRICULTURE, FORESTRY AND FISHING",A,Full-Time,2024,Mean,3.8,not_x_marked,False
+"Crop and animal production, hunting and related service activities",1,Full-Time,2024,Mean,2.2,not_x_marked,False
+Forestry and logging,2,Full-Time,2024,Mean,-3.0,not_x_marked,False
+Fishing and aquaculture,3,Full-Time,2024,Mean,27.2,not_x_marked,False
+MINING AND QUARRYING,B,Full-Time,2024,Mean,2.7,not_x_marked,False
+Mining of coal and lignite,5,Full-Time,2024,Mean,,unreliable_or_unavailable,True
+Extraction of crude petroleum and natural gas,6,Full-Time,2024,Mean,0.1,not_x_marked,False
+Mining of metal ores,7,Full-Time,2024,Mean,,unreliable_or_unavailable,True
+Other mining and quarrying,8,Full-Time,2024,Mean,-14.1,not_x_marked,False
+Mining support service activities,9,Full-Time,2024,Mean,22.4,not_x_marked,False
+MANUFACTURING,C,Full-Time,2024,Mean,8.6,not_x_marked,False
+Manufacture of food products,10,Full-Time,2024,Mean,8.0,not_x_marked,False
+Manufacture of beverages,11,Full-Time,2024,Mean,-9.5,not_x_marked,False
+Manufacture of tobacco products,12,Full-Time,2024,Mean,,unreliable_or_unavailable,True
+Manufacture of textiles,13,Full-Time,2024,Mean,14.2,not_x_marked,False
+Manufacture of wearing apparel,14,Full-Time,2024,Mean,10.9,not_x_marked,False
+Manufacture of leather and related products,15,Full-Time,2024,Mean,-1.6,not_x_marked,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Full-Time,2024,Mean,-9.7,not_x_marked,False
+Manufacture of paper and paper products,17,Full-Time,2024,Mean,7.1,not_x_marked,False
+Printing and reproduction of recorded media,18,Full-Time,2024,Mean,5.7,not_x_marked,False
+Manufacture of coke and refined petroleum products,19,Full-Time,2024,Mean,33.5,not_x_marked,False
+Manufacture of chemicals and chemical products,20,Full-Time,2024,Mean,5.7,not_x_marked,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Full-Time,2024,Mean,12.0,not_x_marked,False
+Manufacture of rubber and plastic products,22,Full-Time,2024,Mean,10.5,not_x_marked,False
+Manufacture of other non-metallic mineral products,23,Full-Time,2024,Mean,2.1,not_x_marked,False
+Manufacture of basic metals,24,Full-Time,2024,Mean,-12.3,not_x_marked,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,Full-Time,2024,Mean,10.1,not_x_marked,False
+"Manufacture of computer, electronic and optical products",26,Full-Time,2024,Mean,19.6,not_x_marked,False
+Manufacture of electrical equipment,27,Full-Time,2024,Mean,18.5,not_x_marked,False
+Manufacture of machinery and equipment n.e.c.,28,Full-Time,2024,Mean,8.7,not_x_marked,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Full-Time,2024,Mean,6.2,not_x_marked,False
+Manufacture of other transport equipment,30,Full-Time,2024,Mean,4.7,not_x_marked,False
+Manufacture of furniture,31,Full-Time,2024,Mean,-1.4,not_x_marked,False
+Other manufacturing,32,Full-Time,2024,Mean,16.3,not_x_marked,False
+Repair and installation of machinery and equipment,33,Full-Time,2024,Mean,13.9,not_x_marked,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Full-Time,2024,Mean,9.2,not_x_marked,False
+"Electricity, gas, steam and air conditioning supply",35,Full-Time,2024,Mean,9.2,not_x_marked,False
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Full-Time,2024,Mean,-9.4,not_x_marked,False
+"Water collection, treatment and supply",36,Full-Time,2024,Mean,1.4,not_x_marked,False
+Sewerage,37,Full-Time,2024,Mean,-1.4,not_x_marked,False
+"Waste collection, treatment and disposal activities; materials recovery",38,Full-Time,2024,Mean,-19.7,not_x_marked,False
+Remediation activities and other waste management services,39,Full-Time,2024,Mean,26.9,not_x_marked,False
+CONSTRUCTION,F,Full-Time,2024,Mean,8.5,not_x_marked,False
+Construction of buildings,41,Full-Time,2024,Mean,14.6,not_x_marked,False
+Civil engineering,42,Full-Time,2024,Mean,14.2,not_x_marked,False
+Specialised construction activities,43,Full-Time,2024,Mean,4.4,not_x_marked,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Full-Time,2024,Mean,9.2,not_x_marked,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Full-Time,2024,Mean,7.8,not_x_marked,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Full-Time,2024,Mean,6.8,not_x_marked,False
+"Retail trade, except of motor vehicles and motorcycles",47,Full-Time,2024,Mean,10.5,not_x_marked,False
+TRANSPORTATION AND STORAGE,H,Full-Time,2024,Mean,2.6,not_x_marked,False
+Land transport and transport via pipelines,49,Full-Time,2024,Mean,0.2,not_x_marked,False
+Water transport,50,Full-Time,2024,Mean,-5.6,not_x_marked,False
+Air transport,51,Full-Time,2024,Mean,31.2,not_x_marked,False
+Warehousing and support activities for transportation,52,Full-Time,2024,Mean,3.8,not_x_marked,False
+Postal and courier activities,53,Full-Time,2024,Mean,4.8,not_x_marked,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Full-Time,2024,Mean,4.5,not_x_marked,False
+Accommodation,55,Full-Time,2024,Mean,7.9,not_x_marked,False
+Food and beverage service activities,56,Full-Time,2024,Mean,3.0,not_x_marked,False
+INFORMATION AND COMMUNICATION,J,Full-Time,2024,Mean,12.4,not_x_marked,False
+Publishing activities,58,Full-Time,2024,Mean,16.7,not_x_marked,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Full-Time,2024,Mean,2.1,not_x_marked,False
+Programming and broadcasting activities,60,Full-Time,2024,Mean,13.7,not_x_marked,False
+Telecommunications,61,Full-Time,2024,Mean,7.1,not_x_marked,False
+"Computer programming, consultancy and related activities",62,Full-Time,2024,Mean,12.4,not_x_marked,False
+Information service activities,63,Full-Time,2024,Mean,21.8,not_x_marked,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,Full-Time,2024,Mean,27.1,not_x_marked,False
+"Financial service activities, except insurance and pension funding",64,Full-Time,2024,Mean,26.4,not_x_marked,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Full-Time,2024,Mean,18.3,not_x_marked,False
+Activities auxiliary to financial services and insurance activities,66,Full-Time,2024,Mean,31.5,not_x_marked,False
+REAL ESTATE ACTIVITIES,L,Full-Time,2024,Mean,6.2,not_x_marked,False
+Real estate activities,68,Full-Time,2024,Mean,6.2,not_x_marked,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Full-Time,2024,Mean,17.1,not_x_marked,False
+Legal and accounting activities,69,Full-Time,2024,Mean,24.2,not_x_marked,False
+Activities of head offices; management consultancy activities,70,Full-Time,2024,Mean,18.1,not_x_marked,False
+Architectural and engineering activities; technical testing and analysis,71,Full-Time,2024,Mean,13.6,not_x_marked,False
+Scientific research and development,72,Full-Time,2024,Mean,10.7,not_x_marked,False
+Advertising and market research,73,Full-Time,2024,Mean,12.6,not_x_marked,False
+"Other professional, scientific and technical activities",74,Full-Time,2024,Mean,18.4,not_x_marked,False
+Veterinary activities,75,Full-Time,2024,Mean,30.8,not_x_marked,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Full-Time,2024,Mean,7.9,not_x_marked,False
+Rental and leasing activities,77,Full-Time,2024,Mean,-0.2,not_x_marked,False
+Employment activities,78,Full-Time,2024,Mean,4.6,not_x_marked,False
+"Travel agency, tour operator and other reservation service and related activities",79,Full-Time,2024,Mean,31.2,not_x_marked,False
+Security and investigation activities,80,Full-Time,2024,Mean,11.7,not_x_marked,False
+Services to buildings and landscape activities,81,Full-Time,2024,Mean,7.4,not_x_marked,False
+"Office administrative, office support and other business support activities",82,Full-Time,2024,Mean,18.7,not_x_marked,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Full-Time,2024,Mean,4.7,not_x_marked,False
+Public administration and defence; compulsory social security,84,Full-Time,2024,Mean,4.7,not_x_marked,False
+EDUCATION,P,Full-Time,2024,Mean,9.6,not_x_marked,False
+Education,85,Full-Time,2024,Mean,9.6,not_x_marked,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Full-Time,2024,Mean,16.2,not_x_marked,False
+Human health activities,86,Full-Time,2024,Mean,18.0,not_x_marked,False
+Residential care activities,87,Full-Time,2024,Mean,4.3,not_x_marked,False
+Social work activities without accommodation,88,Full-Time,2024,Mean,14.4,not_x_marked,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Full-Time,2024,Mean,12.0,not_x_marked,False
+"Creative, arts and entertainment activities",90,Full-Time,2024,Mean,3.5,not_x_marked,False
+"Libraries, archives, museums and other cultural activities",91,Full-Time,2024,Mean,5.8,not_x_marked,False
+Gambling and betting activities,92,Full-Time,2024,Mean,6.2,not_x_marked,False
+Sports activities and amusement and recreation activities,93,Full-Time,2024,Mean,,unreliable_or_unavailable,True
+OTHER SERVICE ACTIVITIES,S,Full-Time,2024,Mean,7.7,not_x_marked,False
+Activities of membership organisations,94,Full-Time,2024,Mean,2.1,not_x_marked,False
+Repair of computers and personal and household goods,95,Full-Time,2024,Mean,13.6,not_x_marked,False
+Other personal service activities,96,Full-Time,2024,Mean,8.9,not_x_marked,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Full-Time,2024,Mean,4.6,not_x_marked,False
+Activities of households as employers of domestic personnel,97,Full-Time,2024,Mean,4.6,not_x_marked,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,Full-Time,2024,Mean,,unreliable_or_unavailable,True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Full-Time,2024,Mean,,unreliable_or_unavailable,True
+Activities of extraterritorial organisations and bodies,99,Full-Time,2024,Mean,,unreliable_or_unavailable,True
+NOT CLASSIFIED,,Full-Time,2024,Mean,17.9,not_x_marked,False
+"AGRICULTURE, FORESTRY AND FISHING",A,Part-Time,2024,Median,2.0,not_x_marked,False
+"Crop and animal production, hunting and related service activities",1,Part-Time,2024,Median,1.7,not_x_marked,False
+Forestry and logging,2,Part-Time,2024,Median,-8.1,not_x_marked,False
+Fishing and aquaculture,3,Part-Time,2024,Median,,unreliable_or_unavailable,True
+MINING AND QUARRYING,B,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Mining of coal and lignite,5,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Extraction of crude petroleum and natural gas,6,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Mining of metal ores,7,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Other mining and quarrying,8,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Mining support service activities,9,Part-Time,2024,Median,,unreliable_or_unavailable,True
+MANUFACTURING,C,Part-Time,2024,Median,5.2,not_x_marked,False
+Manufacture of food products,10,Part-Time,2024,Median,3.0,not_x_marked,False
+Manufacture of beverages,11,Part-Time,2024,Median,-4.2,not_x_marked,False
+Manufacture of tobacco products,12,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of textiles,13,Part-Time,2024,Median,-3.0,not_x_marked,False
+Manufacture of wearing apparel,14,Part-Time,2024,Median,-2.0,not_x_marked,False
+Manufacture of leather and related products,15,Part-Time,2024,Median,-15.5,not_x_marked,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Part-Time,2024,Median,4.2,not_x_marked,False
+Manufacture of paper and paper products,17,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Printing and reproduction of recorded media,18,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of coke and refined petroleum products,19,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of chemicals and chemical products,20,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of rubber and plastic products,22,Part-Time,2024,Median,19.0,not_x_marked,False
+Manufacture of other non-metallic mineral products,23,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of basic metals,24,Part-Time,2024,Median,,unreliable_or_unavailable,True
+"Manufacture of fabricated metal products, except machinery and equipment",25,Part-Time,2024,Median,0.0,not_x_marked,False
+"Manufacture of computer, electronic and optical products",26,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of electrical equipment,27,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of machinery and equipment n.e.c.,28,Part-Time,2024,Median,12.8,not_x_marked,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of other transport equipment,30,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Manufacture of furniture,31,Part-Time,2024,Median,-10.5,not_x_marked,False
+Other manufacturing,32,Part-Time,2024,Median,8.1,not_x_marked,False
+Repair and installation of machinery and equipment,33,Part-Time,2024,Median,11.5,not_x_marked,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Part-Time,2024,Median,,unreliable_or_unavailable,True
+"Electricity, gas, steam and air conditioning supply",35,Part-Time,2024,Median,,unreliable_or_unavailable,True
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Part-Time,2024,Median,-0.8,not_x_marked,False
+"Water collection, treatment and supply",36,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Sewerage,37,Part-Time,2024,Median,,unreliable_or_unavailable,True
+"Waste collection, treatment and disposal activities; materials recovery",38,Part-Time,2024,Median,1.6,not_x_marked,False
+Remediation activities and other waste management services,39,Part-Time,2024,Median,,unreliable_or_unavailable,True
+CONSTRUCTION,F,Part-Time,2024,Median,-6.3,not_x_marked,False
+Construction of buildings,41,Part-Time,2024,Median,-20.3,not_x_marked,False
+Civil engineering,42,Part-Time,2024,Median,-5.1,not_x_marked,False
+Specialised construction activities,43,Part-Time,2024,Median,3.4,not_x_marked,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Part-Time,2024,Median,0.2,not_x_marked,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Part-Time,2024,Median,-5.4,not_x_marked,False
+"Wholesale trade, except of motor vehicles and motorcycles",46,Part-Time,2024,Median,2.9,not_x_marked,False
+"Retail trade, except of motor vehicles and motorcycles",47,Part-Time,2024,Median,0.6,not_x_marked,False
+TRANSPORTATION AND STORAGE,H,Part-Time,2024,Median,0.0,not_x_marked,False
+Land transport and transport via pipelines,49,Part-Time,2024,Median,11.5,not_x_marked,False
+Water transport,50,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Air transport,51,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Warehousing and support activities for transportation,52,Part-Time,2024,Median,-4.4,not_x_marked,False
+Postal and courier activities,53,Part-Time,2024,Median,-1.1,not_x_marked,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Part-Time,2024,Median,0.0,not_x_marked,False
+Accommodation,55,Part-Time,2024,Median,-0.7,not_x_marked,False
+Food and beverage service activities,56,Part-Time,2024,Median,0.0,not_x_marked,False
+INFORMATION AND COMMUNICATION,J,Part-Time,2024,Median,13.9,not_x_marked,False
+Publishing activities,58,Part-Time,2024,Median,4.7,not_x_marked,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Part-Time,2024,Median,2.8,not_x_marked,False
+Programming and broadcasting activities,60,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Telecommunications,61,Part-Time,2024,Median,-1.0,not_x_marked,False
+"Computer programming, consultancy and related activities",62,Part-Time,2024,Median,16.2,not_x_marked,False
+Information service activities,63,Part-Time,2024,Median,,unreliable_or_unavailable,True
+FINANCIAL AND INSURANCE ACTIVITIES,K,Part-Time,2024,Median,16.1,not_x_marked,False
+"Financial service activities, except insurance and pension funding",64,Part-Time,2024,Median,,unreliable_or_unavailable,True
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Activities auxiliary to financial services and insurance activities,66,Part-Time,2024,Median,22.8,not_x_marked,False
+REAL ESTATE ACTIVITIES,L,Part-Time,2024,Median,1.8,not_x_marked,False
+Real estate activities,68,Part-Time,2024,Median,1.8,not_x_marked,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Part-Time,2024,Median,13.1,not_x_marked,False
+Legal and accounting activities,69,Part-Time,2024,Median,13.0,not_x_marked,False
+Activities of head offices; management consultancy activities,70,Part-Time,2024,Median,-2.4,not_x_marked,False
+Architectural and engineering activities; technical testing and analysis,71,Part-Time,2024,Median,19.3,not_x_marked,False
+Scientific research and development,72,Part-Time,2024,Median,8.7,not_x_marked,False
+Advertising and market research,73,Part-Time,2024,Median,-1.4,not_x_marked,False
+"Other professional, scientific and technical activities",74,Part-Time,2024,Median,8.0,not_x_marked,False
+Veterinary activities,75,Part-Time,2024,Median,,unreliable_or_unavailable,True
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Part-Time,2024,Median,-1.2,not_x_marked,False
+Rental and leasing activities,77,Part-Time,2024,Median,-5.9,not_x_marked,False
+Employment activities,78,Part-Time,2024,Median,-13.8,not_x_marked,False
+"Travel agency, tour operator and other reservation service and related activities",79,Part-Time,2024,Median,5.5,not_x_marked,False
+Security and investigation activities,80,Part-Time,2024,Median,0.1,not_x_marked,False
+Services to buildings and landscape activities,81,Part-Time,2024,Median,0.2,not_x_marked,False
+"Office administrative, office support and other business support activities",82,Part-Time,2024,Median,-4.0,not_x_marked,False
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Part-Time,2024,Median,7.5,not_x_marked,False
+Public administration and defence; compulsory social security,84,Part-Time,2024,Median,7.5,not_x_marked,False
+EDUCATION,P,Part-Time,2024,Median,21.6,not_x_marked,False
+Education,85,Part-Time,2024,Median,21.6,not_x_marked,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Part-Time,2024,Median,6.0,not_x_marked,False
+Human health activities,86,Part-Time,2024,Median,15.0,not_x_marked,False
+Residential care activities,87,Part-Time,2024,Median,2.0,not_x_marked,False
+Social work activities without accommodation,88,Part-Time,2024,Median,1.0,not_x_marked,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Part-Time,2024,Median,0.4,not_x_marked,False
+"Creative, arts and entertainment activities",90,Part-Time,2024,Median,2.8,not_x_marked,False
+"Libraries, archives, museums and other cultural activities",91,Part-Time,2024,Median,-4.5,not_x_marked,False
+Gambling and betting activities,92,Part-Time,2024,Median,2.7,not_x_marked,False
+Sports activities and amusement and recreation activities,93,Part-Time,2024,Median,1.0,not_x_marked,False
+OTHER SERVICE ACTIVITIES,S,Part-Time,2024,Median,1.5,not_x_marked,False
+Activities of membership organisations,94,Part-Time,2024,Median,2.4,not_x_marked,False
+Repair of computers and personal and household goods,95,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Other personal service activities,96,Part-Time,2024,Median,0.1,not_x_marked,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Part-Time,2024,Median,-2.1,not_x_marked,False
+Activities of households as employers of domestic personnel,97,Part-Time,2024,Median,-2.1,not_x_marked,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,Part-Time,2024,Median,,unreliable_or_unavailable,True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Part-Time,2024,Median,,unreliable_or_unavailable,True
+Activities of extraterritorial organisations and bodies,99,Part-Time,2024,Median,,unreliable_or_unavailable,True
+NOT CLASSIFIED,,Part-Time,2024,Median,,unreliable_or_unavailable,True
+"AGRICULTURE, FORESTRY AND FISHING",A,Part-Time,2024,Mean,6.5,not_x_marked,False
+"Crop and animal production, hunting and related service activities",1,Part-Time,2024,Mean,5.6,not_x_marked,False
+Forestry and logging,2,Part-Time,2024,Mean,0.4,not_x_marked,False
+Fishing and aquaculture,3,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+MINING AND QUARRYING,B,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Mining of coal and lignite,5,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Extraction of crude petroleum and natural gas,6,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Mining of metal ores,7,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Other mining and quarrying,8,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Mining support service activities,9,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+MANUFACTURING,C,Part-Time,2024,Mean,8.7,not_x_marked,False
+Manufacture of food products,10,Part-Time,2024,Mean,8.0,not_x_marked,False
+Manufacture of beverages,11,Part-Time,2024,Mean,-6.9,not_x_marked,False
+Manufacture of tobacco products,12,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Manufacture of textiles,13,Part-Time,2024,Mean,6.8,not_x_marked,False
+Manufacture of wearing apparel,14,Part-Time,2024,Mean,-7.7,not_x_marked,False
+Manufacture of leather and related products,15,Part-Time,2024,Mean,-13.9,not_x_marked,False
+"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16,Part-Time,2024,Mean,1.7,not_x_marked,False
+Manufacture of paper and paper products,17,Part-Time,2024,Mean,17.1,not_x_marked,False
+Printing and reproduction of recorded media,18,Part-Time,2024,Mean,9.2,not_x_marked,False
+Manufacture of coke and refined petroleum products,19,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Manufacture of chemicals and chemical products,20,Part-Time,2024,Mean,-1.1,not_x_marked,False
+Manufacture of basic pharmaceutical products and pharmaceutical preparations,21,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Manufacture of rubber and plastic products,22,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Manufacture of other non-metallic mineral products,23,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Manufacture of basic metals,24,Part-Time,2024,Mean,-25.4,not_x_marked,False
+"Manufacture of fabricated metal products, except machinery and equipment",25,Part-Time,2024,Mean,-3.9,not_x_marked,False
+"Manufacture of computer, electronic and optical products",26,Part-Time,2024,Mean,9.2,not_x_marked,False
+Manufacture of electrical equipment,27,Part-Time,2024,Mean,10.4,not_x_marked,False
+Manufacture of machinery and equipment n.e.c.,28,Part-Time,2024,Mean,-7.8,not_x_marked,False
+"Manufacture of motor vehicles, trailers and semi-trailers",29,Part-Time,2024,Mean,31.8,not_x_marked,False
+Manufacture of other transport equipment,30,Part-Time,2024,Mean,-14.1,not_x_marked,False
+Manufacture of furniture,31,Part-Time,2024,Mean,-13.6,not_x_marked,False
+Other manufacturing,32,Part-Time,2024,Mean,12.6,not_x_marked,False
+Repair and installation of machinery and equipment,33,Part-Time,2024,Mean,-2.3,not_x_marked,False
+"ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY",D,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+"Electricity, gas, steam and air conditioning supply",35,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+"WATER SUPPLY; SEWERAGE, WASTE MANAGEMENT AND REMEDIATION ACTIVITIES",E,Part-Time,2024,Mean,-0.1,not_x_marked,False
+"Water collection, treatment and supply",36,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Sewerage,37,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+"Waste collection, treatment and disposal activities; materials recovery",38,Part-Time,2024,Mean,-6.3,not_x_marked,False
+Remediation activities and other waste management services,39,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+CONSTRUCTION,F,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Construction of buildings,41,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Civil engineering,42,Part-Time,2024,Mean,-9.1,not_x_marked,False
+Specialised construction activities,43,Part-Time,2024,Mean,5.3,not_x_marked,False
+WHOLESALE AND RETAIL TRADE; REPAIR OF MOTOR VEHICLES AND MOTORCYCLES,G,Part-Time,2024,Mean,8.4,not_x_marked,False
+Wholesale and retail trade and repair of motor vehicles and motorcycles,45,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+"Wholesale trade, except of motor vehicles and motorcycles",46,Part-Time,2024,Mean,21.7,not_x_marked,False
+"Retail trade, except of motor vehicles and motorcycles",47,Part-Time,2024,Mean,2.1,not_x_marked,False
+TRANSPORTATION AND STORAGE,H,Part-Time,2024,Mean,23.6,not_x_marked,False
+Land transport and transport via pipelines,49,Part-Time,2024,Mean,7.6,not_x_marked,False
+Water transport,50,Part-Time,2024,Mean,-22.4,not_x_marked,False
+Air transport,51,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Warehousing and support activities for transportation,52,Part-Time,2024,Mean,-1.3,not_x_marked,False
+Postal and courier activities,53,Part-Time,2024,Mean,-1.6,not_x_marked,False
+ACCOMMODATION AND FOOD SERVICE ACTIVITIES,I,Part-Time,2024,Mean,0.5,not_x_marked,False
+Accommodation,55,Part-Time,2024,Mean,-1.9,not_x_marked,False
+Food and beverage service activities,56,Part-Time,2024,Mean,1.6,not_x_marked,False
+INFORMATION AND COMMUNICATION,J,Part-Time,2024,Mean,7.0,not_x_marked,False
+Publishing activities,58,Part-Time,2024,Mean,5.0,not_x_marked,False
+"Motion picture, video and television programme production, sound recording and music publishing activities",59,Part-Time,2024,Mean,-14.2,not_x_marked,False
+Programming and broadcasting activities,60,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Telecommunications,61,Part-Time,2024,Mean,-1.2,not_x_marked,False
+"Computer programming, consultancy and related activities",62,Part-Time,2024,Mean,13.1,not_x_marked,False
+Information service activities,63,Part-Time,2024,Mean,15.8,not_x_marked,False
+FINANCIAL AND INSURANCE ACTIVITIES,K,Part-Time,2024,Mean,16.5,not_x_marked,False
+"Financial service activities, except insurance and pension funding",64,Part-Time,2024,Mean,27.6,not_x_marked,False
+"Insurance, reinsurance and pension funding, except compulsory social security",65,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Activities auxiliary to financial services and insurance activities,66,Part-Time,2024,Mean,7.5,not_x_marked,False
+REAL ESTATE ACTIVITIES,L,Part-Time,2024,Mean,3.1,not_x_marked,False
+Real estate activities,68,Part-Time,2024,Mean,3.1,not_x_marked,False
+"PROFESSIONAL, SCIENTIFIC AND TECHNICAL ACTIVITIES",M,Part-Time,2024,Mean,11.7,not_x_marked,False
+Legal and accounting activities,69,Part-Time,2024,Mean,11.0,not_x_marked,False
+Activities of head offices; management consultancy activities,70,Part-Time,2024,Mean,7.3,not_x_marked,False
+Architectural and engineering activities; technical testing and analysis,71,Part-Time,2024,Mean,23.5,not_x_marked,False
+Scientific research and development,72,Part-Time,2024,Mean,-15.0,not_x_marked,False
+Advertising and market research,73,Part-Time,2024,Mean,8.6,not_x_marked,False
+"Other professional, scientific and technical activities",74,Part-Time,2024,Mean,5.7,not_x_marked,False
+Veterinary activities,75,Part-Time,2024,Mean,26.1,not_x_marked,False
+ADMINISTRATIVE AND SUPPORT SERVICE ACTIVITIES,N,Part-Time,2024,Mean,3.1,not_x_marked,False
+Rental and leasing activities,77,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Employment activities,78,Part-Time,2024,Mean,-0.4,not_x_marked,False
+"Travel agency, tour operator and other reservation service and related activities",79,Part-Time,2024,Mean,-14.2,not_x_marked,False
+Security and investigation activities,80,Part-Time,2024,Mean,-17.8,not_x_marked,False
+Services to buildings and landscape activities,81,Part-Time,2024,Mean,1.9,not_x_marked,False
+"Office administrative, office support and other business support activities",82,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+PUBLIC ADMINISTRATION AND DEFENCE; COMPULSORY SOCIAL SECURITY,O,Part-Time,2024,Mean,11.7,not_x_marked,False
+Public administration and defence; compulsory social security,84,Part-Time,2024,Mean,11.7,not_x_marked,False
+EDUCATION,P,Part-Time,2024,Mean,19.1,not_x_marked,False
+Education,85,Part-Time,2024,Mean,19.1,not_x_marked,False
+HUMAN HEALTH AND SOCIAL WORK ACTIVITIES,Q,Part-Time,2024,Mean,24.0,not_x_marked,False
+Human health activities,86,Part-Time,2024,Mean,32.8,not_x_marked,False
+Residential care activities,87,Part-Time,2024,Mean,2.9,not_x_marked,False
+Social work activities without accommodation,88,Part-Time,2024,Mean,3.6,not_x_marked,False
+"ARTS, ENTERTAINMENT AND RECREATION",R,Part-Time,2024,Mean,4.8,not_x_marked,False
+"Creative, arts and entertainment activities",90,Part-Time,2024,Mean,-2.5,not_x_marked,False
+"Libraries, archives, museums and other cultural activities",91,Part-Time,2024,Mean,-8.8,not_x_marked,False
+Gambling and betting activities,92,Part-Time,2024,Mean,20.2,not_x_marked,False
+Sports activities and amusement and recreation activities,93,Part-Time,2024,Mean,8.3,not_x_marked,False
+OTHER SERVICE ACTIVITIES,S,Part-Time,2024,Mean,7.7,not_x_marked,False
+Activities of membership organisations,94,Part-Time,2024,Mean,6.3,not_x_marked,False
+Repair of computers and personal and household goods,95,Part-Time,2024,Mean,14.6,not_x_marked,False
+Other personal service activities,96,Part-Time,2024,Mean,4.9,not_x_marked,False
+ACTIVITIES OF HOUSEHOLDS AS EMPLOYERS; UNDIFFERENTIATED GOODS-AND SERVICES-PRODUCING ACTIVITIES OF HOUSEHOLDS FOR OWN USE,T,Part-Time,2024,Mean,-6.4,not_x_marked,False
+Activities of households as employers of domestic personnel,97,Part-Time,2024,Mean,-6.4,not_x_marked,False
+Undifferentiated goods- and services-producing activities of private households for own use,98,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+ACTIVITIES OF EXTRATERRITORIAL ORGANISATIONS AND BODIES,U,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+Activities of extraterritorial organisations and bodies,99,Part-Time,2024,Mean,,unreliable_or_unavailable,True
+NOT CLASSIFIED,,Part-Time,2024,Mean,-22.7,not_x_marked,False

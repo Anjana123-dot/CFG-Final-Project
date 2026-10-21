@@ -1,0 +1,204 @@
+
+# Import Path so I can locate the cleaned 2020 CSV
+from pathlib import Path
+
+# Import pandas so I can run the validation checks
+import pandas as pd
+
+
+# Set the location of the cleaned 2020 data
+file_path = Path(
+    "Gender_Pay_Gap_Data/processed/pay_gap_clean_2020.csv"
+)
+
+# Stop if the cleaned file cannot be found
+if not file_path.exists():
+    raise FileNotFoundError("The cleaned 2020 CSV could not be found.")
+
+# Load industry codes as text so they are not treated as numbers
+df = pd.read_csv(file_path, dtype={"industry_code": "string"})
+
+# Keep a record of any checks that fail
+failures = []
+
+
+# Check a condition and report whether it passed
+def check(description, condition):
+    if condition:
+        print(f"PASS: {description}")
+    else:
+        print(f"FAIL: {description}")
+        failures.append(description)
+
+
+print("2020 CLEANED DATA VALIDATION")
+print("=" * 40)
+
+# Check that the columns appear in the agreed order
+expected_columns = [
+    "industry_code",
+    "industry",
+    "year",
+    "working_pattern",
+    "gap_measure",
+    "gap_percent",
+    "quality_flag",
+]
+
+check(
+    "Correct column names and order",
+    df.columns.tolist() == expected_columns
+)
+
+# Check the total number of rows
+check("Total row count is 660", len(df) == 660)
+
+# Check that every row belongs to 2020
+check(
+    "All rows have year 2020",
+    df["year"].eq(2020).all()
+)
+
+# Check the three expected working patterns
+expected_patterns = {
+    "All employees",
+    "Full-Time",
+    "Part-Time",
+}
+check(
+    "Only the three expected working patterns are present",
+    set(df["working_pattern"].unique()) == expected_patterns
+)
+
+# Check that each working pattern contains 220 rows
+pattern_counts = df["working_pattern"].value_counts()
+check(
+    "Each working pattern has 220 rows",
+    all(pattern_counts.get(pattern, 0) == 220
+        for pattern in expected_patterns)
+)
+
+# Check that Median and Mean are the only measures
+expected_measures = {"Median", "Mean"}
+check(
+    "Only Median and Mean measures are present",
+    set(df["gap_measure"].unique()) == expected_measures
+)
+
+# Check that there are 330 rows for each measure
+measure_counts = df["gap_measure"].value_counts()
+check(
+    "Median and Mean each contain 330 rows",
+    measure_counts.get("Median", 0) == 330
+    and measure_counts.get("Mean", 0) == 330
+)
+
+# Check that pay-gap values are stored as numeric data
+check(
+    "Pay-gap values are numeric",
+    pd.api.types.is_numeric_dtype(df["gap_percent"])
+)
+
+# Check that there are no duplicate industry-level records
+duplicate_columns = [
+    "industry_code",
+    "industry",
+    "year",
+    "working_pattern",
+    "gap_measure",
+]
+check(
+    "No duplicate industry-level records",
+    df.duplicated(subset=duplicate_columns).sum() == 0
+)
+
+# Check that six records have missing industry codes
+check(
+    "Six records have missing industry codes",
+    df["industry_code"].isna().sum() == 6
+)
+
+# Check that 122 pay-gap values are missing
+check(
+    "There are 122 missing pay-gap values",
+    df["gap_percent"].isna().sum() == 122
+)
+
+# Check that all missing pay-gap values have the ONS x flag
+missing_values = df["gap_percent"].isna()
+check(
+    "All missing pay-gap values have the ONS x flag",
+    df.loc[missing_values, "quality_flag"]
+    .str.contains("ONS x", na=False)
+    .all()
+)
+
+# Check that all ONS x flags correspond to missing numeric values
+ons_x_flags = df["quality_flag"].str.contains("ONS x", na=False)
+check(
+    "All ONS x flags correspond to missing numeric values",
+    df.loc[ons_x_flags, "gap_percent"].isna().all()
+)
+
+# Check that 122 records have an ONS x flag
+check(
+    "There are 122 ONS x flags",
+    ons_x_flags.sum() == 122
+)
+
+# Check that six records have a missing industry code flag
+missing_code_flags = df["quality_flag"].str.contains(
+    "Missing industry code",
+    na=False
+)
+check(
+    "Six records have a missing industry code flag",
+    missing_code_flags.sum() == 6
+)
+
+# Check that negative values have been preserved
+check(
+    "Negative pay-gap values are retained",
+    (df["gap_percent"].dropna() < 0).any()
+)
+
+# Check that the NOT CLASSIFIED row is retained for every group and measure
+not_classified = df[df["industry"] == "NOT CLASSIFIED"]
+check(
+    "NOT CLASSIFIED has six records",
+    len(not_classified) == 6
+)
+
+# Check that every NOT CLASSIFIED record has a missing-code flag
+check(
+    "All NOT CLASSIFIED records have a missing-code flag",
+    not_classified["quality_flag"]
+    .str.contains("Missing industry code", na=False)
+    .all()
+)
+
+# Check the Part-Time Mean for NOT CLASSIFIED against the source
+part_time_mean = not_classified[
+    (not_classified["working_pattern"] == "Part-Time")
+    & (not_classified["gap_measure"] == "Mean")
+]
+
+check(
+    "NOT CLASSIFIED Part-Time Mean remains -23.3",
+    len(part_time_mean) == 1
+    and pd.notna(part_time_mean.iloc[0]["gap_percent"])
+    and abs(part_time_mean.iloc[0]["gap_percent"] - (-23.3)) < 1e-9
+)
+
+# Print the final result
+print("\n" + "=" * 40)
+print("Checks passed:", 17 - len(failures))
+print("Checks failed:", len(failures))
+
+if failures:
+    print("\nChecks needing attention:")
+    for failure in failures:
+        print("-", failure)
+    raise ValueError("The 2020 structural validation needs attention.")
+
+print("\nAll structural and quality checks passed.")
