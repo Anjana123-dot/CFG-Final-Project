@@ -6,3 +6,5 @@ duckdb
 openpyxl
 jupyter
 ipykernel
+# SQL cells in the database notebook
+jupysql
