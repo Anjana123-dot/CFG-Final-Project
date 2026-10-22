@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1020" viewBox="0 0 1440 1020" role="img" aria-labelledby="title desc">
+<title id="title">CFG database tables and key relationships</title>
+<desc id="desc">Industry has primary key industry_code. Lines connect this key to the industry_code foreign key in PayGapObservation and EmploymentObservation. Each industry can have zero or many observations.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#2962a3" stroke-width="1.6"/></marker></defs>
+<rect width="1440" height="1020" fill="#f7f9fc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172b4d">
+<text x="50" y="52" font-size="29" font-weight="700">Database tables and relationships</text>
+<text x="50" y="85" font-size="18" fill="#52647a">The lines connect the industry primary key to the foreign keys in the observation tables.</text>
+
+<rect x="50" y="355" width="490" height="224" rx="9" fill="white" stroke="#c4cfdd" stroke-width="1.5"/>
+<path d="M59,355 H531 Q540,355 540,364 V407 H50 V364 Q50,355 59,355" fill="#173f6b"/>
+<text x="70" y="389" fill="white" font-size="23" font-weight="700">Industry</text>
+<rect x="51" y="411" width="488" height="42" fill="#e6f0fc"/>
+<text x="66" y="438" font-size="15" font-weight="700" fill="#2962a3">PK</text>
+<text x="136" y="438" font-family="Consolas, Menlo, monospace" font-size="17">industry_code</text>
+<text x="425" y="438" font-size="15" fill="#63748a">VARCHAR</text>
+<line x1="50" y1="453" x2="540" y2="453" stroke="#e4e9f0"/>
+<text x="66" y="480" font-size="15" font-weight="700" fill="#2962a3"></text>
+<text x="136" y="480" font-family="Consolas, Menlo, monospace" font-size="17">industry_name</text>
+<text x="425" y="480" font-size="15" fill="#63748a">VARCHAR</text>
+<line x1="50" y1="495" x2="540" y2="495" stroke="#e4e9f0"/>
+<text x="66" y="522" font-size="15" font-weight="700" fill="#2962a3"></text>
+<text x="136" y="522" font-family="Consolas, Menlo, monospace" font-size="17">industry_level</text>
+<text x="425" y="522" font-size="15" fill="#63748a">VARCHAR</text>
+<line x1="50" y1="537" x2="540" y2="537" stroke="#e4e9f0"/>
+<text x="66" y="564" font-size="15" font-weight="700" fill="#2962a3"></text>
+<text x="136" y="564" font-family="Consolas, Menlo, monospace" font-size="17">section_code</text>
+<text x="425" y="564" font-size="15" fill="#63748a">VARCHAR</text>
+<rect x="710" y="135" width="680" height="308" rx="9" fill="white" stroke="#c4cfdd" stroke-width="1.5"/>
+<path d="M719,135 H1381 Q1390,135 1390,144 V187 H710 V144 Q710,135 719,135" fill="#173f6b"/>
+<text x="730" y="169" fill="white" font-size="23" font-weight="700">PayGapObservation</text>
+<rect x="711" y="191" width="678" height="42" fill="#e6f0fc"/>
+<text x="726" y="218" font-size="15" font-weight="700" fill="#2962a3">PK, FK</text>
+<text x="796" y="218" font-family="Consolas, Menlo, monospace" font-size="17">industry_code</text>
+<text x="1275" y="218" font-size="15" fill="#63748a">VARCHAR</text>
+<line x1="710" y1="233" x2="1390" y2="233" stroke="#e4e9f0"/>
+<text x="726" y="260" font-size="15" font-weight="700" fill="#2962a3">PK</text>
+<text x="796" y="260" font-family="Consolas, Menlo, monospace" font-size="17">year</text>
+<text x="1275" y="260" font-size="15" fill="#63748a">SMALLINT</text>
+<line x1="710" y1="275" x2="1390" y2="275" stroke="#e4e9f0"/>
+<text x="726" y="302" font-size="15" font-weight="700" fill="#2962a3">PK</text>
+<text x="796" y="302" font-family="Consolas, Menlo, monospace" font-size="17">working_pattern</text>
+<text x="1275" y="302" font-size="15" fill="#63748a">VARCHAR</text>
+<line x1="710" y1="317" x2="1390" y2="317" stroke="#e4e9f0"/>
+<text x="726" y="344" font-size="15" font-weight="700" fill="#2962a3">PK</text>
+<text x="796" y="344" font-family="Consolas, Menlo, monospace" font-size="17">gap_measure</text>
+<text x="1275" y="344" font-size="15" fill="#63748a">VARCHAR</text>
+<line x1="710" y1="359" x2="1390" y2="359" stroke="#e4e9f0"/>
+<text x="726" y="386" font-size="15" font-weight="700" fill="#2962a3"></text>
+<text x="796" y="386" font-family="Consolas, Menlo, monospace" font-size="17">gap_percent</text>
+<text x="1275" y="386" font-size="15" fill="#63748a">DOUBLE</text>
+<line x1="710" y1="401" x2="1390" y2="401" stroke="#e4e9f0"/>
+<text x="726" y="428" font-size="15" font-weight="700" fill="#2962a3"></text>
+<text x="796" y="428" font-family="Consolas, Menlo, monospace" font-size="17">quality_flag</text>
+<text x="1275" y="428" font-size="15" fill="#63748a">VARCHAR</text>
+<rect x="710" y="560" width="680" height="266" rx="9" fill="white" stroke="#c4cfdd" stroke-width="1.5"/>
+<path d="M719,560 H1381 Q1390,560 1390,569 V612 H710 V569 Q710,560 719,560" fill="#173f6b"/>
+<text x="730" y="594" fill="white" font-size="23" font-weight="700">EmploymentObservation</text>
+<rect x="711" y="616" width="678" height="42" fill="#e6f0fc"/>
+<text x="726" y="643" font-size="15" font-weight="700" fill="#2962a3">PK, FK</text>
+<text x="796" y="643" font-family="Consolas, Menlo, monospace" font-size="17">industry_code</text>
+<text x="1275" y="643" font-size="15" fill="#63748a">VARCHAR</text>
+<line x1="710" y1="658" x2="1390" y2="658" stroke="#e4e9f0"/>
+<text x="726" y="685" font-size="15" font-weight="700" fill="#2962a3">PK</text>
+<text x="796" y="685" font-family="Consolas, Menlo, monospace" font-size="17">year</text>
+<text x="1275" y="685" font-size="15" fill="#63748a">SMALLINT</text>
+<line x1="710" y1="700" x2="1390" y2="700" stroke="#e4e9f0"/>
+<text x="726" y="727" font-size="15" font-weight="700" fill="#2962a3">PK</text>
+<text x="796" y="727" font-family="Consolas, Menlo, monospace" font-size="17">quarter</text>
+<text x="1275" y="727" font-size="15" fill="#63748a">SMALLINT</text>
+<line x1="710" y1="742" x2="1390" y2="742" stroke="#e4e9f0"/>
+<text x="726" y="769" font-size="15" font-weight="700" fill="#2962a3"></text>
+<text x="796" y="769" font-family="Consolas, Menlo, monospace" font-size="17">female_jobs_thousands</text>
+<text x="1275" y="769" font-size="15" fill="#63748a">DOUBLE</text>
+<line x1="710" y1="784" x2="1390" y2="784" stroke="#e4e9f0"/>
+<text x="726" y="811" font-size="15" font-weight="700" fill="#2962a3"></text>
+<text x="796" y="811" font-family="Consolas, Menlo, monospace" font-size="17">male_jobs_thousands</text>
+<text x="1275" y="811" font-size="15" fill="#63748a">DOUBLE</text>
+<path d="M540,432 H620 V212 H700" fill="none" stroke="#2962a3" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M540,432 H620 V637 H700" fill="none" stroke="#2962a3" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="540" cy="432" r="5" fill="#2962a3"/>
+<text x="555" y="418" font-size="16" font-weight="700">1</text>
+<text x="630" y="200" font-size="16">0..many</text>
+<text x="630" y="625" font-size="16">0..many</text>
+<text x="730" y="490" font-size="16" fill="#52647a">Four fields marked PK form the pay record’s primary key.</text>
+<text x="730" y="850" font-size="16" fill="#52647a">Three fields marked PK form the employment record’s primary key.</text>
+<text x="50" y="930" font-size="18" font-weight="700">PK = primary key     FK = foreign key</text>
+<text x="50" y="962" font-size="18" fill="#52647a">Each observation refers to one industry. One industry can have many pay and employment records.</text>
+</g></svg>
