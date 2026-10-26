@@ -1,6 +1,7 @@
 # Starting project packages; freeze tested versions before final submission.
 numpy
 pandas
+scipy
 matplotlib
 duckdb
 openpyxl
