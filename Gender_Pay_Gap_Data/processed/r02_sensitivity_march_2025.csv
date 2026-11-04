@@ -1,0 +1,6 @@
+version,n_sections,signed_gap_spearman,distance_from_zero_spearman
+all 20 sections,20,-0.19,-0.12
+without K,19,-0.22,-0.15
+without B,19,-0.07,0.01
+without T,19,-0.05,-0.05
+"without K, B and T",17,0.09,0.09
