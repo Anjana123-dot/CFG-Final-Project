@@ -1,0 +1,23 @@
+﻿SIC section,Section description,Six sector catergory 
+A,"Agriculture, forestry and fishing",Primary sector and utilities
+B,Mining and quarrying,Primary sector and utilities
+C,Manufacturing,Manufacturing
+D,"Electricity, gas, steam and air conditioning supply",Primary sector and utilities
+E,"Water supply; sewerage, waste management and remediation activities",Primary sector and utilities
+F,Construction,Construction
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,"Trade, accommodation and transport"
+H,Transportation and storage,"Trade, accommodation and transport"
+I,Accommodation and food service activities,"Trade, accommodation and transport"
+J,Information and communication,Business and other services
+K,Financial and insurance activities,Business and other services
+L,Real estate activities,Business and other services
+M,"Professional, scientific and technical activities",Business and other services
+N,Administrative and support service activities,Business and other services
+O,Public administration and defence; compulsory social security,Non-market services
+P,Education,Non-market services
+Q,Human health and social work activities,Non-market services
+R,"Arts, entertainment and recreation",Business and other services
+S,Other service activities,Business and other services
+T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,Other
+U,Activities of extraterritorial organisations and bodies,Other
+,,
