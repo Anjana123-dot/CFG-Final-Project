@@ -1,0 +1,8 @@
+version,n_sections,full_time_signed_spearman
+all 20 sections,20,-0.2
+without K,19,-0.23
+without B,19,-0.07
+without T,19,-0.1
+"without K, B and T",17,0.04
+without E,19,-0.32
+"without B, E and T",17,-0.05
