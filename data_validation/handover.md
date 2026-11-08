@@ -1,5 +1,7 @@
 # Cleaning and Validation of Pay Gap Data (2019–2025)
 
+**Final file:** [Validated pay gap data for 2019–2025](pay_gap_combined_clean.csv)
+
 ## Summary
 The seven yearly files were loaded into one table of 4,620 rows (7 years × 660 rows). The original CSVs in the repo were not changed. Cleaned data is saved as new files.
 

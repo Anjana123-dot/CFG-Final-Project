@@ -1,5 +1,7 @@
 ## Handover 
 
+**Final file:** [Current pay gaps notebook](../notebooks/04_current_gaps.ipynb)
+
 Rerun the analysis 
 1. Set up the project and its .venv using README sections 1-2. Install the required packages in requirements.txt
 2. Build the database using Kate's instructions and 03_database_and_join_ipynb

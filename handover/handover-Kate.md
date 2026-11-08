@@ -1,3 +1,5 @@
+**Final file:** [Database and SQL notebook](../notebooks/03_database_and_join.ipynb)
+
 **For running and connection instructions, [go to How to run the work](#how-to-run-the-work).**
 **The first part explains what I completed and what the database contains.**
 

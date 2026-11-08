@@ -40,7 +40,7 @@ Download or clone the repository, then open the project folder in VS Code or Jup
 3. Install the packages with `python -m pip install -r requirements.txt`.
 4. In Jupyter, select the `.venv` Python kernel and run the cells from top to bottom.
 
-Start with the [combined notebook](notebooks/final_analysis.ipynb) to run the analysis in one place. It starts from the prepared CSVs. The data preparation scripts and validation handover document how those inputs were produced. It uses the original analysis and plotting code. It skips the separate DuckDB and JupySQL install cell because both packages are in `requirements.txt`. The original notebooks are included for reviewing each contribution.
+Start with the [combined notebook](notebooks/combined_analysis.ipynb) to run the analysis in one place. It starts from the prepared CSVs. The data preparation scripts and validation handover document how those inputs were produced. It uses the original analysis and plotting code. It skips the separate DuckDB and JupySQL install cell because both packages are in `requirements.txt`. The original notebooks are included for reviewing each contribution.
 
 To run the original notebooks separately, use the order below. Run trends before current gaps because the current gaps notebook uses the trends output for a consistency check. Shut down each notebook's kernel after it finishes so the next notebook can open the database file.
 
@@ -49,3 +49,7 @@ To run the original notebooks separately, use the order below. Run trends before
 3. [Compare current pay gaps](notebooks/04_current_gaps.ipynb)
 4. [Compare women's share of jobs and the pay gap](notebooks/06_employment_relationship.ipynb)
 5. [Create the project charts](notebooks/07_Visualisations.ipynb)
+
+## For the instructor
+
+For marking, open the combined analysis notebook and run it from top to bottom. It brings the database, analysis and charts together in one place. [Combined analysis notebook](notebooks/combined_analysis.ipynb)

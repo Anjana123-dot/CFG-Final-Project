@@ -1,5 +1,7 @@
 # Trends handover — Anjana, Role 5 (R5)
 
+**Final file:** [Industry trends notebook](../notebooks/05_industry_trends.ipynb)
+
 > **In one line:** between 2019 and 2025, 15 of 20 UK industry sections moved closer to equal pay, but **none improved every year**, and 5 change direction if you start counting from 2021.
 
 | | |
