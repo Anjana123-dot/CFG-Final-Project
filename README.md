@@ -42,7 +42,7 @@ Download or clone the repository, then open the project folder in VS Code or Jup
 
 Start with the [combined notebook](notebooks/combined_analysis.ipynb) to run the analysis in one place. It starts from the prepared CSVs. The data preparation scripts and validation handover document how those inputs were produced. It uses the original analysis and plotting code. It skips the separate DuckDB and JupySQL install cell because both packages are in `requirements.txt`. The original notebooks are included for reviewing each contribution.
 
-To run the original notebooks separately, use the order below. Run trends before current gaps because the current gaps notebook uses the trends output for a consistency check. Shut down each notebook's kernel after it finishes so the next notebook can open the database file.
+If you wish to run the original notebooks separately, use the order below. Run trends before current gaps because the current gaps notebook uses the trends output for a consistency check. Shut down each notebook's kernel after it finishes so the next notebook can open the database file.
 
 1. [Build and check the DuckDB database](notebooks/03_database_and_join.ipynb)
 2. [Analyse trends from 2019 to 2025](notebooks/05_industry_trends.ipynb)
