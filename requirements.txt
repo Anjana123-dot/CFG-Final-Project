@@ -9,3 +9,6 @@ jupyter
 ipykernel
 # SQL cells in the database notebook
 jupysql
+
+# Used in the visualisation notebook
+seaborn

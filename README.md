@@ -1,122 +1,50 @@
-# CFG final project: UK gender pay gaps
+# Is the gender pay gap closing equally across UK industries?
 
-**Our question:** Is the gender pay gap closing equally across UK industries?
+CFGdegree Data Science group project
 
-**Team:** Kate, Priya, Samira, Momoko, Anjana, Dila and Angel.
+## Why we chose this project
 
-I have set up this repository for our shared code, notebooks, charts and final files. Please use our [team tracker](https://docs.google.com/spreadsheets/d/1xGSxr4x75BDDbw83uYm72ZaaEZluWAcEe3N_gSla79Y/edit) for task owners, progress, availability and CFG activity logs.
+A UK-wide figure can hide differences between industries. We wanted to see where the gender pay gap was largest, which industries moved closer to equal pay between 2019 and 2025, and whether that progress was steady. We also looked at whether industries with a higher share of jobs held by women had smaller pay gaps in 2025.
 
-**Start with sections 1–2 once. Then use sections 3–4 while working.** This is a starting proposal: please suggest or make improvements, and discuss changes that affect someone else's work.
+We used two Office for National Statistics datasets. The Annual Survey of Hours and Earnings (ASHE) gave us comparable yearly pay gap estimates. The JOBS03 employee jobs data let us calculate women's share of jobs by industry for the 2025 comparison. The analysis describes patterns across industries. It cannot establish what caused those patterns.
 
-## 1. Get access and open the project
+## Who did what
 
-1. Please send me your GitHub username so I can invite you. This repository is private; the link alone does not give access.
-2. Accept the invitation using your own GitHub account.
-3. Install [Git](https://git-scm.com/downloads), [Python](https://www.python.org/downloads/) and [VS Code](https://code.visualstudio.com/download). Let's agree the same Python minor version; I suggest 3.12.
-4. In VS Code, install the **Python** and **Jupyter** extensions published by Microsoft. Restart VS Code after installing Git/Python.
-5. Open the Command Palette (**Ctrl+Shift+P** on Windows or **Cmd+Shift+P** on Mac), choose **Git: Clone**, and paste:
+- **Samira Hussein** cleaned and checked the yearly ONS pay gap data and prepared an initial comparison with the jobs data.
+- **Dila Cakmak** combined and validated the yearly pay gap files, standardised industry codes and flags, and kept records without an industry code in a separate file. [Data validation handover](data_validation/handover.md)
+- **Kate Maksimcuka** designed and populated the DuckDB database, checked the loaded tables and wrote SQL queries to retrieve and link the data. DuckDB allowed the team to work with the same tables locally without setting up a database server. [Database handover](handover-Kate.md)
+- **Ángel Dim** compared the 2025 pay gaps across industries and working patterns and checked that the full-time results agreed with the trends analysis. [Current gaps handover](handover-Angel.md)
+- **Anjana Ganguli** analysed changes from 2019 to 2025, checked whether progress was steady and repeated the comparison using 2021 as the starting year. [Trends handover](handover-Anjana.md)
+- **Momoko Coombes** compared the March 2025 share of jobs held by women with the 2025 pay gap and checked how sensitive the results were to unusual industries and the choice of pay measure. [Relationship notebook](notebooks/06_employment_relationship.ipynb)
+- **Priya Gordon** developed the project charts using the team's analysis outputs. [Visualisation notebook](notebooks/07_Visualisations.ipynb)
 
-```text
-https://github.com/Kate-Maksimcuka/CFG-Final-Project.git
-```
+We split the work into data preparation, database and analysis, and visualisation. The team used a shared spreadsheet to record owners, tasks and progress. The Master Activity Log shows how the work was organised and handed over between stages. [Team tracker and Master Activity Log](https://docs.google.com/spreadsheets/d/1xGSxr4x75BDDbw83uYm72ZaaEZluWAcEe3N_gSla79Y/edit?gid=1761000020#gid=1761000020)
 
-6. Choose a folder on your laptop, sign into GitHub if prompted using the invited account, then select **Open**. Everyone uses this same repository; clone it once.
-7. Open **Terminal > New Terminal** inside the project. Set your commit name and email, replacing these examples with your own GitHub details:
+## Where to find the files
 
-```bash
-git config user.name "Your Name"
-git config user.email "your-github-email@example.com"
-```
+- [notebooks/](notebooks/) contains the original notebooks for the database, current gaps, trends, employment relationship and visualisations. It also contains the combined notebook for marking.
+- [scripts/](scripts/) contains scripts for inspecting, cleaning and checking the source data.
+- [data_validation/](data_validation/) contains the validated ASHE file, the records without an industry code and the validation handover.
+- [Gender_Pay_Gap_Data/processed/](Gender_Pay_Gap_Data/processed/) contains the prepared JOBS03 files, chart lookup data and analysis outputs.
+- [sql/](sql/) contains the database schema and the diagram showing how the tables relate. Running the database notebook creates the DuckDB file in the local `database/` folder.
+- [requirements.txt](requirements.txt) lists the Python packages used by the notebooks.
+- The report PDF is pending.
 
-## 2. Set up Python and Jupyter
+## How to run the analysis
 
-Run these commands in the **VS Code terminal**, from the folder containing requirements.txt.
+Download or clone the repository, then open the project folder in VS Code or Jupyter. The prepared CSVs are included, so the cleaning scripts do not need to be run again.
 
-**Windows — PowerShell:**
+1. From the project folder, create a virtual environment with `python -m venv .venv`.
+2. Activate it with `source .venv/bin/activate` on macOS or Linux, or `.\.venv\Scripts\Activate.ps1` in Windows PowerShell.
+3. Install the packages with `python -m pip install -r requirements.txt`.
+4. In Jupyter, select the `.venv` Python kernel and run the cells from top to bottom.
 
-```powershell
-py -3 -m venv .venv
-& ./.venv/Scripts/Activate.ps1
-python -m pip install -r requirements.txt
-```
+Start with the [combined notebook](notebooks/final_analysis.ipynb) to run the analysis in one place. It starts from the prepared CSVs. The data preparation scripts and validation handover document how those inputs were produced. It uses the original analysis and plotting code. It skips the separate DuckDB and JupySQL install cell because both packages are in `requirements.txt`. The original notebooks are included for reviewing each contribution.
 
-**Mac:**
+To run the original notebooks separately, use the order below. Run trends before current gaps because the current gaps notebook uses the trends output for a consistency check. Shut down each notebook's kernel after it finishes so the next notebook can open the database file.
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-```
-
-Use the agreed Python version when creating .venv. If you have several versions, use **py -3.12** on Windows or **python3.12** on Mac for the first command, if 3.12 is installed.
-
-In the Command Palette, choose **Python: Select Interpreter** and select this project's **.venv**. In each notebook, use **Select Kernel** to choose the same environment.
-
-With .venv active, check the installation:
-
-```bash
-python -c "import numpy, pandas, matplotlib, duckdb, openpyxl; print('Ready')"
-```
-
-When opening a new terminal later, run only the activation command again. Please ask in our chat if setup fails. We will record tested package versions before submission.
-
-## 3. Suggested folders and notebook names
-
-Let's start in **Jupyter notebooks (.ipynb)**. Separate Python scripts are optional later. Create folders and notebooks when needed; the examples below have not been created for you.
-
-| Folder | What goes here |
-| --- | --- |
-| data/raw/ | Original ONS spreadsheets; keep unchanged |
-| data/processed/ | Clean CSV tables that others can use |
-| notebooks/ | Working notebooks and the final combined notebook |
-| figures/ | Charts for the report and presentation |
-| reports/ | Report and presentation files |
-| sql/ or src/ | Optional saved SQL or reusable Python functions |
-
-| Suggested filename in notebooks/ | Main purpose |
-| --- | --- |
-| 01_prepare_pay_gap.ipynb | Clean and check the pay-gap data |
-| 02_prepare_employment.ipynb | Clean and check the employment data |
-| 03_database_and_join.ipynb | Design DuckDB tables, load data and check joins |
-| 04_current_gaps.ipynb | Compare current gaps and full-time/part-time patterns |
-| 05_industry_trends.ipynb | Explore changes over time and uneven progress |
-| 06_employment_relationship.ipynb | Investigate our chosen jobs/pay-gap relationship |
-| 07_visualisations.ipynb | Create and save checked Matplotlib charts |
-| 99_final_project.ipynb | Later, combine checked work for submission |
-
-These names are suggestions, not role assignments or a fixed running order. Use **lowercase_words_with_underscores** and meaningful names, such as **pay_gap_clean.csv** or **gap_trends_by_industry.png**. Avoid multiple "final_v2_v3" copies; Git keeps revision history.
-
-Please agree input/output filenames and table columns with anyone using your results. If you rename a shared file, update the code that refers to it.
-
-## 4. Share your work
-
-**Start a new task:** first save and commit any unfinished work on its existing branch. With a clean working folder, run:
-
-```bash
-git switch main
-git pull --ff-only origin main
-git switch -c yourname/task-name
-```
-
-Replace **yourname/task-name** with a new name, such as **kate/database-design**. For an unfinished task, switch back to its existing branch without **-c**.
-
-1. Work in your task notebook. Put the author, question, inputs and expected outputs in the first Markdown cell. Add short headings explaining the code and results.
-2. Before review, **restart the kernel and run all cells in order**, check the output, then save. Save shared tables in data/processed/ and chart images in figures/.
-3. In VS Code **Source Control**, check your changes, stage relevant files using **+**, write a clear message, then choose **Commit** and **Publish Branch** (or **Push** for later changes). A commit stays on your laptop until pushed.
-4. On GitHub, open **Pull requests > New pull request**, with **base: main** and **compare: your branch**. Briefly explain what changed and how you checked it, then share the link with your buddy.
-5. Ask your buddy to review the code and outputs. Agree who will merge the checked work into main. Update the tracker and your named CFG log; the master log fills automatically.
-
-Please agree one editor per notebook at a time. We can work at different times in separate notebooks. If Git reports a conflict, ask your buddy before changing or discarding work.
-
-## 5. Data and files to share
-
-Starting sources: [ONS ASHE pay-gap tables](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/annualsurveyofhoursandearningsashegenderpaygaptables), [ONS JOBS03 jobs by industry and sex](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/employeejobsbyindustryjobs03), or [ONS JOBS02 workforce jobs](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/workforcejobsbyindustryjobs02). Confirm our questions and second source in the tracker.
-
-- Record source links and downloaded editions in your preparation notebook. Use relative paths so files work on everyone's laptop.
-- .gitignore excludes local Python environments, caches, Jupyter checkpoints, personal VS Code settings, generated DuckDB files and hidden/temporary computer files. Share the code that rebuilds the database.
-- Notebooks, source spreadsheets, clean CSVs, charts and reports can be shared. Check file sizes and notebook outputs before committing; use documented download instructions for large source files. Do not upload passwords or access tokens.
-- Before submission, assemble and run our final notebook, finish the report/presentation and confirm instructor access. The guidebook names **CFGer**; let's confirm with our instructor.
-
-## Help when needed
-
-[VS Code cloning and Git](https://code.visualstudio.com/docs/sourcecontrol/repos-remotes) · [Jupyter in VS Code](https://code.visualstudio.com/docs/datascience/jupyter-notebooks) · [Python environments](https://code.visualstudio.com/docs/python/environments)
+1. [Build and check the DuckDB database](notebooks/03_database_and_join.ipynb)
+2. [Analyse trends from 2019 to 2025](notebooks/05_industry_trends.ipynb)
+3. [Compare current pay gaps](notebooks/04_current_gaps.ipynb)
+4. [Compare women's share of jobs and the pay gap](notebooks/06_employment_relationship.ipynb)
+5. [Create the project charts](notebooks/07_Visualisations.ipynb)
