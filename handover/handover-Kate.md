@@ -12,9 +12,9 @@ The queries show results directly; each analyst can choose their own filters.
 
 ## Data loaded from the team
 
-- [data_validation/pay_gap_combined_clean.csv](data_validation/pay_gap_combined_clean.csv): pay data for 2019-2025.
-- [Gender_Pay_Gap_Data/processed/jobs03_female_long.csv](Gender_Pay_Gap_Data/processed/jobs03_female_long.csv): four quarters of 2025.
-- [Gender_Pay_Gap_Data/processed/jobs03_male_2025.csv](Gender_Pay_Gap_Data/processed/jobs03_male_2025.csv): the same four quarters.
+- [data_validation/pay_gap_combined_clean.csv](../data_validation/pay_gap_combined_clean.csv): pay data for 2019-2025.
+- [Gender_Pay_Gap_Data/processed/jobs03_female_long.csv](../Gender_Pay_Gap_Data/processed/jobs03_female_long.csv): four quarters of 2025.
+- [Gender_Pay_Gap_Data/processed/jobs03_male_2025.csv](../Gender_Pay_Gap_Data/processed/jobs03_male_2025.csv): the same four quarters.
 
 I used these cleaned files without changing them or repeating their cleaning.
 The other existing processed files are not inputs to this database load.
@@ -29,7 +29,7 @@ The other existing processed files are not inputs to this database load.
 
 ## Table diagram
 
-![Database tables and relationships](sql/database_diagram.svg)
+![Database tables and relationships](../sql/database_diagram.svg)
 
 **PK** means primary key and **FK** means foreign key. Several fields marked PK in the
 same table form one combined primary key. The lines connect `Industry.industry_code`
@@ -64,7 +64,7 @@ to one industry; an industry can have many pay and employment records.
 
 ### A. Create the database and query it in my notebook
 
-If you have not set up the project yet, follow [README sections 1 and 2](README.md#1-get-access-and-open-the-project) for
+If you have not set up the project yet, follow [README setup instructions](../README.md#how-to-run-the-analysis) for
 repository access, cloning, Python setup and choosing the .venv kernel.
 
 Open notebooks/03_database_and_join.ipynb and run the code cells in order from
@@ -93,9 +93,9 @@ if the cleaned inputs are revised.
 
 #### 1. Keep one local project folder
 
-Use the repository you cloned by following [README section 1](README.md#1-get-access-and-open-the-project). Clone it only
+Use the repository you cloned by following [README setup instructions](../README.md#how-to-run-the-analysis). Clone it only
 once; if it is already on your computer, use that copy. Open the whole project
-folder in VS Code. General Python and Jupyter setup is in [README section 2](README.md#2-set-up-python-and-jupyter).
+folder in VS Code. General Python and Jupyter setup is in [README setup instructions](../README.md#how-to-run-the-analysis).
 
 Keep the existing folders and put your analysis notebook directly in notebooks/:
 

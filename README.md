@@ -12,9 +12,9 @@ We used two Office for National Statistics datasets. The Annual Survey of Hours 
 
 - **Samira Hussein** cleaned and checked the yearly ONS pay gap data and prepared an initial comparison with the jobs data.
 - **Dila Cakmak** combined and validated the yearly pay gap files, standardised industry codes and flags, and kept records without an industry code in a separate file. [Data validation handover](data_validation/handover.md)
-- **Kate Maksimcuka** designed and populated the DuckDB database, checked the loaded tables and wrote SQL queries to retrieve and link the data. DuckDB allowed the team to work with the same tables locally without setting up a database server. [Database handover](handover-Kate.md)
-- **Ángel Dim** compared the 2025 pay gaps across industries and working patterns and checked that the full-time results agreed with the trends analysis. [Current gaps handover](handover-Angel.md)
-- **Anjana Ganguli** analysed changes from 2019 to 2025, checked whether progress was steady and repeated the comparison using 2021 as the starting year. [Trends handover](handover-Anjana.md)
+- **Kate Maksimcuka** designed and populated the DuckDB database, checked the loaded tables and wrote SQL queries to retrieve and link the data. DuckDB allowed the team to work with the same tables locally without setting up a database server. [Database handover](handover/handover-Kate.md)
+- **Ángel Dim** compared the 2025 pay gaps across industries and working patterns and checked that the full-time results agreed with the trends analysis. [Current gaps handover](handover/handover-Angel.md)
+- **Anjana Ganguli** analysed changes from 2019 to 2025, checked whether progress was steady and repeated the comparison using 2021 as the starting year. [Trends handover](handover/handover-Anjana.md)
 - **Momoko Coombes** compared the March 2025 share of jobs held by women with the 2025 pay gap and checked how sensitive the results were to unusual industries and the choice of pay measure. [Relationship notebook](notebooks/06_employment_relationship.ipynb)
 - **Priya Gordon** developed the project charts using the team's analysis outputs. [Visualisation notebook](notebooks/07_Visualisations.ipynb)
 
@@ -23,6 +23,7 @@ We split the work into data preparation, database and analysis, and visualisatio
 ## Where to find the files
 
 - [notebooks/](notebooks/) contains the original notebooks for the database, current gaps, trends, employment relationship and visualisations. It also contains the combined notebook for marking.
+- [handover/](handover/) contains the database, current gaps and trends handover notes.
 - [scripts/](scripts/) contains scripts for inspecting, cleaning and checking the source data.
 - [data_validation/](data_validation/) contains the validated ASHE file, the records without an industry code and the validation handover.
 - [Gender_Pay_Gap_Data/processed/](Gender_Pay_Gap_Data/processed/) contains the prepared JOBS03 files, chart lookup data and analysis outputs.

@@ -4,8 +4,8 @@
 
 | | |
 | --- | --- |
-| **Notebook** | [`notebooks/05_industry_trends.ipynb`](notebooks/05_industry_trends.ipynb) |
-| **Output files** | 4 CSVs in [`Gender_Pay_Gap_Data/processed/`](Gender_Pay_Gap_Data/processed/) |
+| **Notebook** | [`notebooks/05_industry_trends.ipynb`](../notebooks/05_industry_trends.ipynb) |
+| **Output files** | 4 CSVs in [`Gender_Pay_Gap_Data/processed/`](../Gender_Pay_Gap_Data/processed/) |
 | **Input** | Kate's database `database/industry_design.duckdb` (see [handover-Kate.md](handover-Kate.md)) |
 | **Measure** | Full-time, median hourly gender pay gap · 21 broad sections (A–U) · 2019–2025 |
 | **Pull requests** | T01 #5 · T02 #6 · T03 #7 (all merged into `main`) |
@@ -32,7 +32,7 @@
 
 | Step | Do this | You should see |
 | --- | --- | --- |
-| 1 | Set up the project once: [README sections 1 and 2](README.md#1-get-access-and-open-the-project) | A `.venv` folder in the project |
+| 1 | Set up the project once: [README setup instructions](../README.md#how-to-run-the-analysis) | A `.venv` folder in the project |
 | 2 | Build the database once: run `notebooks/03_database_and_join.ipynb` ([Kate's section A](handover-Kate.md#a-create-the-database-and-query-it-in-my-notebook)) | `database/industry_design.duckdb` |
 | 3 | In the VS Code terminal, with `(.venv)` showing, run each line on its own:<br>`git switch main`<br>`git pull --ff-only origin main`<br>`python -m pip install -r requirements.txt` | `Successfully installed scipy…` (or "already satisfied") |
 | 4 | Open `notebooks/05_industry_trends.ipynb`, select the **.venv** kernel, click **Restart** then **Run All** | Green ticks on every cell |
