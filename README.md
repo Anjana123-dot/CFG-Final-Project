@@ -2,7 +2,7 @@
 
 ** CFG Degree Data Science group project** (team of seven,see *Who did what* below)
 
-# My role (Anjana Ganguli):
+** My role (Anjana Ganguli):
 
 ** Trend analysis of the gender pay gap over time
 
