@@ -1,8 +1,11 @@
 # Is the gender pay gap closing equally across UK industries?
 
-CFGdegree Data Science group project
-# My role:
-Trend analysis of the gender pay gap over time
+** CFG Degree Data Science group project** (team of seven,see *Who did what* below)
+
+# My role (Anjana Ganguli):
+
+** Trend analysis of the gender pay gap over time
+
 ## Why we chose this project
 
 A UK-wide figure can hide differences between industries. We wanted to see where the gender pay gap was largest, which industries moved closer to equal pay between 2019 and 2025, and whether that progress was steady. We also looked at whether industries with a higher share of jobs held by women had smaller pay gaps in 2025.
