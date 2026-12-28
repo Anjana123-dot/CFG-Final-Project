@@ -1,10 +1,8 @@
 # Is the gender pay gap closing equally across UK industries?
 
-** CFG Degree Data Science group project** (team of seven,see *Who did what* below)
+**CFGdegree Data Science group project** (team of seven, see *Who did what* below)
 
-** My role (Anjana Ganguli):
-
-** Trend analysis of the gender pay gap over time
+**My role (Anjana Ganguli):** Trend analysis of the gender pay gap over time
 
 ## Why we chose this project
 
