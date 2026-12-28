@@ -33,7 +33,7 @@ We split the work into data preparation, database and analysis, and visualisatio
 - [Gender_Pay_Gap_Data/processed/](Gender_Pay_Gap_Data/processed/) contains the prepared JOBS03 files, chart lookup data and analysis outputs.
 - [sql/](sql/) contains the database schema and the diagram showing how the tables relate. Running the database notebook creates the DuckDB file in the local `database/` folder.
 - [requirements.txt](requirements.txt) lists the Python packages used by the notebooks.
-- The report PDF is pending.
+
 
 ## How to run the analysis
 
